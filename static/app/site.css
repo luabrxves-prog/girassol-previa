@@ -124,6 +124,12 @@ body.site { background: var(--branco); font-size: 17px; }
 .papel-lista li { display: flex; gap: 10px; align-items: flex-start; font-size: .98rem; }
 .papel-lista svg { color: var(--ok); flex: none; margin-top: 4px; }
 .papel-tela { background: #F6F7F9; border: 1px solid var(--borda); border-radius: 20px; padding: 18px; min-height: 268px; display: grid; gap: 10px; align-content: start; font-size: .85rem; }
+/* "Quem usa" em azul, como a primeira tela */
+.secao.azul { background: var(--navy-escuro); color: #fff; }
+.secao.azul .rotulo-secao { color: #F79A5B; }
+.secao.azul .lead, .secao.azul .papel > p { color: #C3CBDA; }
+.secao.azul .papel-lista svg { color: #F79A5B; }
+.secao.azul .papel-tela { color: var(--navy); border-color: transparent; box-shadow: 0 20px 50px rgba(0,0,0,.25); }
 .mini-sub { color: var(--suave); font-size: .78rem; }
 .mini-atalhos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .mini-atalhos span { border-radius: 12px; padding: 22px 12px 10px; font: 700 .95rem var(--titulo); }

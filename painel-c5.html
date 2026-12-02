@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14223D">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Residencial Exemplo · DesceAí</title>
+  
+  <link rel="preload" href="static/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="static/fontes/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="static/marca/desceai-simbolo.svg" type="image/svg+xml">
+  <link rel="icon" href="static/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="static/marca/icone-180.png">
+  <link rel="stylesheet" href="static/app/app.css">
+  
+</head>
+<body><style>@media print{.barra-previa{display:none!important}}</style>
+<div class="barra-previa nao-imprimir" style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+  <span>Prévia navegável · dados de exemplo</span>
+  <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
+  <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
+  <a href="cadastro.html" style="color:#F79A5B;text-decoration:none">Morador</a>
+  <a href="sindico-pin.html" style="color:#F79A5B;text-decoration:none">Síndico</a>
+  <a href="index.html" style="color:#FFFFFF;font-weight:700;text-decoration:none">Todas as telas</a>
+</div>
+<script>
+document.addEventListener("submit", function (e) {
+  var f = e.target;
+  if (!f || !f.dataset || !f.dataset.destino) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  location.href = f.dataset.destino;
+}, true);
+</script>
+
+
+<div class="painel">
+  <nav class="lateral nao-imprimir" aria-label="Administração">
+    <img class="logo" src="static/marca/desceai-logo-claro.svg" alt="DesceAí" width="104" height="30">
+    <p class="area">ADMINISTRAÇÃO</p>
+    <a href="painel.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="6" height="14" rx="1"/><rect x="14" y="5" width="6" height="14" rx="1"/></svg>
+Visão geral</a>
+    <a href="painel-condominios.html" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>
+Condomínios</a>
+    <a href="painel-mensagens.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>
+Mensagens</a>
+    <a href="painel-cobranca.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>
+Cobrança</a>
+    <a href="painel-contatos.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
+Contatos<span class="contador">3</span></a>
+    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="VRExF6537BTxCa1K1EBekfBGXwDJCIPJK9OyqqKKO10hHAhUnMq5zgfWsEPg4kYb"><input type="hidden" name="next" value="/painel/entrar/"><button class="sair" type="submit">Sair</button></form>
+  </nav>
+  <main class="painel-conteudo">
+    
+    
+<div class="cabecalho-secao">
+  <div>
+    <p class="suave pequeno"><a href="painel-condominios.html">Condomínios</a></p>
+    <h1>Residencial Exemplo <span class="tag ok sem-ponto">Ativo</span></h1>
+    <p class="suave" style="margin-top:6px">120 apartamentos · cliente desde 12/2026</p>
+  </div>
+  <div class="acoes">
+    <a class="btn btn-claro" href="painel-qr-novo.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2M20 14v6h-4M17 17v0"/></svg>
+Cartaz com QR code</a>
+    <form novalidate action="painel-c5.html" data-destino="painel-c5.html" method="post" data-confirmar="Pausar Residencial Exemplo? A portaria e o síndico ficam sem acesso até reativar."><input type="hidden" name="csrfmiddlewaretoken" value="VRExF6537BTxCa1K1EBekfBGXwDJCIPJK9OyqqKKO10hHAhUnMq5zgfWsEPg4kYb"><button class="btn btn-perigo" type="submit">Pausar</button></form>
+  </div>
+</div>
+
+<nav class="abas-sindico" aria-label="Seções do condomínio">
+  <a href="painel-c5.html" data-aba="geral" aria-current="page">Visão geral</a>
+  <a href="painel-c5.html" data-aba="sindico" >Síndico</a>
+  <a href="painel-c5.html" data-aba="portaria" >Portaria e porteiros</a>
+  <a href="painel-c5.html" data-aba="moradores" >Moradores</a>
+  <a href="painel-c5.html" data-aba="encomendas" >Encomendas</a>
+  <a href="painel-c5.html" data-aba="contrato" >Contrato e cobrança</a>
+</nav>
+
+
+<section id="aba-geral" class="aba-conteudo" >
+      
+    <div class="indicadores" style="margin-top:18px">
+      <div class="indicador"><span>Encomendas recebidas</span><strong>0</strong>
+        <small>cerca de 0 por dia</small></div>
+      <div class="indicador"><span>Na portaria agora</span><strong>0</strong>
+        <small>nenhuma parada há mais de 2 dias</small></div>
+      <div class="indicador"><span>Tempo até retirar</span><strong>—</strong>
+        <small>média das retiradas do mês</small></div>
+      <div class="indicador"><span>Apartamentos cadastrados</span><strong>0<small class="de-total"> de 120</small></strong>
+        <small>0 pessoas no total, com quem mora junto</small></div>
+    </div>
+
+    <div class="geral-grade">
+      <div class="cartao recheado">
+        <h2>Quando as encomendas chegam</h2>
+        <p class="suave" style="margin-top:6px">Ainda não chegou encomenda neste mês.</p>
+        <div class="horarios" role="img" aria-label="Encomendas recebidas por hora do dia neste mês">
+          <div class="hora"><span class="barra" style="height:0%" title="0 às 6h"></span><small>6h</small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 7h"></span><small></small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 8h"></span><small></small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 9h"></span><small>9h</small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 10h"></span><small></small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 11h"></span><small></small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 12h"></span><small>12h</small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 13h"></span><small></small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 14h"></span><small></small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 15h"></span><small>15h</small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 16h"></span><small></small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 17h"></span><small></small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 18h"></span><small>18h</small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 19h"></span><small></small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 20h"></span><small></small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 21h"></span><small>21h</small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 22h"></span><small></small></div><div class="hora"><span class="barra" style="height:0%" title="0 às 23h"></span><small></small></div>
+        </div>
+      </div>
+      <div class="cartao recheado">
+        <h2>Resumo</h2>
+        <ul class="resumo-lista">
+          <li><span>Entregues neste mês</span><strong>0</strong></li>
+          <li><span>Cadastros esperando aprovação</span><strong>0</strong></li>
+          <li><span>Porteiros ativos</span><strong>0</strong></li>
+          <li><span>Apartamentos sem cadastro</span><strong>120</strong></li>
+        </ul>
+      </div>
+    </div>
+
+</section>
+
+
+<section id="aba-sindico" class="aba-conteudo" hidden>
+  <div class="geral-grade">
+    <form novalidate action="painel-c5.html" data-destino="painel-c5.html" method="post" class="cartao recheado" autocomplete="off">
+      <input type="hidden" name="csrfmiddlewaretoken" value="VRExF6537BTxCa1K1EBekfBGXwDJCIPJK9OyqqKKO10hHAhUnMq5zgfWsEPg4kYb"><input type="hidden" name="form" value="sindico">
+      <h2>Cadastro do síndico</h2>
+      <div style="margin-top:14px">
+        
+<label class="campo "><span>Nome do síndico</span><input type="text" name="nome_sindico" maxlength="120" id="id_nome_sindico"></label>
+
+
+
+<label class="campo "><span>Celular do síndico</span><input type="text" name="telefone_sindico" value="11977776666" maxlength="20" id="id_telefone_sindico"></label>
+
+
+
+<label class="campo "><span>E-mail do síndico</span><input type="email" name="email_sindico" maxlength="254" id="id_email_sindico"></label>
+
+
+
+      </div>
+      <button type="submit" class="btn" style="margin-top:18px">Salvar síndico</button>
+      <p class="suave pequeno" style="margin-top:12px">Trocou o síndico? Atualize o nome e o celular aqui e redefina o PIN ao lado.</p>
+    </form>
+    <div class="cartao recheado">
+      <h2>Acesso do síndico</h2>
+      <p class="suave" style="margin-top:6px">Ele entra pelo site, com o acesso do condomínio e o PIN, ou pelo link que recebe por mensagem.</p>
+      <form novalidate action="painel-c5.html" data-destino="painel-c5.html" method="post" class="form-linha" style="margin-top:16px"><input type="hidden" name="csrfmiddlewaretoken" value="VRExF6537BTxCa1K1EBekfBGXwDJCIPJK9OyqqKKO10hHAhUnMq5zgfWsEPg4kYb">
+        <label class="sr-only" for="novo-pin-sindico">Novo PIN do síndico</label>
+        <input id="novo-pin-sindico" name="pin" placeholder="Novo PIN" inputmode="numeric" maxlength="4" style="width:130px">
+        <button class="btn btn-mini" type="submit">Redefinir PIN</button>
+      </form>
+      <form novalidate action="painel-c5.html" data-destino="painel-c5.html" method="post" style="margin-top:16px"><input type="hidden" name="csrfmiddlewaretoken" value="VRExF6537BTxCa1K1EBekfBGXwDJCIPJK9OyqqKKO10hHAhUnMq5zgfWsEPg4kYb">
+        <button class="btn btn-claro btn-largo" type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+Enviar link da página do síndico</button>
+      </form>
+      
+    </div>
+  </div>
+</section>
+
+
+<section id="aba-portaria" class="aba-conteudo" hidden>
+  <div class="geral-grade">
+    <div class="cartao recheado">
+      <h2>Acesso do condomínio</h2>
+      <p class="suave" style="margin-top:6px">Usado no "Entrar" do site, pela portaria e pelo síndico. Fica salvo nos aparelhos.</p>
+      <ul class="resumo-lista">
+        
+        <li><span>Usuário <strong>portaria-exemplo</strong></span>
+          <form novalidate action="painel-senha-nova.html" data-destino="painel-senha-nova.html" method="post" data-confirmar="Gerar uma senha nova? Todos os aparelhos conectados saem e precisam entrar de novo."><input type="hidden" name="csrfmiddlewaretoken" value="VRExF6537BTxCa1K1EBekfBGXwDJCIPJK9OyqqKKO10hHAhUnMq5zgfWsEPg4kYb"><button class="link-acao" type="submit">Redefinir senha</button></form></li>
+        
+      </ul>
+      <p class="suave pequeno" style="margin-top:10px">Celular da portaria perdido? Redefina a senha: todos os aparelhos saem na hora.</p>
+    </div>
+    <div class="cartao recheado">
+      <h2>Porteiros</h2>
+      <p class="suave" style="margin-top:6px">O síndico cuida disso no dia a dia. Use aqui para ajudar quando ele pedir.</p>
+      <form novalidate action="painel-c5.html" data-destino="painel-c5.html" method="post" class="form-linha" style="margin-top:14px" autocomplete="off"><input type="hidden" name="csrfmiddlewaretoken" value="VRExF6537BTxCa1K1EBekfBGXwDJCIPJK9OyqqKKO10hHAhUnMq5zgfWsEPg4kYb">
+        <input name="nome" placeholder="Nome" aria-label="Nome do porteiro">
+        <input name="pin" placeholder="PIN" inputmode="numeric" maxlength="4" aria-label="PIN de 4 números" style="width:90px">
+        <button class="btn btn-mini" type="submit">Cadastrar</button>
+      </form>
+      <ul class="resumo-lista" style="margin-top:12px">
+        <li><span>Nenhum porteiro. A portaria não consegue começar o turno.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<section id="aba-moradores" class="aba-conteudo" hidden>
+  
+  <div class="cabecalho-secao">
+    <h2>Moradores <span class="suave" style="font:500 1rem var(--corpo)">· 0 apartamentos</span></h2>
+    <div class="acoes">
+      <div class="busca" style="width:min(300px,100%)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+<label class="sr-only" for="filtro-moradores">Buscar apto ou nome</label><input type="search" id="filtro-moradores" placeholder="Buscar apto ou nome"></div>
+      <a class="btn btn-claro" href="#">Baixar planilha</a>
+    </div>
+  </div>
+  <div id="andares">
+    <p class="vazio cartao recheado">Nenhum morador aprovado ainda.</p>
+    <p class="suave" id="nada-encontrado" hidden style="margin-top:12px">Nenhum apartamento, morador ou telefone com esse texto.</p>
+  </div>
+</section>
+
+
+<section id="aba-encomendas" class="aba-conteudo" hidden>
+  <div class="cabecalho-secao">
+    <h2>Na portaria agora · 0</h2>
+    <a class="btn btn-claro" href="#">Baixar histórico em planilha</a>
+  </div>
+  <div class="tabela-caixa">
+    <table class="cartoes">
+      <thead><tr><th>Caixa</th><th>Apto</th><th>Destinatário</th><th>Recebida</th><th>Por</th><th></th></tr></thead>
+      <tbody>
+        <tr><td colspan="6" class="vazio">Nenhuma encomenda esperando retirada.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h2 style="margin:28px 0 12px">Últimas entregas</h2>
+  <div class="tabela-caixa">
+    <table class="cartoes">
+      <thead><tr><th>Entregue em</th><th>Apto</th><th>Morador</th><th>Quem retirou</th><th>Porteiro</th></tr></thead>
+      <tbody>
+        <tr><td colspan="5" class="vazio">Nenhuma entrega ainda.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
+<section id="aba-contrato" class="aba-conteudo" hidden>
+  <div class="painel-duplo">
+    <form novalidate action="painel-c5.html" data-destino="painel-c5.html" method="post" class="cartao recheado" autocomplete="off">
+      <input type="hidden" name="csrfmiddlewaretoken" value="VRExF6537BTxCa1K1EBekfBGXwDJCIPJK9OyqqKKO10hHAhUnMq5zgfWsEPg4kYb"><input type="hidden" name="form" value="contrato">
+      <h2>Dados e contrato</h2>
+      <div class="grade-form" style="margin-top:14px">
+        
+<label class="campo "><span>Nome</span><input type="text" name="nome" value="Residencial Exemplo" maxlength="120" id="id_nome"></label>
+
+
+
+<label class="campo "><span>Cidade</span><input type="text" name="cidade" maxlength="80" id="id_cidade"></label>
+
+
+
+<label class="campo "><span>Número de apartamentos</span><input type="number" name="apartamentos" value="120" min="0" id="id_apartamentos"></label>
+
+
+
+<label class="campo "><span>Taxa de implantação (R$)</span><input type="number" name="valor_implantacao" value="800.00" step="0.01" id="id_valor_implantacao"></label>
+
+
+
+<label class="campo "><span>Mensalidade (R$)</span><input type="number" name="valor_mensal" value="450.00" step="0.01" id="id_valor_mensal"></label>
+
+
+
+<label class="campo "><span>Encomendas por mês contratadas</span><input type="number" name="encomendas_mes_contratadas" value="1500" min="0" id="id_encomendas_mes_contratadas"></label>
+
+
+
+<label class="campo "><span>Dia de vencimento</span><input type="number" name="dia_vencimento" value="10" min="0" id="id_dia_vencimento"></label>
+
+
+
+<label class="marcar campo "><input type="checkbox" name="piloto" id="id_piloto"><span>Em piloto</span></label>
+
+
+
+<label class="marcar campo "><input type="checkbox" name="ativo" id="id_ativo" checked><span>Ativo</span></label>
+
+
+
+      </div>
+      <button type="submit" class="btn" style="margin-top:22px">Salvar</button>
+    </form>
+    <aside class="cartao detalhe">
+      <h2>Cadastro dos moradores</h2>
+      <p class="suave pequeno" style="margin:8px 0 12px;word-break:break-all">http://localhost:8000/c/PKRtkszK0ZFRcKZnRfP0W6yNvb0c39ng/</p>
+      <a class="btn btn-claro btn-largo" href="painel-qr-novo.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2M20 14v6h-4M17 17v0"/></svg>
+Cartaz com QR code</a>
+    </aside>
+  </div>
+  <h2 style="margin:32px 0 12px">Cobranças</h2>
+  <div class="tabela-caixa">
+    <table class="cartoes">
+      <thead><tr><th>Referência</th><th>Tipo</th><th class="num">Valor</th><th>Vencimento</th><th>Situação</th></tr></thead>
+      <tbody>
+        
+        <tr><td>12/2026</td><td>Implantação</td><td class="num">R$ 800,00</td><td>09/12/2026</td>
+          <td><span class="tag neutra">Em aberto</span></td></tr>
+        
+        <tr><td>12/2026</td><td>Mensalidade</td><td class="num">R$ 450,00</td><td>10/12/2026</td>
+          <td><span class="tag neutra">Em aberto</span></td></tr>
+        
+      </tbody>
+    </table>
+  </div>
+  <p style="margin-top:12px"><a href="painel-cobranca.html">Marcar pagamentos na Cobrança</a></p>
+</section>
+
+  </main>
+</div>
+<script>
+/* No celular, cada linha de tabela vira um cartão: o rótulo de cada valor vem do cabeçalho da coluna. */
+document.querySelectorAll("table.cartoes").forEach(t => {
+  const rotulos = [...t.querySelectorAll("thead th")].map(th => th.textContent.trim());
+  t.querySelectorAll("tbody tr").forEach(tr => [...tr.children].forEach((td, i) => {
+    if (!td.hasAttribute("data-l") && !td.hasAttribute("colspan")) td.setAttribute("data-l", rotulos[i] || "");
+  }));
+});
+</script>
+
+
+<script>
+{
+  const secoes = [...document.querySelectorAll(".aba-conteudo")];
+  const abrir = (aba) => {
+    secoes.forEach(s => s.hidden = s.id !== "aba-" + aba);
+    document.querySelectorAll(".abas-sindico [data-aba]").forEach(a => a.dataset.aba === aba ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    history.replaceState(null, "", "?aba=" + aba);
+  };
+  document.querySelectorAll("[data-aba]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); abrir(a.dataset.aba); }));
+  const pedida = new URLSearchParams(location.search).get("aba");
+  if (pedida && document.getElementById("aba-" + pedida)) abrir(pedida);
+
+  const filtro = document.getElementById("filtro-moradores");
+  const andares = [...document.querySelectorAll("details.andar")];
+  const nada = document.getElementById("nada-encontrado");
+  filtro.addEventListener("input", () => {
+    const t = filtro.value.trim().toLowerCase();
+    let algum = false;
+    andares.forEach(d => {
+      let n = 0;
+      d.querySelectorAll("li[data-busca]").forEach(li => { const ok = !t || li.dataset.busca.includes(t); li.hidden = !ok; if (ok) n++; });
+      d.hidden = n === 0; d.open = !!t && n > 0; if (n) algum = true;
+    });
+    nada.hidden = algum || !andares.length;
+  });
+  document.querySelectorAll("form[data-confirmar]").forEach(f => f.addEventListener("submit", e => {
+    if (!window.confirm(f.dataset.confirmar)) e.preventDefault();
+  }));
+}
+</script>
+
+</body>
+</html>
