@@ -316,6 +316,6 @@ body.site { background: var(--branco); font-size: 17px; }
 .zap-fixo { position: fixed; right: 20px; bottom: 20px; z-index: 9; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; background: #1C9A4F; color: #fff; box-shadow: 0 10px 26px rgba(14,26,50,.28); transition: transform .15s ease; }
 .zap-fixo:hover { transform: scale(1.06); }
 .zap-fixo:focus-visible { outline: 3px solid var(--laranja); outline-offset: 3px; }
-.zap-fixo svg { stroke-width: 2; }
+.zap-fixo svg { display: block; }
 @media (max-width: 600px) { .zap-fixo { right: 14px; bottom: 14px; width: 54px; height: 54px; } .site-rodape { padding-bottom: 84px; } .site .site-rodape .conteudo { padding-top: 28px; } }
 @media print { .zap-fixo { display: none; } }
