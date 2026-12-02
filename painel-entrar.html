@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14223D">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Administração · DesceAí</title>
+  
+  <link rel="preload" href="static/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="static/fontes/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="static/marca/desceai-simbolo.svg" type="image/svg+xml">
+  <link rel="icon" href="static/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="static/marca/icone-180.png">
+  <link rel="stylesheet" href="static/app/app.css">
+  
+</head>
+<body><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+  <span>Prévia navegável · dados de exemplo</span>
+  <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
+  <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
+  <a href="cadastro.html" style="color:#F79A5B;text-decoration:none">Morador</a>
+  <a href="sindico-pin.html" style="color:#F79A5B;text-decoration:none">Síndico</a>
+  <a href="painel.html" style="color:#F79A5B;text-decoration:none">Administrador</a>
+  <a href="index.html" style="color:#FFFFFF;font-weight:700;text-decoration:none">Todas as telas</a>
+</div>
+<script>
+document.addEventListener("submit", function (e) {
+  var f = e.target;
+  if (!f || !f.dataset || !f.dataset.destino) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  location.href = f.dataset.destino;
+}, true);
+</script>
+
+
+<div class="tela">
+  <header class="tela-topo"><img class="logo" src="static/marca/desceai-logo.svg" alt="DesceAí" width="112" height="32"></header>
+  <form novalidate action="painel.html" data-destino="painel.html" method="post" class="tela-corpo">
+    <input type="hidden" name="csrfmiddlewaretoken" value="dG2s6d2sTXnczjoAbj0xm2BidSavfa2Iaz53xHYCfA6Br0CGIUOsPrdBt4LaFVlw">
+    <h1>Administração</h1>
+    <p class="suave" style="margin:8px 0 22px">Acesso restrito à equipe DesceAí. A sessão expira em 12 horas.</p>
+    
+    <label class="campo"><span>Usuário</span>
+      <input type="text" name="username" autocomplete="username" autocapitalize="none" value=""></label>
+    <label class="campo"><span>Senha</span>
+      <input type="password" name="password" autocomplete="current-password"></label>
+    <input type="hidden" name="next" value="">
+    <button type="submit" class="btn btn-largo btn-grande" style="margin-top:24px">Entrar</button>
+  </form>
+</div>
+
+
+</body>
+</html>

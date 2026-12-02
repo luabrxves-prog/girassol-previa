@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#14223D">
   <meta name="robots" content="noindex, nofollow">
-  <title>Entrar como síndico · DesceAí</title>
+  <title>Síndico · Residencial Aurora · DesceAí</title>
   
   <link rel="preload" href="static/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="static/fontes/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
@@ -36,22 +36,19 @@ document.addEventListener("submit", function (e) {
 
 
 <div class="tela">
-  <header class="tela-topo"><a href="inicio.html"><img class="logo" src="static/marca/desceai-logo.svg" alt="DesceAí — página inicial" width="112" height="32"></a></header>
-  <form novalidate action="sindico.html" data-destino="sindico.html" method="post" class="tela-corpo" autocomplete="off">
-    <input type="hidden" name="csrfmiddlewaretoken" value="ESebEAbs8tsIIzMOWrQvWVRUMR6T7VWTwTT762PzaKmc6IN9541EQx6YE2OnINI5">
-    <h1>Entrar</h1>
-    <nav class="abas-entrar" aria-label="Tipo de acesso">
-  <a href="entrar.html" >Portaria ou administração</a>
-  <a href="entrar-sindico.html" aria-current="page">Síndico</a>
-</nav>
+  <header class="tela-topo voltar">
+  <a class="botao-voltar" href="app.html" aria-label="Voltar"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+</a>
+  <h1>Síndico</h1>
+</header>
 
-    <p class="suave" style="margin:0 0 20px">Use o celular cadastrado como síndico e o seu PIN de 4 números.</p>
+  <form novalidate action="sindico.html" data-destino="sindico.html" method="post" class="tela-corpo" autocomplete="off">
+    <input type="hidden" name="csrfmiddlewaretoken" value="61A9XmtprzhM2lZusDeSsc5wOWefGcZNB4JmBXPZt5cCLE2j1y6cqBBUyhwZVHx4">
+    <p class="suave" style="margin-bottom:18px">Residencial Aurora. Digite o PIN do síndico para abrir a página de moradores e porteiros.</p>
     
-    <label class="campo"><span>Celular</span>
-      <input type="tel" name="telefone" inputmode="tel" autocomplete="tel-national" placeholder="(11) 98765-4321" value=""></label>
-    <label class="campo"><span>PIN</span>
-      <input type="password" name="pin" inputmode="numeric" maxlength="6" style="letter-spacing:.3em"></label>
-    <button type="submit" class="btn btn-largo btn-grande" style="margin-top:24px">Entrar</button>
+    <label class="campo"><span>PIN do síndico</span>
+      <input type="password" name="pin" inputmode="numeric" maxlength="6" autofocus autocomplete="off"></label>
+    <button type="submit" class="btn btn-largo btn-grande" style="margin-top:24px">Abrir página do síndico</button>
     <p class="suave pequeno" style="margin-top:16px">Esqueceu o PIN? Fale com a DesceAí para redefinir.</p>
   </form>
 </div>

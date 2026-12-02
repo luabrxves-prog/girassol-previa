@@ -137,9 +137,6 @@ input::placeholder { color: #8A93A3; }
 .tela-rodape .btn + .btn { margin-top: 10px; }
 
 /* Abas da tela Entrar */
-.abas-entrar { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; margin: 16px 0 18px; background: #E6E9EE; border-radius: var(--raio); }
-.abas-entrar a { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 44px; padding: 6px 10px; border-radius: 9px; color: var(--suave); text-decoration: none; font-weight: 600; font-size: .92rem; line-height: 1.2; }
-.abas-entrar a[aria-current="page"] { background: var(--branco); color: var(--navy); box-shadow: 0 1px 2px rgba(20, 34, 61, .12); }
 
 /* Turno */
 .opcoes { display: grid; gap: 10px; }
@@ -390,3 +387,21 @@ section[id] { scroll-margin-top: 16px; }
   #tabela-moradores td:nth-child(4) { grid-column: 3; grid-row: 1 / span 2; }
   #tabela-moradores td.vazio { grid-column: 1 / -1; grid-row: auto; }
 }
+
+/* Depois de entrar: escolha entre Portaria e Síndico */
+.escolha-area { display: grid; gap: 14px; margin-top: 20px; }
+.escolha-cartao { display: flex; align-items: center; gap: 16px; padding: 20px; background: var(--branco); border: 1px solid var(--borda); border-radius: 18px; color: var(--navy); text-decoration: none; transition: border-color .15s; }
+.escolha-cartao:hover, .escolha-cartao:focus-visible { border-color: var(--navy); }
+.escolha-icone { width: 56px; height: 56px; border-radius: 16px; background: var(--navy); color: #F6A06B; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.escolha-icone.sindico { background: var(--laranja); color: var(--navy-escuro); }
+.escolha-texto { flex: 1; display: grid; gap: 4px; }
+.escolha-texto strong { font: 700 1.3rem var(--titulo); }
+.escolha-texto span { color: var(--suave); font-size: .95rem; }
+@media (min-width: 900px) { .escolha-area { grid-template-columns: 1fr 1fr; } .escolha-cartao { flex-direction: column; align-items: flex-start; min-height: 220px; } .escolha-cartao > svg { margin-top: auto; } }
+
+/* Condomínio cadastrado: dados de acesso + QR code lado a lado */
+.criado-grade { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(260px, 1fr); gap: 20px; align-items: start; max-width: 1040px; }
+.qr-criado { text-align: center; display: grid; gap: 12px; justify-items: center; }
+.qr-criado .qr svg { width: 100%; max-width: 240px; height: auto; display: block; }
+.passos-criado { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+@media (max-width: 900px) { .criado-grade { grid-template-columns: minmax(0, 1fr); } }
