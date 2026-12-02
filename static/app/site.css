@@ -269,9 +269,13 @@ body.site { background: var(--branco); font-size: 17px; }
   .hero-produto .acoes .btn-contorno-claro { display: none; }
   .hero-produto .vantagens { display: none; }
   .hero-produto .conteudo { gap: 32px; }
-  .palco { padding: 0; }
-  .palco-foto { aspect-ratio: 4 / 3; }
-  .palco-fone, .palco-zap { display: none; }
+  /* Topo no celular: a foto vira fundo do quadro e a mensagem e a tela da portaria ficam empilhadas, sem cortar nada */
+  .palco { display: grid; gap: 14px; padding: 18px 16px; border-radius: 22px; overflow: hidden; box-shadow: 0 24px 50px rgba(0,0,0,.3); }
+  .palco::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(14,26,50,.15), rgba(14,26,50,.55)); }
+  .hero-produto .palco-foto { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; box-shadow: none; }
+  .palco-zap, .palco-fone { position: relative; z-index: 2; inset: auto; transform: none; }
+  .palco-zap { order: -1; width: auto; margin-right: 28px; padding: 10px; font-size: .85rem; }
+  .palco-fone { width: 100%; max-width: 250px; margin-left: auto; border-width: 7px; border-radius: 24px; }
   .dupla .foto .notificacao { display: none; }
   .papeis { gap: 28px; margin-top: 32px; }
   .papel-tela { display: none; }
@@ -288,6 +292,21 @@ body.site { background: var(--branco); font-size: 17px; }
   .perguntas summary { font-size: 1rem; padding: 16px 32px 16px 0; }
   .chamada .acoes .btn { flex: 1 1 100%; }
 }
+
+/* Menu do celular (as seções somem do topo abaixo de 960 px) */
+.menu-cel { display: none; }
+.menu-cel summary { list-style: none; cursor: pointer; width: 42px; height: 42px; display: grid; place-items: center; border-radius: 10px; border: 1px solid var(--borda); color: var(--navy); }
+.menu-cel summary::-webkit-details-marker { display: none; }
+.site-topo .menu-cel nav { display: flex; flex-direction: column; gap: 0; position: absolute; left: 0; right: 0; top: 100%; padding: 4px 24px 18px; background: var(--branco); border-bottom: 1px solid var(--borda); box-shadow: 0 18px 30px rgba(14,26,50,.12); }
+.site-topo .menu-cel nav a { padding: 15px 0; font-size: 1.05rem; font-weight: 600; border-bottom: 1px solid var(--borda); }
+.site-topo .menu-cel nav a:last-child { border-bottom: 0; color: var(--laranja-texto); }
+.site-topo.topo-azul .menu-cel summary { color: #fff; border-color: rgba(255,255,255,.28); }
+.site-topo.topo-azul .menu-cel nav { background: var(--navy-escuro); border-bottom-color: rgba(255,255,255,.1); }
+.site-topo.topo-azul .menu-cel nav a { border-bottom-color: rgba(255,255,255,.1); }
+.site-topo.topo-azul .menu-cel nav a:last-child { color: #F9B98F; }
+@media (max-width: 960px) { .menu-cel { display: block; } }
+@media (max-width: 600px) { .site-topo .menu-cel nav { padding: 4px 18px 16px; } .menu-cel summary { width: 40px; height: 40px; } }
+@media (max-width: 380px) { .site-topo .entrar { font-size: .88rem; } .site-topo .direita { gap: 10px; } }
 
 /* Botão do topo: texto curto no celular */
 .so-cel { display: none; }
