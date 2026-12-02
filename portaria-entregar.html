@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14223D">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Entregar encomenda · DesceAí</title>
+  
+  <link rel="preload" href="static/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="static/fontes/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="static/marca/desceai-simbolo.svg" type="image/svg+xml">
+  <link rel="icon" href="static/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="static/marca/icone-180.png">
+  <link rel="stylesheet" href="static/app/app.css">
+  
+</head>
+<body><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+  <span>Prévia navegável · dados de exemplo</span>
+  <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
+  <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
+  <a href="cadastro.html" style="color:#F79A5B;text-decoration:none">Morador</a>
+  <a href="sindico-pin.html" style="color:#F79A5B;text-decoration:none">Síndico</a>
+  <a href="painel.html" style="color:#F79A5B;text-decoration:none">Administrador</a>
+  <a href="index.html" style="color:#FFFFFF;font-weight:700;text-decoration:none">Todas as telas</a>
+</div>
+<script>
+document.addEventListener("submit", function (e) {
+  var f = e.target;
+  if (!f || !f.dataset || !f.dataset.destino) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  location.href = f.dataset.destino;
+}, true);
+</script>
+
+
+<div class="tela">
+  <header class="tela-topo voltar">
+  <a class="botao-voltar" href="portaria-inicio.html" aria-label="Voltar"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+</a>
+  <h1>Entregar encomenda</h1>
+</header>
+
+  <form novalidate action="portaria-conferir.html" data-destino="portaria-conferir.html" method="post" class="tela-corpo" autocomplete="off" id="form-codigo" style="display:flex;flex-direction:column">
+    <input type="hidden" name="csrfmiddlewaretoken" value="1QkYYD07raVhSQoEMoUUACgKPDqSf5qJTlXmo1ZvAvX72Y4tW38JsHfTGJn3ZUYL">
+    
+    <fieldset style="border:0;padding:0;margin:0">
+      <legend class="rotulo">Código do morador</legend>
+      <div class="digitos">
+        <input type="text" name="d1" inputmode="numeric" maxlength="1" aria-label="Dígito 1" autofocus autocomplete="one-time-code"><input type="text" name="d2" inputmode="numeric" maxlength="1" aria-label="Dígito 2" ><input type="text" name="d3" inputmode="numeric" maxlength="1" aria-label="Dígito 3" ><input type="text" name="d4" inputmode="numeric" maxlength="1" aria-label="Dígito 4" ><input type="text" name="d5" inputmode="numeric" maxlength="1" aria-label="Dígito 5" ><input type="text" name="d6" inputmode="numeric" maxlength="1" aria-label="Dígito 6" >
+      </div>
+    </fieldset>
+    <p class="nota-rodape">5 códigos errados seguidos bloqueiam por 10 minutos</p>
+    <div class="tela-rodape" style="padding-left:0;padding-right:0;margin-top:auto">
+      <button type="submit" class="btn btn-largo btn-grande">Conferir código</button>
+    </div>
+  </form>
+</div>
+
+
+<script>
+{
+  const caixas = [...document.querySelectorAll(".digitos input")];
+  const form = document.getElementById("form-codigo");
+  caixas.forEach((c, i) => {
+    c.addEventListener("input", () => {
+      const so = c.value.replace(/\D/g, "");
+      if (so.length > 1) {  // colou o código inteiro
+        so.slice(0, 6).split("").forEach((d, j) => { if (caixas[j]) caixas[j].value = d; });
+        caixas[Math.min(so.length, 6) - 1].focus();
+      } else {
+        c.value = so;
+        if (so && caixas[i + 1]) caixas[i + 1].focus();
+      }
+      if (caixas.every(x => x.value)) form.requestSubmit();
+    });
+    c.addEventListener("keydown", e => {
+      if (e.key === "Backspace" && !c.value && caixas[i - 1]) { caixas[i - 1].focus(); caixas[i - 1].value = ""; }
+    });
+  });
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14223D">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Síndico · Residencial Aurora · DesceAí</title>
+  
+  <link rel="preload" href="static/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="static/fontes/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="static/marca/desceai-simbolo.svg" type="image/svg+xml">
+  <link rel="icon" href="static/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="static/marca/icone-180.png">
+  <link rel="stylesheet" href="static/app/app.css">
+  
+</head>
+<body><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+  <span>Prévia navegável · dados de exemplo</span>
+  <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
+  <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
+  <a href="cadastro.html" style="color:#F79A5B;text-decoration:none">Morador</a>
+  <a href="sindico-pin.html" style="color:#F79A5B;text-decoration:none">Síndico</a>
+  <a href="painel.html" style="color:#F79A5B;text-decoration:none">Administrador</a>
+  <a href="index.html" style="color:#FFFFFF;font-weight:700;text-decoration:none">Todas as telas</a>
+</div>
+<script>
+document.addEventListener("submit", function (e) {
+  var f = e.target;
+  if (!f || !f.dataset || !f.dataset.destino) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  location.href = f.dataset.destino;
+}, true);
+</script>
+
+
+<header class="topo-largo">
+  <div class="dentro">
+    <img class="logo" src="static/marca/desceai-logo.svg" alt="DesceAí" width="112" height="32">
+    <span class="sub">Residencial Aurora · Página do síndico</span>
+    <form novalidate action="sindico-pin.html" data-destino="sindico-pin.html" method="post" class="direita"><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button class="link-acao navy" type="submit">Sair</button></form>
+  </div>
+</header>
+
+<main class="pagina-larga">
+  <div class="aviso success" role="status" style="margin-bottom:16px">Morador removido.</div>
+
+  
+  <form novalidate action="sindico-aprovado.html" data-destino="sindico-aprovado.html" method="post" id="form-aprovar">
+    <input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr">
+    <div class="cabecalho-secao">
+      <div>
+        <h1>Aguardando aprovação</h1>
+        <p class="suave" style="margin-top:6px">Todos vêm marcados. Desmarque quem você não reconhece.</p>
+      </div>
+      <div class="acoes">
+        <button type="submit" name="acao" value="recusar" class="btn btn-claro">Recusar selecionados</button>
+        <button type="submit" name="acao" value="aprovar" class="btn"><span>Aprovar selecionados (<span id="qtd">1</span>)</span></button>
+      </div>
+    </div>
+    <div class="tabela-caixa">
+      <table class="empilhar">
+        <thead><tr><th class="check-celula"><input type="checkbox" id="todos" checked aria-label="Selecionar todos"></th><th>Apto</th><th>Morador principal</th><th>Celular</th><th>Pessoas da casa</th><th>Pedido em</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td class="check-celula"><input type="checkbox" name="ids" value="26" class="item" checked aria-label="Selecionar Fernanda Lopes"></td>
+            <td class="forte" data-l="Apto">911</td>
+            <td><strong>Fernanda Lopes</strong></td>
+            <td class="suave" data-l="Celular">(11) •••••-0001</td>
+            <td data-l="Casa">—</td>
+            <td class="suave" data-l="Pedido">02/12, 08:59</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </form>
+  
+
+  <div class="cabecalho-secao" style="margin-top:44px">
+    <h2>Moradores <span class="suave" style="font:500 1rem var(--corpo)">· 25 apartamentos</span></h2>
+    <div class="busca" style="width:min(320px,100%)">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+
+      <label class="sr-only" for="filtro-moradores">Buscar apto ou nome</label>
+      <input type="search" id="filtro-moradores" placeholder="Buscar apto ou nome">
+    </div>
+  </div>
+  <div class="tabela-caixa">
+    <table class="empilhar" id="tabela-moradores">
+      <thead><tr><th>Apto</th><th>Morador principal</th><th>Na casa</th><th></th></tr></thead>
+      <tbody>
+        
+        <tr data-busca="101 maria souza">
+          <td class="forte">101</td>
+          <td>Maria Souza</td>
+          <td class="suave" data-l="Na casa">3 pessoas</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Maria Souza (apto 101)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="102 joão lima">
+          <td class="forte">102</td>
+          <td>João Lima</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover João Lima (apto 102)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="103 ana costa">
+          <td class="forte">103</td>
+          <td>Ana Costa</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Ana Costa (apto 103)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="104 pedro alves">
+          <td class="forte">104</td>
+          <td>Pedro Alves</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Pedro Alves (apto 104)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="201 carla dias">
+          <td class="forte">201</td>
+          <td>Carla Dias</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Carla Dias (apto 201)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="202 lucas rocha">
+          <td class="forte">202</td>
+          <td>Lucas Rocha</td>
+          <td class="suave" data-l="Na casa">3 pessoas</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Lucas Rocha (apto 202)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="203 julia martins">
+          <td class="forte">203</td>
+          <td>Julia Martins</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Julia Martins (apto 203)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="204 rafael gomes">
+          <td class="forte">204</td>
+          <td>Rafael Gomes</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Rafael Gomes (apto 204)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="301 beatriz nunes">
+          <td class="forte">301</td>
+          <td>Beatriz Nunes</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Beatriz Nunes (apto 301)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="302 felipe araújo">
+          <td class="forte">302</td>
+          <td>Felipe Araújo</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Felipe Araújo (apto 302)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="303 camila ribeiro">
+          <td class="forte">303</td>
+          <td>Camila Ribeiro</td>
+          <td class="suave" data-l="Na casa">3 pessoas</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Camila Ribeiro (apto 303)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="304 bruno carvalho">
+          <td class="forte">304</td>
+          <td>Bruno Carvalho</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Bruno Carvalho (apto 304)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="305 juliana prado">
+          <td class="forte">305</td>
+          <td>Juliana Prado</td>
+          <td class="suave" data-l="Na casa">3 pessoas</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Juliana Prado (apto 305)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="401 larissa melo">
+          <td class="forte">401</td>
+          <td>Larissa Melo</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Larissa Melo (apto 401)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="402 thiago pereira">
+          <td class="forte">402</td>
+          <td>Thiago Pereira</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Thiago Pereira (apto 402)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="403 fernanda lopes">
+          <td class="forte">403</td>
+          <td>Fernanda Lopes</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Fernanda Lopes (apto 403)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="404 gustavo moreira">
+          <td class="forte">404</td>
+          <td>Gustavo Moreira</td>
+          <td class="suave" data-l="Na casa">3 pessoas</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Gustavo Moreira (apto 404)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="501 maria souza">
+          <td class="forte">501</td>
+          <td>Maria Souza</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Maria Souza (apto 501)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="502 joão lima">
+          <td class="forte">502</td>
+          <td>João Lima</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover João Lima (apto 502)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="503 ana costa">
+          <td class="forte">503</td>
+          <td>Ana Costa</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Ana Costa (apto 503)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="504 pedro alves">
+          <td class="forte">504</td>
+          <td>Pedro Alves</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Pedro Alves (apto 504)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="601 carla dias">
+          <td class="forte">601</td>
+          <td>Carla Dias</td>
+          <td class="suave" data-l="Na casa">3 pessoas</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Carla Dias (apto 601)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="602 lucas rocha">
+          <td class="forte">602</td>
+          <td>Lucas Rocha</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Lucas Rocha (apto 602)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="603 julia martins">
+          <td class="forte">603</td>
+          <td>Julia Martins</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Julia Martins (apto 603)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+        <tr data-busca="604 rafael gomes">
+          <td class="forte">604</td>
+          <td>Rafael Gomes</td>
+          <td class="suave" data-l="Na casa">sozinho</td>
+          <td class="num acao-celula">
+            <form novalidate action="sindico-removido.html" data-destino="sindico-removido.html" method="post" data-confirmar="Remover Rafael Gomes (apto 604)? As encomendas que estiverem na portaria ficam como sem cadastro."><input type="hidden" name="csrfmiddlewaretoken" value="DS89xcdw1uQCffgqfrwlV5jh2ojOlsSOTiLMNgESog9MoSkBG7em7wlpIw8EsjDr"><button type="submit" class="link-acao">Remover</button></form>
+          </td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</main>
+
+
+<script>
+{
+  const todos = document.getElementById("todos"), qtd = document.getElementById("qtd");
+  const itens = [...document.querySelectorAll(".item")];
+  const contar = () => { if (qtd) qtd.textContent = itens.filter(i => i.checked).length; };
+  if (todos) todos.addEventListener("change", () => { itens.forEach(i => i.checked = todos.checked); contar(); });
+  itens.forEach(i => i.addEventListener("change", () => { if (todos) todos.checked = itens.every(x => x.checked); contar(); }));
+  const filtro = document.getElementById("filtro-moradores");
+  filtro.addEventListener("input", () => {
+    const t = filtro.value.trim().toLowerCase();
+    document.querySelectorAll("#tabela-moradores tbody tr[data-busca]").forEach(tr => tr.hidden = t && !tr.dataset.busca.includes(t));
+  });
+  document.querySelectorAll("form[data-confirmar]").forEach(f => f.addEventListener("submit", e => {
+    if (!window.confirm(f.dataset.confirmar)) e.preventDefault();
+  }));
+}
+</script>
+
+</body>
+</html>

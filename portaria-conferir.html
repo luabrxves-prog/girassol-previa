@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14223D">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Entregar encomenda · DesceAí</title>
+  
+  <link rel="preload" href="static/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="static/fontes/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="static/marca/desceai-simbolo.svg" type="image/svg+xml">
+  <link rel="icon" href="static/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="static/marca/icone-180.png">
+  <link rel="stylesheet" href="static/app/app.css">
+  
+</head>
+<body><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+  <span>Prévia navegável · dados de exemplo</span>
+  <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
+  <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
+  <a href="cadastro.html" style="color:#F79A5B;text-decoration:none">Morador</a>
+  <a href="sindico-pin.html" style="color:#F79A5B;text-decoration:none">Síndico</a>
+  <a href="painel.html" style="color:#F79A5B;text-decoration:none">Administrador</a>
+  <a href="index.html" style="color:#FFFFFF;font-weight:700;text-decoration:none">Todas as telas</a>
+</div>
+<script>
+document.addEventListener("submit", function (e) {
+  var f = e.target;
+  if (!f || !f.dataset || !f.dataset.destino) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  location.href = f.dataset.destino;
+}, true);
+</script>
+
+
+<div class="tela">
+  <header class="tela-topo voltar">
+  <a class="botao-voltar" href="portaria-entregar.html" aria-label="Voltar"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+</a>
+  <h1>Entregar encomenda</h1>
+</header>
+
+  <form novalidate action="portaria-entregue.html" data-destino="portaria-entregue.html" method="post" class="tela-corpo" style="display:flex;flex-direction:column">
+    <input type="hidden" name="csrfmiddlewaretoken" value="uF2dDa16VcoUwXTbx1BHl0wvH8zWqSmOmaFB3y0u4xqKG5z0HGPwd5vEyew7aHUQ">
+    
+    <p class="rotulo">Código do morador</p>
+    <div class="digitos" role="group" aria-label="Código 435281"><input type="text" value="4" readonly tabindex="-1" aria-hidden="true"><input type="text" value="3" readonly tabindex="-1" aria-hidden="true"><input type="text" value="5" readonly tabindex="-1" aria-hidden="true"><input type="text" value="2" readonly tabindex="-1" aria-hidden="true"><input type="text" value="8" readonly tabindex="-1" aria-hidden="true"><input type="text" value="1" readonly tabindex="-1" aria-hidden="true"></div>
+
+    <div class="cartao resultado">
+      <p class="faixa"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+Código válido</p>
+      <div class="conteudo">
+        <h2>Apto 101 · Maria Souza</h2>
+        <p class="suave pequeno" style="margin-top:6px">Buscar na prateleira</p>
+        <div class="prateleira"><span title="Maria Souza">99</span><span title="Pedro">100</span></div>
+        <p class="aviso atencao pequeno" style="margin-top:12px">Há mais 1 encomenda de outro dia, com outro código (caixa 91).</p>
+      </div>
+    </div>
+
+    <fieldset style="border:0;padding:0;margin:22px 0 0">
+      <legend class="rotulo">Quem está retirando?</legend>
+      <div class="cartao lista-retirada">
+        <label class="opcao"><input type="radio" name="quem_retirou" value="Maria Souza" checked><span class="radio-bola"></span><span>Maria Souza</span><span class="direita">principal</span></label>
+        
+        <label class="opcao"><input type="radio" name="quem_retirou" value="Pedro"><span class="radio-bola"></span><span>Pedro</span><span class="direita">filho</span></label>
+        
+        <label class="opcao"><input type="radio" name="quem_retirou" value="Lúcia"><span class="radio-bola"></span><span>Lúcia</span><span class="direita">mãe</span></label>
+        
+        <label class="opcao"><input type="radio" name="quem_retirou" value="__outro__" id="opcao-outro"><span class="radio-bola"></span><span>Outra pessoa</span></label>
+      </div>
+      <label class="campo" id="campo-outro" hidden><span>Nome de quem está retirando</span><input type="text" name="outro_nome" id="outro-nome"></label>
+    </fieldset>
+
+    <div class="tela-rodape" style="padding-left:0;padding-right:0;margin-top:auto">
+      <button type="submit" class="btn btn-laranja btn-largo btn-grande">Confirmar entrega das 2 caixas</button>
+    </div>
+  </form>
+</div>
+
+
+<script>
+{
+  const campo = document.getElementById("campo-outro"), nome = document.getElementById("outro-nome");
+  document.querySelectorAll('input[name="quem_retirou"]').forEach(r => r.addEventListener("change", () => {
+    const outro = document.getElementById("opcao-outro").checked;
+    campo.hidden = !outro; nome.required = outro;
+    if (outro) nome.focus();
+  }));
+}
+</script>
+
+</body>
+</html>

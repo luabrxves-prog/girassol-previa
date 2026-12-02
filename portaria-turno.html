@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14223D">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Início do turno · DesceAí</title>
+  
+  <link rel="preload" href="static/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="static/fontes/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="static/marca/desceai-simbolo.svg" type="image/svg+xml">
+  <link rel="icon" href="static/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="static/marca/icone-180.png">
+  <link rel="stylesheet" href="static/app/app.css">
+  
+</head>
+<body><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+  <span>Prévia navegável · dados de exemplo</span>
+  <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
+  <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
+  <a href="cadastro.html" style="color:#F79A5B;text-decoration:none">Morador</a>
+  <a href="sindico-pin.html" style="color:#F79A5B;text-decoration:none">Síndico</a>
+  <a href="painel.html" style="color:#F79A5B;text-decoration:none">Administrador</a>
+  <a href="index.html" style="color:#FFFFFF;font-weight:700;text-decoration:none">Todas as telas</a>
+</div>
+<script>
+document.addEventListener("submit", function (e) {
+  var f = e.target;
+  if (!f || !f.dataset || !f.dataset.destino) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  location.href = f.dataset.destino;
+}, true);
+</script>
+
+
+<div class="tela">
+  <header class="tela-topo">
+  <div>
+    <img class="logo" src="static/marca/desceai-logo.svg" alt="DesceAí" width="112" height="32">
+    <p class="sub">Residencial Aurora · Portaria</p>
+  </div>
+  
+</header>
+
+  <form novalidate action="portaria-inicio.html" data-destino="portaria-inicio.html" method="post" class="tela-corpo" id="form-turno" autocomplete="off" style="display:flex;flex-direction:column">
+    <input type="hidden" name="csrfmiddlewaretoken" value="SCsUa5LQdzOUvkjloLAjJtagBfSPKLsgK75iAtKemUQKFsZayqO8By9pslP0uA0i">
+    <h1 style="margin-bottom:18px">Quem está na portaria?</h1>
+    
+    <fieldset class="opcoes" style="border:0;padding:0;margin:0">
+      <legend class="sr-only">Porteiro</legend>
+      
+      <label class="opcao">
+        <input type="radio" name="porteiro" value="3" data-nome="Marcos" >
+        <span class="inicial" aria-hidden="true">M</span>
+        <span>Marcos</span>
+        <span class="check"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+</span>
+      </label>
+      
+      <label class="opcao">
+        <input type="radio" name="porteiro" value="1" data-nome="Paulo" >
+        <span class="inicial" aria-hidden="true">P</span>
+        <span>Paulo</span>
+        <span class="check"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+</span>
+      </label>
+      
+      <label class="opcao">
+        <input type="radio" name="porteiro" value="2" data-nome="Rita" >
+        <span class="inicial" aria-hidden="true">R</span>
+        <span>Rita</span>
+        <span class="check"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+</span>
+      </label>
+      
+    </fieldset>
+
+    <label for="pin" class="pin-titulo" id="pin-titulo">PIN</label>
+    <input class="sr-only" type="password" id="pin" name="pin" inputmode="numeric" maxlength="6" autocomplete="off">
+    <div class="pin-pontos" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    <div class="teclado" aria-label="Teclado do PIN">
+      <button type="button" data-tecla="1">1</button><button type="button" data-tecla="2">2</button><button type="button" data-tecla="3">3</button><button type="button" data-tecla="4">4</button><button type="button" data-tecla="5">5</button><button type="button" data-tecla="6">6</button><button type="button" data-tecla="7">7</button><button type="button" data-tecla="8">8</button><button type="button" data-tecla="9">9</button>
+      <button type="button" class="vazio-tecla" tabindex="-1" aria-hidden="true"></button>
+      <button type="button" data-tecla="0">0</button>
+      <button type="button" data-apagar aria-label="Apagar"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6H9l-6 6 6 6h11a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1z"/><path d="M13 10l4 4M17 10l-4 4"/></svg>
+</button>
+    </div>
+    <div class="tela-rodape" style="padding-left:0;padding-right:0;margin-top:auto">
+      <button type="submit" class="btn btn-largo btn-grande">Começar turno</button>
+    </div>
+  </form>
+</div>
+
+
+<script>
+{
+  const pin = document.getElementById("pin");
+  const pontos = document.querySelectorAll(".pin-pontos span");
+  const titulo = document.getElementById("pin-titulo");
+  const form = document.getElementById("form-turno");
+  const desenhar = () => pontos.forEach((p, i) => p.classList.toggle("cheio", i < pin.value.length));
+  const nomeAtual = () => {
+    const r = form.querySelector('input[name="porteiro"]:checked');
+    titulo.textContent = r ? "PIN do " + r.dataset.nome : "PIN";
+  };
+  document.querySelectorAll("[data-tecla]").forEach(b => b.addEventListener("click", () => {
+    if (pin.value.length < 4) { pin.value += b.dataset.tecla; desenhar(); }
+    if (pin.value.length === 4 && form.querySelector('input[name="porteiro"]:checked')) form.requestSubmit();
+  }));
+  document.querySelector("[data-apagar]").addEventListener("click", () => { pin.value = pin.value.slice(0, -1); desenhar(); });
+  pin.addEventListener("input", desenhar);
+  form.addEventListener("change", nomeAtual);
+  nomeAtual();
+}
+</script>
+
+</body>
+</html>

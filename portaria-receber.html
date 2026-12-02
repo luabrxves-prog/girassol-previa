@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14223D">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Receber encomenda · DesceAí</title>
+  
+  <link rel="preload" href="static/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="static/fontes/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="static/marca/desceai-simbolo.svg" type="image/svg+xml">
+  <link rel="icon" href="static/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="static/marca/icone-180.png">
+  <link rel="stylesheet" href="static/app/app.css">
+  
+</head>
+<body><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+  <span>Prévia navegável · dados de exemplo</span>
+  <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
+  <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
+  <a href="cadastro.html" style="color:#F79A5B;text-decoration:none">Morador</a>
+  <a href="sindico-pin.html" style="color:#F79A5B;text-decoration:none">Síndico</a>
+  <a href="painel.html" style="color:#F79A5B;text-decoration:none">Administrador</a>
+  <a href="index.html" style="color:#FFFFFF;font-weight:700;text-decoration:none">Todas as telas</a>
+</div>
+<script>
+document.addEventListener("submit", function (e) {
+  var f = e.target;
+  if (!f || !f.dataset || !f.dataset.destino) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  location.href = f.dataset.destino;
+}, true);
+</script>
+
+
+<div class="tela">
+  <header class="tela-topo voltar">
+  <a class="botao-voltar" href="portaria-inicio.html" aria-label="Voltar"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+</a>
+  <h1>Receber encomenda</h1>
+</header>
+
+  <form novalidate action="portaria-recebida.html" data-destino="portaria-recebida.html" method="post" class="tela-corpo" autocomplete="off" id="form-receber" style="display:flex;flex-direction:column">
+    <input type="hidden" name="csrfmiddlewaretoken" value="JMkpuQgiQEBNn0Btuki7bXdWxHeupVL6BhXNUefGZZDDx8hiEZwW32c5oNbF9Kj8">
+    
+    <label class="campo"><span>Apartamento</span>
+      <input type="text" id="apartamento" name="apartamento" list="apartamentos" value="101" inputmode="text">
+    </label>
+    <datalist id="apartamentos"><option value="101"><option value="102"><option value="103"><option value="104"><option value="201"><option value="202"><option value="203"><option value="204"><option value="301"><option value="302"><option value="303"><option value="304"><option value="401"><option value="402"><option value="403"><option value="404"><option value="501"><option value="502"><option value="503"><option value="504"><option value="601"><option value="602"><option value="603"><option value="604"></datalist>
+    <div id="moradores" aria-live="polite">
+<div style="margin-top:12px" data-principal="Maria Souza">
+  <p class="pequeno suave" style="margin-bottom:8px">Moradores do apto 101</p>
+  <div class="chips">
+    <button type="button" class="chip" aria-pressed="false" data-nome="Maria Souza">Maria Souza</button>
+    <button type="button" class="chip" aria-pressed="false" data-nome="Pedro">Pedro</button><button type="button" class="chip" aria-pressed="false" data-nome="Lúcia">Lúcia</button>
+  </div>
+</div>
+
+</div>
+
+    <label class="campo"><span>Nome na etiqueta</span>
+      <input type="text" id="nome_etiqueta" name="nome_etiqueta" value="">
+      <span class="ajuda">Como está escrito na caixa.</span>
+    </label>
+
+    <label class="marcar caixa-marcar" style="margin-top:18px">
+      <input type="checkbox" name="sem_cadastro" id="sem_cadastro" value="1" >
+      <span>Destinatário sem cadastro</span>
+    </label>
+    <p id="resumo" class="aviso info" style="margin-top:18px" hidden></p>
+
+    <div class="tela-rodape" style="padding-left:0;padding-right:0;margin-top:auto">
+      <button type="submit" class="btn btn-largo btn-grande">Registrar e avisar</button>
+    </div>
+  </form>
+</div>
+
+
+<script>
+{
+  const apto = document.getElementById("apartamento");
+  const alvo = document.getElementById("moradores");
+  const nome = document.getElementById("nome_etiqueta");
+  const sem = document.getElementById("sem_cadastro");
+  const resumo = document.getElementById("resumo");
+  let espera;
+
+  function atualizarResumo() {
+    const principal = alvo.querySelector("[data-principal]");
+    if (sem.checked || !principal) {
+      resumo.hidden = !apto.value.trim();
+      resumo.className = "aviso atencao";
+      resumo.textContent = "Ninguém será avisado. A encomenda fica como \"sem cadastro\" até a pessoa se cadastrar.";
+    } else {
+      resumo.hidden = false;
+      resumo.className = "aviso info";
+      resumo.textContent = principal.dataset.principal + " recebe o aviso com o código assim que você registrar.";
+    }
+  }
+  function ligarChips() {
+    alvo.querySelectorAll(".chip").forEach(chip => chip.addEventListener("click", () => {
+      alvo.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "false"));
+      chip.setAttribute("aria-pressed", "true");
+      nome.value = chip.dataset.nome;
+      sem.checked = false;
+      atualizarResumo();
+    }));
+  }
+  function buscar() {
+    Promise.reject("previa" + encodeURIComponent(apto.value))
+      .then(r => r.text()).then(html => { alvo.innerHTML = html; ligarChips(); atualizarResumo(); })
+      .catch(() => {});
+  }
+  apto.addEventListener("input", () => { clearTimeout(espera); espera = setTimeout(buscar, 250); });
+  sem.addEventListener("change", atualizarResumo);
+  ligarChips(); atualizarResumo();
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14223D">
+  <meta name="robots" content="noindex, nofollow">
+  <title>DesceAí · Encomendas na portaria, sem caderno e sem interfone</title>
+  
+  <meta name="description" content="A DesceAí avisa o morador assim que a encomenda chega e registra cada retirada com código. Simples para o porteiro, seguro para o condomínio.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="DesceAí">
+  <meta property="og:title" content="DesceAí · Encomendas na portaria, sem caderno e sem interfone">
+  <meta property="og:description" content="Aviso no celular do morador, retirada com código e tudo registrado. Para condomínios.">
+  <meta property="og:url" content="http://localhost:8000/">
+  <meta property="og:image" content="http://localhost:8000/static/marca/compartilhar.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="static/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="static/fontes/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="static/marca/desceai-simbolo.svg" type="image/svg+xml">
+  <link rel="icon" href="static/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="static/marca/icone-180.png">
+  <link rel="stylesheet" href="static/app/app.css">
+  <link rel="stylesheet" href="static/app/site.css">
+</head>
+<body class="site"><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+  <span>Prévia navegável · dados de exemplo</span>
+  <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
+  <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
+  <a href="cadastro.html" style="color:#F79A5B;text-decoration:none">Morador</a>
+  <a href="sindico-pin.html" style="color:#F79A5B;text-decoration:none">Síndico</a>
+  <a href="painel.html" style="color:#F79A5B;text-decoration:none">Administrador</a>
+  <a href="index.html" style="color:#FFFFFF;font-weight:700;text-decoration:none">Todas as telas</a>
+</div>
+<script>
+document.addEventListener("submit", function (e) {
+  var f = e.target;
+  if (!f || !f.dataset || !f.dataset.destino) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  location.href = f.dataset.destino;
+}, true);
+</script>
+
+
+<a class="sr-only" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-topo">
+  <div class="conteudo">
+    <a href="inicio.html" aria-label="DesceAí, página inicial"><img class="logo" src="static/marca/desceai-logo.svg" alt="DesceAí" width="110" height="32"></a>
+    <nav aria-label="Seções">
+      <a href="inicio.html#como-funciona">Como funciona</a>
+      <a href="inicio.html#seguranca">Segurança</a>
+      <a href="inicio.html#duvidas">Dúvidas</a>
+    </nav>
+    <div class="direita">
+      <a class="entrar" href="entrar.html">Entrar</a>
+      <a class="btn" href="demonstracao.html">Solicitar demonstração</a>
+    </div>
+  </div>
+</header>
+<main id="conteudo">
+
+<section class="hero">
+  <div class="conteudo">
+    <div>
+      <p class="selo">Gestão de encomendas para condomínios</p>
+      <h1>Encomendas na portaria, sem caderno e sem interfone.</h1>
+      <p class="lead">A DesceAí avisa o morador assim que a encomenda chega e registra cada retirada com código. Simples para o porteiro, seguro para o condomínio.</p>
+      <div class="acoes">
+        <a class="btn btn-grande" href="demonstracao.html">Solicitar demonstração</a>
+        <a class="btn btn-claro btn-grande" href="#como-funciona">Como funciona <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+      </div>
+      <ul class="vantagens">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+Morador não baixa aplicativo</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+Funciona no celular da portaria</li>
+      </ul>
+    </div>
+    <figure class="foto">
+      <img src="static/img/casal-recebendo-1200.webp" srcset="static/img/casal-recebendo-760.webp 760w, static/img/casal-recebendo-1200.webp 1200w" sizes="(max-width: 960px) 100vw, 560px" width="1200" height="675" alt="Moradora sorridente recebendo uma caixa de papelão na porta de casa" fetchpriority="high" style="object-position:42% 50%">
+      <div class="notificacao" aria-hidden="true">
+        <img src="static/marca/icone-180.png" alt="" width="34" height="34">
+        <b>DesceAí</b><time>agora</time>
+        <p>Chegou encomenda pra você na portaria. Código: <b>482 913</b></p>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="secao cinza" id="como-funciona">
+  <div class="conteudo dupla">
+    <figure class="foto">
+      <img src="static/img/portaria-torre-b-1200.webp" srcset="static/img/portaria-torre-b-760.webp 760w, static/img/portaria-torre-b-1200.webp 1200w" sizes="(max-width: 960px) 100vw, 540px" width="1200" height="675" alt="Porteira entregando uma caixa a um morador no balcão da portaria" loading="lazy" style="aspect-ratio:16/11;object-position:45% 50%">
+      <div class="notificacao simples" aria-hidden="true">
+        <img src="static/marca/icone-180.png" alt="" width="30" height="30">
+        <b>Chegou encomenda pra você</b>
+        <p>Código de retirada: 482 913</p>
+      </div>
+    </figure>
+    <div>
+      <p class="rotulo-secao">Como funciona</p>
+      <h2>A caixa chega. O morador fica sabendo na hora.</h2>
+      <ol class="passos">
+        <li><span class="n">1</span><div><h3>O porteiro registra</h3><p>Apartamento e nome da etiqueta, no celular da portaria. O sistema dá um número para escrever na caixa.</p></div></li>
+        <li><span class="n">2</span><div><h3>O morador é avisado</h3><p>Recebe no celular um código de 6 dígitos. Se esquecer, recebe um lembrete depois de 2 dias.</p></div></li>
+        <li><span class="n">3</span><div><h3>Retira com o código</h3><p>Ele mesmo ou alguém da casa. O porteiro confere e confirma, e fica registrado quem levou e quando.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="secao" id="produto">
+  <div class="conteudo">
+    <div class="centro">
+      <p class="rotulo-secao">O produto</p>
+      <h2>Uma página simples para o síndico. Uma tela simples para a portaria.</h2>
+    </div>
+    <figure class="vitrine" aria-label="Ilustração da página do síndico e da tela de entrega da portaria">
+      <div class="navegador" aria-hidden="true">
+        <div class="barra"><span></span><span></span><span></span></div>
+        <div class="miolo">
+          <div class="linha-topo">
+            <div><img src="static/marca/desceai-logo.svg" alt="" width="80" height="23" style="height:23px;width:auto"><h3 style="margin-top:14px">Aguardando aprovação</h3><p class="suave pequeno">Todos vêm marcados. Desmarque quem você não reconhece.</p></div>
+            <div class="ocultar-celular botoes-falsos"><span class="falso-btn claro">Recusar</span><span class="falso-btn navy">Aprovar selecionados (3)</span></div>
+          </div>
+          <div class="tabela-caixa">
+            <table>
+              <thead><tr><th></th><th>Apto</th><th>Morador principal</th><th class="ocultar-celular">Pessoas da casa</th></tr></thead>
+              <tbody>
+                <tr><td><span class="caixinha"></span></td><td class="forte">81</td><td>Carla Mendes<br><span class="tag atencao sem-ponto ocultar-celular" style="margin-top:4px">Aprovar substitui o morador atual</span></td><td class="ocultar-celular">Rafael (marido), Lia (filha)</td></tr>
+                <tr><td><span class="caixinha"></span></td><td class="forte">113</td><td>João Pedro Alves</td><td class="ocultar-celular">Sônia (mãe)</td></tr>
+                <tr><td><span class="caixinha"></span></td><td class="forte">204</td><td>Renata Costa</td><td class="ocultar-celular">—</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="celular" aria-hidden="true">
+        <p class="sub">Portaria · turno de Paulo</p>
+        <h3>Confirmar retirada</h3>
+        <div class="digitos"><span>4</span><span>8</span><span>2</span><span>9</span><span>1</span><span>3</span></div>
+        <div class="valido"><b>Código válido</b>Apto 142 · caixas 412 e 415</div>
+        <span class="falso-btn">Confirmar entrega</span>
+      </div>
+      <figcaption class="sr-only">À esquerda, a página do síndico com cadastros de moradores aguardando aprovação. À direita, a tela da portaria confirmando uma retirada com o código de 6 dígitos.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="secao escura" id="seguranca">
+  <img class="fundo" src="static/img/entrada-condominio-1100.webp" srcset="static/img/entrada-condominio-1100.webp 1100w, static/img/entrada-condominio-1920.webp 1920w" sizes="100vw" alt="" loading="lazy" width="1920" height="1081">
+  <div class="conteudo">
+    <p class="rotulo-secao">Segurança e privacidade</p>
+    <h2>A encomenda certa, na mão certa.</h2>
+    <p class="lead" style="margin-top:14px">Guardamos só o necessário para avisar e entregar. Nada além disso.</p>
+    <ul class="garantias">
+      <li><span class="icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+</span><h3>Código de uso único</h3><p>Deixa de valer no momento da entrega.</p></li>
+      <li><span class="icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+</span><h3>Tentativas limitadas</h3><p>Cinco erros seguidos bloqueiam a tela por 10 minutos.</p></li>
+      <li><span class="icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="6" height="14" rx="1"/><rect x="14" y="5" width="6" height="14" rx="1"/></svg>
+</span><h3>Dados separados</h3><p>Cada condomínio enxerga apenas os próprios dados.</p></li>
+      <li><span class="icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
+</span><h3>Cada porteiro identificado</h3><p>Entrada com nome e PIN no início de cada turno.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="secao" id="duvidas">
+  <div class="conteudo faq">
+    <div class="lado">
+      <h2>Perguntas frequentes</h2>
+      <p>Não achou sua dúvida? <a href="demonstracao.html"><strong>Fale com a gente</strong></a>.</p>
+    </div>
+    <div class="perguntas">
+      <details open><summary>O morador precisa baixar algum aplicativo?</summary><p>Não. Ele recebe o aviso por mensagem no celular e faz o cadastro pelo navegador, lendo o QR code do prédio.</p></details>
+      <details><summary>E se a encomenda for para alguém sem cadastro?</summary><p>O porteiro registra normalmente e a encomenda fica marcada como "sem cadastro". Quando a pessoa se cadastra e o síndico aprova, ela recebe o código na hora.</p></details>
+      <details><summary>Outra pessoa pode retirar por mim?</summary><p>Pode. No cadastro você inclui quem mora com você. Só você recebe o código, mas qualquer pessoa com o código pode retirar, e o porteiro registra quem levou.</p></details>
+      <details><summary>O porteiro precisa de computador?</summary><p>Não. Funciona no navegador do celular da portaria, Android ou iPhone, e fica salvo na tela inicial como um aplicativo. É preciso internet.</p></details>
+      <details><summary>Quem aprova os cadastros dos moradores?</summary><p>O síndico, por um link que chega no celular dele. Todos os pedidos vêm marcados; ele desmarca quem não reconhece e aprova o resto de uma vez.</p></details>
+      <details><summary>E se o celular da portaria for perdido?</summary><p>Desconectamos o aparelho na hora e geramos uma senha nova. Mesmo com o celular em mãos, ninguém entrega encomenda sem o PIN de um porteiro.</p></details>
+      <details><summary>Como é calculado o valor?</summary><p>Uma taxa de implantação e uma mensalidade fixa por condomínio, de acordo com o tamanho do prédio e o volume de encomendas. Não cobramos por porteiro nem por morador.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="conteudo" aria-labelledby="chamada-titulo">
+  <div class="chamada">
+    <img src="static/img/condominio-entardecer-1600.webp" srcset="static/img/condominio-entardecer-900.webp 900w, static/img/condominio-entardecer-1600.webp 1600w" sizes="(max-width: 1200px) 100vw, 1130px" alt="" loading="lazy" width="1600" height="900">
+    <div class="dentro">
+      <h2 id="chamada-titulo">Pronto para organizar a portaria?</h2>
+      <p>Uma mensalidade fixa por condomínio, de acordo com o tamanho do prédio. Mostramos tudo funcionando com a rotina do seu condomínio.</p>
+      <div class="acoes">
+        <a class="btn btn-laranja btn-grande" href="demonstracao.html">Solicitar demonstração</a>
+        <a class="btn btn-contorno-claro btn-grande" href="proposta.html">Pedir proposta</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-rodape">
+  <div class="conteudo">
+    <img class="logo" src="static/marca/desceai-logo-claro.svg" alt="DesceAí" width="90" height="26">
+    <nav aria-label="Institucional">
+      <a href="privacidade.html">Privacidade</a>
+      <a href="termos.html">Termos de uso</a>
+      <a href="demonstracao.html">Contato</a>
+      
+    </nav>
+    <p class="direitos">© 2026 DesceAí</p>
+  </div>
+</footer>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"DesceAí","url":"http://localhost:8000/","logo":"http://localhost:8000/static/marca/icone-512.png"}
+</script>
+
+
+</body>
+</html>

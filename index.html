@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Todas as telas · DesceAí</title>
+<link rel="icon" href="static/marca/desceai-simbolo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="static/app/app.css">
+<link rel="stylesheet" href="static/app/site.css">
+<style>
+  .grupos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 20px; margin-top: 32px; }
+  .grupo { padding: 22px; }
+  .grupo h2 { font-size: 1.3rem; display: flex; align-items: center; gap: 10px; }
+  .grupo > p { color: var(--suave); margin: 6px 0 14px; font-size: .95rem; }
+  .grupo ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 2px; }
+  .grupo a { display: flex; justify-content: space-between; gap: 10px; padding: 10px 12px; border-radius: 10px; text-decoration: none; color: var(--navy); }
+  .grupo a:hover { background: var(--fundo); }
+  .grupo a span { color: var(--suave); font-size: .88rem; text-align: right; }
+  .entrada { display: inline-flex; margin-top: 14px; }
+  .dica { margin-top: 26px; }
+</style>
+</head>
+<body class="site">
+<div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+  <span>Prévia navegável · dados de exemplo</span>
+  <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
+  <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
+  <a href="cadastro.html" style="color:#F79A5B;text-decoration:none">Morador</a>
+  <a href="sindico-pin.html" style="color:#F79A5B;text-decoration:none">Síndico</a>
+  <a href="painel.html" style="color:#F79A5B;text-decoration:none">Administrador</a>
+  <a href="index.html" style="color:#FFFFFF;font-weight:700;text-decoration:none">Todas as telas</a>
+</div>
+<script>
+document.addEventListener("submit", function (e) {
+  var f = e.target;
+  if (!f || !f.dataset || !f.dataset.destino) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  location.href = f.dataset.destino;
+}, true);
+</script>
+
+<main class="conteudo" style="padding-top:40px;padding-bottom:64px">
+  <h1 style="font-size:clamp(2.1rem,4.4vw,3rem)">Todas as telas da DesceAí</h1>
+  <p class="lead" style="margin-top:12px">Comece por uma área e navegue como no sistema de verdade: os links e botões levam para a próxima tela. Os dados são de exemplo.</p>
+  <p class="aviso info dica">Na prévia não precisa de senha, PIN nem código: deixe em branco ou digite qualquer coisa e toque no botão. No sistema publicado, só os corretos funcionam.</p>
+
+  <div class="grupos">
+    <section class="cartao grupo">
+      <h2>Administrador</h2>
+      <p>Só para você. Barra lateral com Condomínios, Mensagens, Cobrança e Contatos.</p>
+      <ol>
+        <li><a href="painel.html">Condomínios <span>números do mês</span></a></li>
+        <li><a href="painel-c1.html">Condomínio aberto <span>painel lateral</span></a></li>
+        <li><a href="painel-novo.html">Novo condomínio <span>cadastro completo</span></a></li>
+        <li><a href="painel-criado.html">Condomínio cadastrado <span>senha da portaria</span></a></li>
+        <li><a href="painel-editar-1.html">Editar dados e contrato</a></li>
+        <li><a href="painel-qr-1.html">Cartaz com QR code</a></li>
+        <li><a href="painel-link-enviado.html">Reenviar link ao síndico</a></li>
+        <li><a href="painel-senha-nova.html">Redefinir senha da portaria</a></li>
+        <li><a href="painel-mensagens.html">Mensagens</a></li>
+        <li><a href="painel-mensagens-falhas.html">Falhas de envio</a></li>
+        <li><a href="painel-cobranca.html">Cobrança <span>mês atual</span></a></li>
+        <li><a href="painel-cobranca-anterior.html">Cobrança <span>mês anterior</span></a></li>
+        <li><a href="painel-cobranca-pago.html">Pagamento marcado como pago</a></li>
+        <li><a href="painel-contatos.html">Contatos do site</a></li>
+      </ol>
+    </section>
+
+    <section class="cartao grupo">
+      <h2>Portaria</h2>
+      <p>No celular da portaria. O login fica salvo; o porteiro entra com nome e PIN no turno.</p>
+      <ol>
+        <li><a href="entrar.html">Entrar <span>feito uma vez só</span></a></li>
+        <li><a href="portaria-turno.html">Início do turno <span>nome e PIN</span></a></li>
+        <li><a href="portaria-inicio.html">Tela inicial <span>na portaria</span></a></li>
+        <li><a href="portaria-sem-cadastro.html">Só "sem cadastro"</a></li>
+        <li><a href="portaria-receber.html">Receber encomenda</a></li>
+        <li><a href="portaria-recebida.html">Encomenda registrada <span>número da caixa</span></a></li>
+        <li><a href="portaria-entregar.html">Entregar <span>código de 6 números</span></a></li>
+        <li><a href="portaria-conferir.html">Conferir e entregar</a></li>
+        <li><a href="portaria-entregue.html">Entrega confirmada</a></li>
+        <li><a href="portaria-reenviado.html">Aviso reenviado</a></li>
+        <li><a href="portaria-qr.html">QR code para quem não tem cadastro</a></li>
+      </ol>
+    </section>
+
+    <section class="cartao grupo">
+      <h2>Síndico</h2>
+      <p>Pelo "Entrar" do site (celular e PIN) ou pelo link que chega no celular.</p>
+      <ol>
+        <li><a href="entrar-sindico.html">Entrar pelo site <span>celular e PIN</span></a></li>
+        <li><a href="sindico-pin.html">PIN do síndico <span>pelo link recebido</span></a></li>
+        <li><a href="sindico.html">Aprovar cadastros e moradores</a></li>
+        <li><a href="sindico-aprovado.html">Cadastros aprovados</a></li>
+        <li><a href="sindico-removido.html">Morador removido</a></li>
+      </ol>
+    </section>
+
+    <section class="cartao grupo">
+      <h2>Morador</h2>
+      <p>Aberto pelo QR code do prédio. Não instala nada.</p>
+      <ol>
+        <li><a href="cadastro.html">Cadastro <span>com as pessoas da casa</span></a></li>
+        <li><a href="cadastro-confirmar.html">Confirmar celular</a></li>
+        <li><a href="cadastro-pronto.html">Cadastro enviado</a></li>
+      </ol>
+    </section>
+
+    <section class="cartao grupo">
+      <h2>Site</h2>
+      <p>Para apresentar e vender a DesceAí.</p>
+      <ol>
+        <li><a href="inicio.html">Página inicial</a></li>
+        <li><a href="demonstracao.html">Solicitar demonstração</a></li>
+        <li><a href="proposta.html">Pedir proposta</a></li>
+        <li><a href="demonstracao-enviado.html">Pedido recebido</a></li>
+        <li><a href="privacidade.html">Aviso de privacidade</a></li>
+        <li><a href="termos.html">Termos de uso</a></li>
+      </ol>
+    </section>
+  </div>
+</main>
+</body>
+</html>

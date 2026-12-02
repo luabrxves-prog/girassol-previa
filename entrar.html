@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14223D">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Entrar · DesceAí</title>
+  
+  <link rel="preload" href="static/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="static/fontes/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="static/marca/desceai-simbolo.svg" type="image/svg+xml">
+  <link rel="icon" href="static/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="static/marca/icone-180.png">
+  <link rel="stylesheet" href="static/app/app.css">
+  
+</head>
+<body><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+  <span>Prévia navegável · dados de exemplo</span>
+  <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
+  <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
+  <a href="cadastro.html" style="color:#F79A5B;text-decoration:none">Morador</a>
+  <a href="sindico-pin.html" style="color:#F79A5B;text-decoration:none">Síndico</a>
+  <a href="painel.html" style="color:#F79A5B;text-decoration:none">Administrador</a>
+  <a href="index.html" style="color:#FFFFFF;font-weight:700;text-decoration:none">Todas as telas</a>
+</div>
+<script>
+document.addEventListener("submit", function (e) {
+  var f = e.target;
+  if (!f || !f.dataset || !f.dataset.destino) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  location.href = f.dataset.destino;
+}, true);
+</script>
+
+
+<div class="tela">
+  <header class="tela-topo"><a href="inicio.html"><img class="logo" src="static/marca/desceai-logo.svg" alt="DesceAí — página inicial" width="112" height="32"></a></header>
+  <form novalidate action="index.html" data-destino="index.html" method="post" class="tela-corpo">
+    <input type="hidden" name="csrfmiddlewaretoken" value="wrMCOKig0z18M5YIL4gFjRHkxrWWX7SdldsE87MtWEEo6T7hIQuWedx4svBJLftK">
+    <div class="aviso info" style="margin-bottom:18px"><strong>Prévia: não precisa de senha.</strong> Escolha onde entrar:<div style="display:grid;gap:8px;margin-top:12px"><a class="btn btn-largo" href="painel.html">Entrar como administrador</a><a class="btn btn-claro btn-largo" href="portaria-turno.html">Entrar como portaria</a><a class="btn btn-claro btn-largo" href="sindico-pin.html">Entrar como síndico</a></div></div><h1>Entrar</h1>
+    <nav class="abas-entrar" aria-label="Tipo de acesso">
+  <a href="entrar.html" aria-current="page">Portaria ou administração</a>
+  <a href="entrar-sindico.html" >Síndico</a>
+</nav>
+
+    <p class="suave" style="margin:0 0 20px">No celular da portaria, entre uma vez só: o acesso fica salvo.</p>
+    
+    <label class="campo"><span>Usuário</span>
+      <input type="text" name="username" autocomplete="username" autocapitalize="none" value=""></label>
+    <label class="campo"><span>Senha</span>
+      <input type="password" name="password" autocomplete="current-password"></label>
+    <input type="hidden" name="next" value="">
+    <button type="submit" class="btn btn-largo btn-grande" style="margin-top:24px">Entrar</button>
+  </form>
+</div>
+
+
+</body>
+</html>

@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14223D">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Portaria · DesceAí</title>
+  
+  <link rel="preload" href="static/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="static/fontes/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="static/marca/desceai-simbolo.svg" type="image/svg+xml">
+  <link rel="icon" href="static/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="static/marca/icone-180.png">
+  <link rel="stylesheet" href="static/app/app.css">
+  
+</head>
+<body><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+  <span>Prévia navegável · dados de exemplo</span>
+  <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
+  <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
+  <a href="cadastro.html" style="color:#F79A5B;text-decoration:none">Morador</a>
+  <a href="sindico-pin.html" style="color:#F79A5B;text-decoration:none">Síndico</a>
+  <a href="painel.html" style="color:#F79A5B;text-decoration:none">Administrador</a>
+  <a href="index.html" style="color:#FFFFFF;font-weight:700;text-decoration:none">Todas as telas</a>
+</div>
+<script>
+document.addEventListener("submit", function (e) {
+  var f = e.target;
+  if (!f || !f.dataset || !f.dataset.destino) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  location.href = f.dataset.destino;
+}, true);
+</script>
+
+
+<div class="tela">
+  <header class="tela-topo">
+  <div>
+    <img class="logo" src="static/marca/desceai-logo.svg" alt="DesceAí" width="112" height="32">
+    <p class="sub">Turno de Paulo</p>
+  </div>
+  
+  <form novalidate action="portaria-turno.html" data-destino="portaria-turno.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z"><button class="link-acao navy" type="submit">Trocar turno</button></form>
+  
+</header>
+
+  <main class="tela-corpo">
+    <div class="mensagens-topo"><div class="aviso success" role="status">2 encomendas entregues para Maria Souza.</div></div>
+    <nav class="atalhos" aria-label="Ações">
+      <a class="atalho receber" href="portaria-receber.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+Receber</a>
+      <a class="atalho entregar" href="portaria-entregar.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+Entregar</a>
+    </nav>
+
+    <div class="secao-titulo">
+      <h2>Na portaria</h2>
+      <span class="suave">28 encomendas</span>
+    </div>
+    <form novalidate action="portaria-inicio.html" data-destino="portaria-inicio.html" method="get" class="busca" role="search" style="margin-bottom:12px">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+
+      <label class="sr-only" for="q">Buscar apto ou nome</label>
+      <input type="search" id="q" name="q" value="" placeholder="Buscar apto ou nome">
+    </form>
+    <p style="margin:-4px 0 12px"><a href="portaria-sem-cadastro.html">2 sem cadastro</a></p>
+
+    <ul class="lista cartao">
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>98</strong></div>
+        <div class="item-info">
+          <strong>Apto 802 · Morador sem cadastro</strong>
+          <div class="linha2">
+            <span>há 1 min</span>
+            <span class="tag neutra sem-ponto">Sem cadastro</span>
+            
+          </div>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>97</strong></div>
+        <div class="item-info">
+          <strong>Apto 802 · Morador sem cadastro</strong>
+          <div class="linha2">
+            <span>há 1 min</span>
+            <span class="tag neutra sem-ponto">Sem cadastro</span>
+            
+          </div>
+        </div>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>86</strong></div>
+        <div class="item-info">
+          <strong>Apto 102 · João Lima</strong>
+          <div class="linha2">
+            <span>há 1 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 102" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>92</strong></div>
+        <div class="item-info">
+          <strong>Apto 402 · Thiago Pereira</strong>
+          <div class="linha2">
+            <span>há 2 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 402" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>46</strong></div>
+        <div class="item-info">
+          <strong>Apto 304 · Bruno Carvalho</strong>
+          <div class="linha2">
+            <span>há 2 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 304" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>62</strong></div>
+        <div class="item-info">
+          <strong>Apto 504 · Pedro Alves</strong>
+          <div class="linha2">
+            <span>há 3 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 504" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>53</strong></div>
+        <div class="item-info">
+          <strong>Apto 403 · Fernanda Lopes</strong>
+          <div class="linha2">
+            <span>há 4 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 403" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>38</strong></div>
+        <div class="item-info">
+          <strong>Apto 501 · Maria Souza</strong>
+          <div class="linha2">
+            <span>há 4 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 501" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>30</strong></div>
+        <div class="item-info">
+          <strong>Apto 203 · Julia Martins</strong>
+          <div class="linha2">
+            <span>há 4 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 203" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>19</strong></div>
+        <div class="item-info">
+          <strong>Apto 403 · Fernanda Lopes</strong>
+          <div class="linha2">
+            <span>há 5 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 403" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>8</strong></div>
+        <div class="item-info">
+          <strong>Apto 503 · Ana Costa</strong>
+          <div class="linha2">
+            <span>há 5 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 503" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>44</strong></div>
+        <div class="item-info">
+          <strong>Apto 404 · Gustavo Moreira</strong>
+          <div class="linha2">
+            <span>há 5 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 404" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>50</strong></div>
+        <div class="item-info">
+          <strong>Apto 404 · Gustavo Moreira</strong>
+          <div class="linha2">
+            <span>há 11 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 404" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>45</strong></div>
+        <div class="item-info">
+          <strong>Apto 504 · Pedro Alves</strong>
+          <div class="linha2">
+            <span>há 11 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 504" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>12</strong></div>
+        <div class="item-info">
+          <strong>Apto 303 · Camila Ribeiro</strong>
+          <div class="linha2">
+            <span>há 11 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 303" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>27</strong></div>
+        <div class="item-info">
+          <strong>Apto 604 · Rafael Gomes</strong>
+          <div class="linha2">
+            <span>há 11 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 604" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>16</strong></div>
+        <div class="item-info">
+          <strong>Apto 103 · Ana Costa</strong>
+          <div class="linha2">
+            <span>há 12 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 103" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>91</strong></div>
+        <div class="item-info">
+          <strong>Apto 101 · Maria Souza</strong>
+          <div class="linha2">
+            <span>há 16 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 101" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>41</strong></div>
+        <div class="item-info">
+          <strong>Apto 501 · Maria Souza</strong>
+          <div class="linha2">
+            <span>há 16 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 501" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>17</strong></div>
+        <div class="item-info">
+          <strong>Apto 102 · João Lima</strong>
+          <div class="linha2">
+            <span>há 17 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 102" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>73</strong></div>
+        <div class="item-info">
+          <strong>Apto 204 · Rafael Gomes</strong>
+          <div class="linha2">
+            <span>há 17 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 204" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>49</strong></div>
+        <div class="item-info">
+          <strong>Apto 104 · Pedro Alves</strong>
+          <div class="linha2">
+            <span>há 19 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 104" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>70</strong></div>
+        <div class="item-info">
+          <strong>Apto 602 · Lucas Rocha</strong>
+          <div class="linha2">
+            <span>há 19 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 602" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>42</strong></div>
+        <div class="item-info">
+          <strong>Apto 203 · Julia Martins</strong>
+          <div class="linha2">
+            <span>há 20 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 203" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>4</strong></div>
+        <div class="item-info">
+          <strong>Apto 503 · Ana Costa</strong>
+          <div class="linha2">
+            <span>há 23 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 503" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>26</strong></div>
+        <div class="item-info">
+          <strong>Apto 603 · Julia Martins</strong>
+          <div class="linha2">
+            <span>há 23 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 603" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>34</strong></div>
+        <div class="item-info">
+          <strong>Apto 601 · Carla Dias</strong>
+          <div class="linha2">
+            <span>há 23 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 601" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>90</strong></div>
+        <div class="item-info">
+          <strong>Apto 401 · Larissa Melo</strong>
+          <div class="linha2">
+            <span>há 1 dia</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="Ta0OtLiNd7LQlx6A7kIKtnDVO3hcoNuXLFDcT9hbmsNGvFMphZWzlsC4F9en8C2Z">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 401" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+    </ul>
+    <p class="pequeno suave" style="margin-top:18px">Alguém sem cadastro? <a href="portaria-qr.html">Mostrar QR code de cadastro</a></p>
+  </main>
+</div>
+
+
+</body>
+</html>

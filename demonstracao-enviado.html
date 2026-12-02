@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14223D">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Solicitar demonstração · DesceAí</title>
+  
+  <meta name="description" content="Peça uma demonstração da DesceAí: veja o registro de encomendas, o aviso ao morador e a retirada com código funcionando na rotina do seu condomínio.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="DesceAí">
+  <meta property="og:title" content="DesceAí · Encomendas na portaria, sem caderno e sem interfone">
+  <meta property="og:description" content="Aviso no celular do morador, retirada com código e tudo registrado. Para condomínios.">
+  <meta property="og:url" content="http://localhost:8000/demonstracao/">
+  <meta property="og:image" content="http://localhost:8000/static/marca/compartilhar.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="static/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="static/fontes/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="static/marca/desceai-simbolo.svg" type="image/svg+xml">
+  <link rel="icon" href="static/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="static/marca/icone-180.png">
+  <link rel="stylesheet" href="static/app/app.css">
+  <link rel="stylesheet" href="static/app/site.css">
+</head>
+<body class="site"><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+  <span>Prévia navegável · dados de exemplo</span>
+  <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
+  <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
+  <a href="cadastro.html" style="color:#F79A5B;text-decoration:none">Morador</a>
+  <a href="sindico-pin.html" style="color:#F79A5B;text-decoration:none">Síndico</a>
+  <a href="painel.html" style="color:#F79A5B;text-decoration:none">Administrador</a>
+  <a href="index.html" style="color:#FFFFFF;font-weight:700;text-decoration:none">Todas as telas</a>
+</div>
+<script>
+document.addEventListener("submit", function (e) {
+  var f = e.target;
+  if (!f || !f.dataset || !f.dataset.destino) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  location.href = f.dataset.destino;
+}, true);
+</script>
+
+
+<a class="sr-only" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-topo">
+  <div class="conteudo">
+    <a href="inicio.html" aria-label="DesceAí, página inicial"><img class="logo" src="static/marca/desceai-logo.svg" alt="DesceAí" width="110" height="32"></a>
+    <nav aria-label="Seções">
+      <a href="inicio.html#como-funciona">Como funciona</a>
+      <a href="inicio.html#seguranca">Segurança</a>
+      <a href="inicio.html#duvidas">Dúvidas</a>
+    </nav>
+    <div class="direita">
+      <a class="entrar" href="entrar.html">Entrar</a>
+      <a class="btn" href="demonstracao.html">Solicitar demonstração</a>
+    </div>
+  </div>
+</header>
+<main id="conteudo">
+<section class="pagina-form">
+  <div class="conteudo">
+    <div class="lado">
+      <h1 style="font-size:clamp(2.2rem,4.4vw,3.2rem)">Veja a DesceAí funcionando no seu condomínio</h1>
+      <p class="lead" style="margin-top:18px">Conte um pouco sobre o prédio. Entramos em contato para combinar a demonstração.</p>
+      <ul>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+Mostramos o registro na portaria, o aviso ao morador e a retirada com código.</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+Implantação e mensalidade fixa, de acordo com o tamanho do prédio.</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+Seus dados servem só para este contato.</li>
+      </ul>
+      
+    </div>
+
+    <div class="cartao form-demo" id="caixa-form">
+      
+      <div class="form-sucesso" role="status">
+        <div class="selo-ok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+</div>
+        <h2 style="font-size:1.6rem">Pedido recebido</h2>
+        <p class="suave" style="margin-top:10px">Obrigado! Vamos entrar em contato pelo celular informado.</p>
+        <a class="btn btn-claro" style="margin-top:20px" href="inicio.html">Voltar ao início</a>
+      </div>
+      
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-rodape">
+  <div class="conteudo">
+    <img class="logo" src="static/marca/desceai-logo-claro.svg" alt="DesceAí" width="90" height="26">
+    <nav aria-label="Institucional">
+      <a href="privacidade.html">Privacidade</a>
+      <a href="termos.html">Termos de uso</a>
+      <a href="demonstracao.html">Contato</a>
+      
+    </nav>
+    <p class="direitos">© 2026 DesceAí</p>
+  </div>
+</footer>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"DesceAí","url":"http://localhost:8000/","logo":"http://localhost:8000/static/marca/icone-512.png"}
+</script>
+
+
+<script>
+{
+  const form = document.getElementById("form-demo");
+  const wa = document.getElementById("link-whatsapp");
+  if (wa) wa.href += "?text=" + encodeURIComponent("Olá! Quero saber mais sobre a DesceAí para o meu condomínio.");
+  if (form) {
+    // Origem do contato (UTMs) e página
+    const params = new URLSearchParams(location.search);
+    ["utm_source", "utm_medium", "utm_campaign"].forEach(k => {
+      let v = params.get(k);
+      try { if (v) sessionStorage.setItem(k, v); else v = sessionStorage.getItem(k); } catch (e) {}
+      if (v) form.elements[k].value = v;
+    });
+    form.elements.pagina.value = location.pathname + location.search;
+
+    const botao = document.getElementById("enviar"), estado = document.getElementById("estado");
+    const textoBotao = botao.textContent;
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      form.querySelectorAll(".erro-campo").forEach(n => n.remove());
+      if (!form.reportValidity()) return;
+      botao.disabled = true; botao.textContent = "Enviando…"; estado.innerHTML = "";
+      try {
+        const r = await fetch(form.action || location.href, {
+          method: "POST", body: new FormData(form), headers: { "Accept": "application/json" },
+        });
+        const dados = await r.json();
+        if (dados.ok) {
+          document.getElementById("caixa-form").innerHTML =
+            '<div class="form-sucesso" role="status"><h2 style="font-size:1.6rem">Pedido recebido</h2>' +
+            '<p class="suave" style="margin-top:10px">Obrigado! Vamos entrar em contato pelo celular informado.</p></div>';
+          return;
+        }
+        if (dados.erros) {
+          Object.entries(dados.erros).forEach(([campo, msgs]) => {
+            const el = form.elements[campo];
+            const p = document.createElement("p"); p.className = "erro-campo"; p.textContent = msgs.join(" ");
+            if (el) { (el.closest("label") || el).after(p); } else { estado.appendChild(p); }
+          });
+          const primeiro = form.querySelector(".erro-campo"); if (primeiro) primeiro.scrollIntoView({ block: "center" });
+        } else {
+          estado.innerHTML = '<p class="aviso erro">' + (dados.erro || "Não foi possível enviar.") + "</p>";
+        }
+      } catch (err) {
+        estado.innerHTML = '<p class="aviso erro">Não foi possível enviar agora. Verifique sua conexão e tente de novo.</p>';
+      }
+      botao.disabled = false; botao.textContent = textoBotao;
+    });
+  }
+}
+</script>
+
+</body>
+</html>
