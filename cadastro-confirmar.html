@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#14223D">
   <meta name="robots" content="noindex, nofollow">
-  <title>Cadastro · Residencial Aurora · DesceAí</title>
+  <title>Confirmar celular · DesceAí</title>
   
   <link rel="preload" href="static/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="static/fontes/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
@@ -43,65 +43,18 @@ document.addEventListener("submit", function (e) {
   </div>
 </header>
 
-  <form novalidate action="cadastro-pronto.html" data-destino="cadastro-pronto.html" method="post" class="tela-corpo" novalidate style="display:flex;flex-direction:column">
-    <input type="hidden" name="csrfmiddlewaretoken" value="bnGL22jAxHqiMzli35gkMYT07rLK05wHqDI50KbzUuRxNDkgxHrCe5yBDFSxeh4d">
-    <h1 style="margin-bottom:20px">Cadastre-se para receber avisos de encomenda</h1>
+  <form novalidate action="cadastro-pronto.html" data-destino="cadastro-pronto.html" method="post" class="tela-corpo" autocomplete="off">
+    <input type="hidden" name="csrfmiddlewaretoken" value="tQjDaYOiVNWwnqoKuTgtjc0p1MbeRcNkJEnXah3pDd9V7o65wAvJG9lDO9JU9sFL">
+    <h1>Confirme seu celular</h1>
+    <p class="suave" style="margin:8px 0 20px">Enviamos um código de 6 números para (11) •••••-1234.</p>
     
-    <div class="grade-2">
-      <label class="campo" style="margin-top:0"><span>Apto</span><input type="text" name="apartamento" value="305" autocomplete="off" maxlength="30" id="id_apartamento"></label>
-      <label class="campo" style="margin-top:0"><span>Celular</span><input type="tel" name="telefone" value="(11) 99876-1234" inputmode="tel" autocomplete="tel-national" placeholder="(11) 98765-4321" maxlength="20" aria-invalid="true" aria-describedby="id_telefone_error" id="id_telefone"></label>
-    </div>
-    <ul class="errorlist" id="id_telefone_error"><li>Muitas tentativas para este número. Tente novamente em 1 hora.</li></ul>
-    <label class="campo"><span>Seu nome</span><input type="text" name="nome" value="Juliana Prado" autocomplete="name" maxlength="120" id="id_nome"></label>
-    
-
-    <p class="rotulo" style="margin-top:20px">Quem mora com você</p>
-    <ul class="lista cartao pessoas" id="pessoas">
-      
-      <li><div class="pessoa-linha">
-        <input type="text" name="pessoa_nome" placeholder="Nome" value="Caio Prado" aria-label="Nome">
-        <input type="text" name="pessoa_parentesco" placeholder="Parentesco" value="marido" aria-label="Parentesco" list="parentescos">
-        <button type="button" class="remover" aria-label="Remover pessoa">×</button>
-      </div></li>
-      
-      <li><div class="pessoa-linha">
-        <input type="text" name="pessoa_nome" placeholder="Nome" value="Helena" aria-label="Nome">
-        <input type="text" name="pessoa_parentesco" placeholder="Parentesco" value="filha" aria-label="Parentesco" list="parentescos">
-        <button type="button" class="remover" aria-label="Remover pessoa">×</button>
-      </div></li>
-      
-    </ul>
-    <datalist id="parentescos"><option value="marido"><option value="esposa"><option value="filho"><option value="filha"><option value="mãe"><option value="pai"><option value="irmão"><option value="irmã"><option value="avó"><option value="avô"></datalist>
-    <button type="button" class="link-acao adicionar" id="mais-pessoa" style="text-decoration:none;align-self:flex-start">+ Adicionar pessoa</button>
-
-    <p class="aviso laranja" style="margin-top:20px">Só você recebe o código. Quem mora com você pode retirar usando esse código.</p>
-
-    <label class="marcar" style="margin-top:20px"><input type="checkbox" name="aceite" id="id_aceite" checked><span>Li e aceito o <a href="privacidade.html" target="_blank" rel="noopener"><strong>aviso de privacidade</strong></a></span></label>
-    
-
-    <div class="tela-rodape" style="padding-left:0;padding-right:0;margin-top:auto">
-      <button type="submit" class="btn btn-largo btn-grande" style="margin-top:20px">Continuar</button>
-    </div>
+    <label class="campo"><span>Código</span>
+      <input type="text" name="codigo" inputmode="numeric" maxlength="6" autofocus autocomplete="one-time-code" style="font:700 1.6rem var(--titulo);letter-spacing:.35em;text-align:center"></label>
+    <button type="submit" class="btn btn-largo btn-grande" style="margin-top:20px">Confirmar</button>
+    <p class="suave pequeno" style="margin-top:16px">Não chegou? <a href="cadastro.html">Volte e confira o número</a>.</p>
   </form>
 </div>
 
-
-<script>
-{
-  const lista = document.getElementById("pessoas");
-  const modelo = lista.querySelector("li").cloneNode(true);
-  modelo.querySelectorAll("input").forEach(i => i.value = "");
-  const max = 8;
-  const ligar = li => li.querySelector(".remover").addEventListener("click", () => {
-    if (lista.children.length > 1) li.remove(); else li.querySelectorAll("input").forEach(i => i.value = "");
-  });
-  lista.querySelectorAll("li").forEach(ligar);
-  document.getElementById("mais-pessoa").addEventListener("click", () => {
-    if (lista.children.length >= max) return;
-    const novo = modelo.cloneNode(true); ligar(novo); lista.appendChild(novo); novo.querySelector("input").focus();
-  });
-}
-</script>
 
 </body>
 </html>

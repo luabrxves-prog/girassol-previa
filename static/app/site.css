@@ -27,20 +27,22 @@ body.site { background: var(--branco); font-size: 17px; }
 .hero h1 { margin-bottom: 22px; }
 .hero .acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 .vantagens { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 22px; padding: 0; list-style: none; color: var(--suave); font-size: .9rem; }
-.vantagens li { display: flex; align-items: center; gap: 6px; }
+.vantagens li { display: flex; align-items: center; gap: 8px; }
+.vantagens li::before, .papel-lista li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--laranja); flex: none; }
+.papel-lista li::before { margin-top: 10px; }
 .vantagens svg { color: var(--ok); }
 
 .foto { position: relative; margin: 0; }
 .foto img { display: block; width: 100%; height: auto; aspect-ratio: 6 / 5; object-fit: cover; border-radius: 24px; }
 .foto.larga img { aspect-ratio: 16 / 10; }
-.notificacao { position: absolute; left: 4%; bottom: 7%; width: min(320px, 80%); background: var(--branco); border-radius: 14px; padding: 12px 14px; display: grid; grid-template-columns: 34px 1fr auto; gap: 2px 10px; box-shadow: 0 10px 30px rgba(14, 26, 50, .18); font-size: .85rem; line-height: 1.35; }
+.notificacao { position: absolute; left: 4%; bottom: 7%; width: min(320px, 80%); background: var(--branco); border-radius: 14px; padding: 12px 14px; display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; box-shadow: 0 10px 30px rgba(14, 26, 50, .18); font-size: .85rem; line-height: 1.35; }
 .notificacao img { grid-row: span 2; width: 34px; height: 34px; border-radius: 9px; }
 .notificacao b { font-weight: 700; }
 .notificacao time { color: var(--suave); font-size: .78rem; }
-.notificacao p { grid-column: 2 / 4; color: var(--texto); }
-.notificacao.simples { grid-template-columns: 30px 1fr; width: auto; max-width: 75%; }
+.notificacao p { grid-column: 1 / 3; color: var(--texto); }
+.notificacao.simples { grid-template-columns: 1fr; width: auto; max-width: 75%; }
 .notificacao.simples img { width: 30px; height: 30px; }
-.notificacao.simples p { grid-column: 2; color: var(--suave); }
+.notificacao.simples p { grid-column: 1; color: var(--suave); }
 
 .site-topo .logo-claro { display: none; }
 
@@ -162,6 +164,8 @@ body.site { background: var(--branco); font-size: 17px; }
 .escura .rotulo-secao { color: #F79A5B; }
 .escura .lead { color: #C3CBDA; }
 .garantias { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; margin-top: 48px; list-style: none; padding: 0; }
+.garantias { border-top: 1px solid rgba(255,255,255,.14); padding-top: 28px; }
+.garantias li { border-left: 2px solid var(--laranja); padding-left: 14px; }
 .garantias .icone { width: 40px; height: 40px; border-radius: 10px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); display: inline-flex; align-items: center; justify-content: center; color: #F79A5B; margin-bottom: 14px; }
 .garantias h3 { font-size: 1.05rem; margin-bottom: 6px; }
 .garantias p { color: #C3CBDA; font-size: .95rem; }
@@ -253,42 +257,34 @@ body.site { background: var(--branco); font-size: 17px; }
   .site-rodape .direitos { margin-left: 0; width: 100%; }
 }
 
-.dica-arraste { display: none; }
-/* Página inicial no celular: mais curta e mais leve */
+/* Página inicial no celular: uma coisa de cada vez, sem telas sobrepostas */
 @media (max-width: 600px) {
   .secao { padding: 56px 0; }
   .site h1 { font-size: 2.15rem; line-height: 1.08; }
   .site h2 { font-size: 1.7rem; }
   .site .lead { font-size: 1.02rem; }
-  .hero-produto { padding: 28px 0 64px; }
+  .hero-produto { padding: 32px 0 40px; }
   .hero-produto h1 { margin-bottom: 14px; }
-  .hero-produto .acoes { margin-top: 22px; gap: 4px; }
-  .hero-produto .acoes .btn-contorno-claro { border: 0; min-height: 40px; font-size: .95rem; }
-  .hero-produto .vantagens { margin-top: 14px; gap: 6px 16px; font-size: .85rem; }
-  .hero-produto .conteudo { gap: 28px; }
-  /* Foto com a mensagem do WhatsApp por cima; a tela da portaria aparece mais abaixo, em "O produto" */
-  .palco { padding: 0 0 56px; }
+  .hero-produto .acoes { margin-top: 24px; }
+  .hero-produto .acoes .btn-contorno-claro { display: none; }
+  .hero-produto .vantagens { display: none; }
+  .hero-produto .conteudo { gap: 32px; }
+  .palco { padding: 0; }
   .palco-foto { aspect-ratio: 4 / 3; }
-  .palco-fone { display: none; }
-  .palco-zap { top: auto; bottom: 0; left: 14px; right: 14px; width: auto; }
-  /* Quem usa: os três cartões lado a lado, arrastando para o lado */
-  .papeis { display: flex; max-width: none; gap: 14px; margin: 32px -18px 0; padding: 0 18px 6px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
-  .papeis::-webkit-scrollbar { display: none; }
-  .papel { flex: 0 0 84%; scroll-snap-align: center; }
-  .papel-tela { min-height: 236px; }
-  .papel h3 { margin-top: 16px; }
-  .dica-arraste { display: block; text-align: center; color: #C3CBDA; font-size: .85rem; margin-top: 14px; }
-  /* O produto: celular por cima do canto da tela do computador */
-  .vitrine { margin-top: 32px; }
-  .celular { width: 205px; margin: -56px 4px 0 auto; padding: 12px 11px 14px; border-width: 7px; }
-  /* Segurança: dois por linha */
-  .garantias { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; margin-top: 32px; }
-  .garantias .icone { width: 34px; height: 34px; margin-bottom: 10px; }
+  .palco-fone, .palco-zap { display: none; }
+  .dupla .foto .notificacao { display: none; }
+  .papeis { gap: 28px; margin-top: 32px; }
+  .papel-tela { display: none; }
+  .papel h3 { margin-top: 0; }
+  .vitrine { margin-top: 28px; }
+  .navegador { display: none; }
+  .celular { position: static; width: 260px; margin: 0 auto; }
+  .garantias { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; margin-top: 28px; }
   .garantias h3 { font-size: .98rem; }
   .garantias p { font-size: .88rem; }
-  .escura.com-moldura { padding-bottom: 150px; }
-  .moldura { margin-top: -110px; }
-  .moldura .notificacao { left: 10px; right: 10px; bottom: 10px; width: auto; font-size: .8rem; }
+  .escura.com-moldura { padding-bottom: 130px; }
+  .moldura { margin-top: -90px; }
+  .moldura .notificacao { display: none; }
   .perguntas summary { font-size: 1rem; padding: 16px 32px 16px 0; }
   .chamada .acoes .btn { flex: 1 1 100%; }
 }
