@@ -47,7 +47,7 @@ Mensagens</a>
 Cobrança</a>
     <a href="painel-contatos.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
 Contatos<span class="contador">3</span></a>
-    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="CdLUFYHrGXD1VtbhT2avguLSwLWWHeXuIz7vWMJbgbJhBWfV5lK98SnaJW9HonUg"><button class="sair" type="submit">Sair</button></form>
+    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="bq9LdslI5QdCXAfaVSl4LZxb6Jx3z1biGU5hCHVVGMxetUNjERXdRTptCHTLQMBG"><button class="sair" type="submit">Sair</button></form>
   </nav>
   <main class="painel-conteudo">
     
@@ -57,8 +57,10 @@ Contatos<span class="contador">3</span></a>
 </div>
   <h1>Residencial Exemplo cadastrado</h1>
   <p style="margin-top:16px">Acesso do celular da portaria:</p>
-  <p style="margin-top:8px">Usuário: <strong>portaria-exemplo</strong><br>Senha: <span class="senha-uma-vez">BWzHIKCfr_DO</span></p>
+  <p style="margin-top:8px">Usuário: <strong>portaria-exemplo</strong><br>Senha: <span class="senha-uma-vez">Lyh-2soaiR3u</span></p>
   <p class="aviso atencao" style="margin-top:16px">Anote a senha agora: ela não aparece de novo. Se perder, use "Redefinir senha da portaria".</p>
+  <p style="margin-top:16px"><strong>Próximo passo:</strong> o síndico cadastra os porteiros na página dele. Envie o link para o celular do síndico.</p>
+  <form novalidate action="painel.html" data-destino="painel.html" method="post" style="margin-top:10px"><input type="hidden" name="csrfmiddlewaretoken" value="bq9LdslI5QdCXAfaVSl4LZxb6Jx3z1biGU5hCHVVGMxetUNjERXdRTptCHTLQMBG"><button class="btn btn-claro" type="submit">Enviar link ao síndico</button></form>
   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px">
     <a class="btn" href="#">Cartaz com QR code</a>
     <a class="btn btn-claro" href="painel.html">Ver condomínio</a>
@@ -67,6 +69,15 @@ Contatos<span class="contador">3</span></a>
 
   </main>
 </div>
+<script>
+/* No celular, cada linha de tabela vira um cartão: o rótulo de cada valor vem do cabeçalho da coluna. */
+document.querySelectorAll("table.cartoes").forEach(t => {
+  const rotulos = [...t.querySelectorAll("thead th")].map(th => th.textContent.trim());
+  t.querySelectorAll("tbody tr").forEach(tr => [...tr.children].forEach((td, i) => {
+    if (!td.hasAttribute("data-l") && !td.hasAttribute("colspan")) td.setAttribute("data-l", rotulos[i] || "");
+  }));
+});
+</script>
 
 
 </body>

@@ -47,14 +47,14 @@ Mensagens</a>
 Cobrança</a>
     <a href="painel-contatos.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
 Contatos<span class="contador">3</span></a>
-    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="JEwYOEK8VfXbNI4LZXOJtCXkBbgAxeQ3P0Sz5sMSvt3rtb8pbgonl0zCOmtlenNP"><button class="sair" type="submit">Sair</button></form>
+    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="wo3XeWKurT3vw12YUDGPJwtUFTSVgLFP1SZtDbkH2Pn72lA7DCiYPqlcbReDxw5d"><button class="sair" type="submit">Sair</button></form>
   </nav>
   <main class="painel-conteudo">
     
     
 <div class="cabecalho-secao"><div><h1>Novo condomínio</h1><p class="suave" style="margin-top:6px">Tudo num formulário: ao salvar, a conta da portaria e o QR code ficam prontos.</p></div></div>
 <form novalidate action="painel-criado.html" data-destino="painel-criado.html" method="post" class="cartao recheado" style="max-width:820px" autocomplete="off">
-  <input type="hidden" name="csrfmiddlewaretoken" value="JEwYOEK8VfXbNI4LZXOJtCXkBbgAxeQ3P0Sz5sMSvt3rtb8pbgonl0zCOmtlenNP">
+  <input type="hidden" name="csrfmiddlewaretoken" value="wo3XeWKurT3vw12YUDGPJwtUFTSVgLFP1SZtDbkH2Pn72lA7DCiYPqlcbReDxw5d">
   
   <h2>Condomínio e síndico</h2>
   <div class="grade-form">
@@ -113,14 +113,7 @@ Contatos<span class="contador">3</span></a>
 
 
 
-  
-<label class="campo "><span>Porteiros (um por linha: nome, PIN de 4 números)</span><textarea name="porteiros" cols="40" rows="4" placeholder="José, 1234
-Maria, 5678" id="id_porteiros">
-</textarea></label>
-
-
-
-  <p class="suave pequeno" style="margin-top:12px">A senha da portaria é gerada automaticamente e aparece uma única vez na próxima tela.</p>
+  <p class="suave pequeno" style="margin-top:12px">A senha da portaria é gerada automaticamente e aparece uma única vez na próxima tela. Os porteiros são cadastrados depois, pelo síndico.</p>
   <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap">
     <button type="submit" class="btn">Cadastrar condomínio</button>
     <a class="btn btn-claro" href="painel.html">Cancelar</a>
@@ -129,6 +122,15 @@ Maria, 5678" id="id_porteiros">
 
   </main>
 </div>
+<script>
+/* No celular, cada linha de tabela vira um cartão: o rótulo de cada valor vem do cabeçalho da coluna. */
+document.querySelectorAll("table.cartoes").forEach(t => {
+  const rotulos = [...t.querySelectorAll("thead th")].map(th => th.textContent.trim());
+  t.querySelectorAll("tbody tr").forEach(tr => [...tr.children].forEach((td, i) => {
+    if (!td.hasAttribute("data-l") && !td.hasAttribute("colspan")) td.setAttribute("data-l", rotulos[i] || "");
+  }));
+});
+</script>
 
 
 </body>

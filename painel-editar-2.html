@@ -47,7 +47,7 @@ Mensagens</a>
 Cobrança</a>
     <a href="painel-contatos.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
 Contatos<span class="contador">3</span></a>
-    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="QtplDCqAcFl8GcMNBHO3NjbOR2I02dmBWPLWUqskMTromFQrN0oHFHN64dVLJmjn"><button class="sair" type="submit">Sair</button></form>
+    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="kkz3D2aF2IJ9F6JjeVaB0hietp5LZUkQPOvz2hKSDE3LbqhsXUMK6bawZnrtgFKe"><button class="sair" type="submit">Sair</button></form>
   </nav>
   <main class="painel-conteudo">
     
@@ -58,7 +58,7 @@ Contatos<span class="contador">3</span></a>
 </div>
 <div class="painel-duplo">
   <form novalidate action="painel-c2.html" data-destino="painel-c2.html" method="post" class="cartao recheado" autocomplete="off">
-    <input type="hidden" name="csrfmiddlewaretoken" value="QtplDCqAcFl8GcMNBHO3NjbOR2I02dmBWPLWUqskMTromFQrN0oHFHN64dVLJmjn">
+    <input type="hidden" name="csrfmiddlewaretoken" value="kkz3D2aF2IJ9F6JjeVaB0hietp5LZUkQPOvz2hKSDE3LbqhsXUMK6bawZnrtgFKe">
     <div class="grade-form">
       
 <label class="campo "><span>Nome</span><input type="text" name="nome" value="Edifício Jacarandá" maxlength="120" id="id_nome"></label>
@@ -102,14 +102,14 @@ Contatos<span class="contador">3</span></a>
   </form>
   <aside class="cartao detalhe">
     <h2>Cadastro dos moradores</h2>
-    <p class="suave pequeno" style="margin:8px 0 12px;word-break:break-all">http://localhost:8000/c/aNNazYdL1Rb20GAJhUFTCu171j3RRzgj/</p>
+    <p class="suave pequeno" style="margin:8px 0 12px;word-break:break-all">http://localhost:8000/c/EPc9jJDqw0DaQHmuMS9ONDQPVaaMidiN/</p>
     <a class="btn btn-claro btn-largo" href="painel-qr-2.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2M20 14v6h-4M17 17v0"/></svg>
 Cartaz com QR code</a>
   </aside>
 </div>
 <h2 style="margin:32px 0 12px">Cobranças</h2>
 <div class="tabela-caixa">
-  <table>
+  <table class="cartoes">
     <thead><tr><th>Referência</th><th>Tipo</th><th class="num">Valor</th><th>Vencimento</th><th>Situação</th></tr></thead>
     <tbody>
       
@@ -131,6 +131,15 @@ Cartaz com QR code</a>
 
   </main>
 </div>
+<script>
+/* No celular, cada linha de tabela vira um cartão: o rótulo de cada valor vem do cabeçalho da coluna. */
+document.querySelectorAll("table.cartoes").forEach(t => {
+  const rotulos = [...t.querySelectorAll("thead th")].map(th => th.textContent.trim());
+  t.querySelectorAll("tbody tr").forEach(tr => [...tr.children].forEach((td, i) => {
+    if (!td.hasAttribute("data-l") && !td.hasAttribute("colspan")) td.setAttribute("data-l", rotulos[i] || "");
+  }));
+});
+</script>
 
 
 </body>

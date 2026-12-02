@@ -47,7 +47,7 @@ Mensagens</a>
 Cobrança</a>
     <a href="painel-contatos.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
 Contatos<span class="contador">3</span></a>
-    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="fyq4tWFB2ynGZiSeNkm9Vvs0nzi4VaSzlUMFKKHlCMtWFLWSZDWNNT4iAKvPCjPl"><button class="sair" type="submit">Sair</button></form>
+    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="7UVXrvdFkA43EFU9nOUPjl6J67r5YdMOCoRtQKNSVwoFaZsi6NwYpfY1C5NNfYcc"><button class="sair" type="submit">Sair</button></form>
   </nav>
   <main class="painel-conteudo">
     
@@ -68,7 +68,7 @@ Novo condomínio</a>
 
 <div class="indicadores">
   <div class="indicador"><span>Condomínios ativos</span><strong>3</strong><small>1 em piloto, 1 pausado</small></div>
-  <div class="indicador"><span>Encomendas no mês</span><strong>334</strong><small>90 na portaria agora</small></div>
+  <div class="indicador"><span>Encomendas no mês</span><strong>334</strong><small>91 na portaria agora</small></div>
   <div class="indicador"><span>Mensagens no mês</span><strong>329</strong><small>custo estimado R$ 11,10</small></div>
   <div class="indicador alerta"><span>Falhas de envio</span><strong>12</strong><small>3,6% das mensagens</small></div>
 </div>
@@ -82,7 +82,7 @@ Novo condomínio</a>
       <input type="search" id="filtro" placeholder="Buscar condomínio">
     </div>
     <div class="tabela-caixa">
-      <table id="tabela">
+      <table id="tabela" class="cartoes">
         <thead><tr><th>Condomínio</th><th class="num">Aptos</th><th class="num">Encomendas no mês</th><th class="num">Uso do contrato</th><th class="num">Mensagens no mês</th><th class="num">Falhas</th><th class="num">+2 dias</th><th>Situação</th></tr></thead>
         <tbody>
           
@@ -141,6 +141,15 @@ Novo condomínio</a>
 
   </main>
 </div>
+<script>
+/* No celular, cada linha de tabela vira um cartão: o rótulo de cada valor vem do cabeçalho da coluna. */
+document.querySelectorAll("table.cartoes").forEach(t => {
+  const rotulos = [...t.querySelectorAll("thead th")].map(th => th.textContent.trim());
+  t.querySelectorAll("tbody tr").forEach(tr => [...tr.children].forEach((td, i) => {
+    if (!td.hasAttribute("data-l") && !td.hasAttribute("colspan")) td.setAttribute("data-l", rotulos[i] || "");
+  }));
+});
+</script>
 
 
 <script>

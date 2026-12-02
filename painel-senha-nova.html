@@ -47,7 +47,7 @@ Mensagens</a>
 Cobrança</a>
     <a href="painel-contatos.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
 Contatos<span class="contador">3</span></a>
-    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="m1okBl52KgLZH4cpOWtH3UDtMyUqm6exsnKVS97MkuRfnxg30f3lVifLZJ7b3fbj"><button class="sair" type="submit">Sair</button></form>
+    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="GLxMPt0vF8TV73bPBGq4dNf3d8FYQ9yTbftieIAIg4dxDnJYkF2djH7lJ61G7UYh"><button class="sair" type="submit">Sair</button></form>
   </nav>
   <main class="painel-conteudo">
     
@@ -55,13 +55,22 @@ Contatos<span class="contador">3</span></a>
 <div class="cartao recheado" style="max-width:640px">
   <h1>Celulares desconectados</h1>
   <p style="margin-top:12px">Todos os celulares conectados com a conta <strong>portaria-1</strong> (Residencial Aurora) saíram do sistema.</p>
-  <p style="margin-top:12px">Nova senha: <span class="senha-uma-vez">gdpxKHrjXaC-</span></p>
+  <p style="margin-top:12px">Nova senha: <span class="senha-uma-vez">JPcBvOaBSZZ3</span></p>
   <p class="aviso atencao" style="margin-top:16px">Anote agora: ela não aparece de novo.</p>
   <a class="btn btn-claro" style="margin-top:20px" href="painel-c1.html">Voltar ao condomínio</a>
 </div>
 
   </main>
 </div>
+<script>
+/* No celular, cada linha de tabela vira um cartão: o rótulo de cada valor vem do cabeçalho da coluna. */
+document.querySelectorAll("table.cartoes").forEach(t => {
+  const rotulos = [...t.querySelectorAll("thead th")].map(th => th.textContent.trim());
+  t.querySelectorAll("tbody tr").forEach(tr => [...tr.children].forEach((td, i) => {
+    if (!td.hasAttribute("data-l") && !td.hasAttribute("colspan")) td.setAttribute("data-l", rotulos[i] || "");
+  }));
+});
+</script>
 
 
 </body>

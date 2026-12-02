@@ -47,7 +47,7 @@ Mensagens</a>
 Cobrança</a>
     <a href="painel-contatos.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
 Contatos<span class="contador">3</span></a>
-    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="YBsd3Zt4E3CDGLwj4r3rjM9AXeEeaXWz4XOOkNvOehITmeAXgKD5baLSapRZR6Tl"><button class="sair" type="submit">Sair</button></form>
+    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="p2ObxbSsznASueuZBWW6YbyDJkfIUYBlUwKHWqsFajUu0y28kVyf45qVfiBqbJ1J"><button class="sair" type="submit">Sair</button></form>
   </nav>
   <main class="painel-conteudo">
     
@@ -73,7 +73,7 @@ Contatos<span class="contador">3</span></a>
 
 <h2 style="margin-bottom:12px">Cobranças do mês</h2>
 <div class="tabela-caixa">
-  <table>
+  <table class="cartoes">
     <thead><tr><th>Condomínio</th><th>Tipo</th><th class="num">Valor</th><th>Vencimento</th><th>Situação</th><th></th></tr></thead>
     <tbody>
       
@@ -84,7 +84,7 @@ Contatos<span class="contador">3</span></a>
         <td>10/11/2026</td>
         <td><span class="tag ok">Pago em 11/11 · Pix</span></td>
         <td>
-          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="YBsd3Zt4E3CDGLwj4r3rjM9AXeEeaXWz4XOOkNvOehITmeAXgKD5baLSapRZR6Tl">
+          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="p2ObxbSsznASueuZBWW6YbyDJkfIUYBlUwKHWqsFajUu0y28kVyf45qVfiBqbJ1J">
             <input type="hidden" name="voltar" value="/painel/financeiro/?mes=2026-11">
             
               <button type="submit" name="acao" value="desfazer" class="btn btn-claro btn-mini">Desfazer</button>
@@ -100,7 +100,7 @@ Contatos<span class="contador">3</span></a>
         <td>10/11/2026</td>
         <td><span class="tag ok">Pago em 11/11 · Pix</span></td>
         <td>
-          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="YBsd3Zt4E3CDGLwj4r3rjM9AXeEeaXWz4XOOkNvOehITmeAXgKD5baLSapRZR6Tl">
+          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="p2ObxbSsznASueuZBWW6YbyDJkfIUYBlUwKHWqsFajUu0y28kVyf45qVfiBqbJ1J">
             <input type="hidden" name="voltar" value="/painel/financeiro/?mes=2026-11">
             
               <button type="submit" name="acao" value="desfazer" class="btn btn-claro btn-mini">Desfazer</button>
@@ -116,7 +116,7 @@ Contatos<span class="contador">3</span></a>
         <td>10/11/2026</td>
         <td><span class="tag ok">Pago em 11/11 · Pix</span></td>
         <td>
-          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="YBsd3Zt4E3CDGLwj4r3rjM9AXeEeaXWz4XOOkNvOehITmeAXgKD5baLSapRZR6Tl">
+          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="p2ObxbSsznASueuZBWW6YbyDJkfIUYBlUwKHWqsFajUu0y28kVyf45qVfiBqbJ1J">
             <input type="hidden" name="voltar" value="/painel/financeiro/?mes=2026-11">
             
               <button type="submit" name="acao" value="desfazer" class="btn btn-claro btn-mini">Desfazer</button>
@@ -131,7 +131,7 @@ Contatos<span class="contador">3</span></a>
 
 <h2 style="margin:32px 0 12px">Margem por condomínio</h2>
 <div class="tabela-caixa">
-  <table>
+  <table class="cartoes">
     <thead><tr><th>Condomínio</th><th class="num">Mensalidade</th><th class="num">Custo das mensagens</th><th class="num">Margem</th><th class="num">Uso do contrato</th></tr></thead>
     <tbody>
       
@@ -175,6 +175,15 @@ Contatos<span class="contador">3</span></a>
 
   </main>
 </div>
+<script>
+/* No celular, cada linha de tabela vira um cartão: o rótulo de cada valor vem do cabeçalho da coluna. */
+document.querySelectorAll("table.cartoes").forEach(t => {
+  const rotulos = [...t.querySelectorAll("thead th")].map(th => th.textContent.trim());
+  t.querySelectorAll("tbody tr").forEach(tr => [...tr.children].forEach((td, i) => {
+    if (!td.hasAttribute("data-l") && !td.hasAttribute("colspan")) td.setAttribute("data-l", rotulos[i] || "");
+  }));
+});
+</script>
 
 
 </body>

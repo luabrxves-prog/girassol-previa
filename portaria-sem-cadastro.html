@@ -35,29 +35,34 @@ document.addEventListener("submit", function (e) {
 </script>
 
 
-<div class="tela">
+<div class="tela larga">
   <header class="tela-topo">
   <div>
     <img class="logo" src="static/marca/desceai-logo.svg" alt="DesceAí" width="112" height="32">
     <p class="sub">Turno de Paulo</p>
   </div>
   
-  <form novalidate action="portaria-turno.html" data-destino="portaria-turno.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="KUXa92Mn0pRYdpkVlTcxTNL78y85zLNMCpAyzqLL9KTOnx0KvyqmLSKgZE5gjAlO"><button class="link-acao navy" type="submit">Trocar turno</button></form>
+  <form novalidate action="portaria-turno.html" data-destino="portaria-turno.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="pl065PbJMAl2K9fAmvo5qqtTriBne95MRHJNIq6EkFeAWPAIgmFy2QqAD4EDSaar"><button class="link-acao navy" type="submit">Trocar turno</button></form>
   
 </header>
 
   <main class="tela-corpo">
     
+    <div class="portaria-grade">
+    <div class="coluna-acoes">
     <nav class="atalhos" aria-label="Ações">
       <a class="atalho receber" href="portaria-receber.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
 Receber</a>
       <a class="atalho entregar" href="portaria-entregar.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
 Entregar</a>
     </nav>
+    <p class="pequeno suave" style="margin-top:14px">Alguém sem cadastro? <a href="portaria-qr.html">Mostrar QR code de cadastro</a></p>
+    </div>
+    <section class="coluna-lista">
 
     <div class="secao-titulo">
       <h2>Na portaria</h2>
-      <span class="suave">28 encomendas</span>
+      <span class="suave">29 encomendas</span>
     </div>
     <form novalidate action="portaria-inicio.html" data-destino="portaria-inicio.html" method="get" class="busca" role="search" style="margin-bottom:12px">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
@@ -96,7 +101,8 @@ Entregar</a>
       </li>
       
     </ul>
-    <p class="pequeno suave" style="margin-top:18px">Alguém sem cadastro? <a href="portaria-qr.html">Mostrar QR code de cadastro</a></p>
+    </section>
+    </div>
   </main>
 </div>
 

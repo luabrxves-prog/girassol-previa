@@ -35,29 +35,34 @@ document.addEventListener("submit", function (e) {
 </script>
 
 
-<div class="tela">
+<div class="tela larga">
   <header class="tela-topo">
   <div>
     <img class="logo" src="static/marca/desceai-logo.svg" alt="DesceAí" width="112" height="32">
     <p class="sub">Turno de Paulo</p>
   </div>
   
-  <form novalidate action="portaria-turno.html" data-destino="portaria-turno.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe"><button class="link-acao navy" type="submit">Trocar turno</button></form>
+  <form novalidate action="portaria-turno.html" data-destino="portaria-turno.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0"><button class="link-acao navy" type="submit">Trocar turno</button></form>
   
 </header>
 
   <main class="tela-corpo">
     <div class="mensagens-topo"><div class="aviso success" role="status">Aviso reenviado.</div></div>
+    <div class="portaria-grade">
+    <div class="coluna-acoes">
     <nav class="atalhos" aria-label="Ações">
       <a class="atalho receber" href="portaria-receber.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
 Receber</a>
       <a class="atalho entregar" href="portaria-entregar.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
 Entregar</a>
     </nav>
+    <p class="pequeno suave" style="margin-top:14px">Alguém sem cadastro? <a href="portaria-qr.html">Mostrar QR code de cadastro</a></p>
+    </div>
+    <section class="coluna-lista">
 
     <div class="secao-titulo">
       <h2>Na portaria</h2>
-      <span class="suave">28 encomendas</span>
+      <span class="suave">29 encomendas</span>
     </div>
     <form novalidate action="portaria-inicio.html" data-destino="portaria-inicio.html" method="get" class="busca" role="search" style="margin-bottom:12px">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
@@ -105,7 +110,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 102" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -122,7 +127,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 402" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -139,7 +144,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 304" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -156,8 +161,25 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 504" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>68</strong></div>
+        <div class="item-info">
+          <strong>Apto 203 · Julia Martins</strong>
+          <div class="linha2">
+            <span>há 4 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 203" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
         
@@ -173,7 +195,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 403" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -190,7 +212,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 501" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -207,7 +229,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 203" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -224,7 +246,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 403" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -241,7 +263,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 503" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -258,8 +280,25 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 404" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+</button>
+        </form>
+        
+      </li>
+      
+      <li>
+        <div class="caixa-num"><small>CAIXA</small><strong>89</strong></div>
+        <div class="item-info">
+          <strong>Apto 203 · Julia Martins</strong>
+          <div class="linha2">
+            <span>há 9 h</span>
+            
+          </div>
+        </div>
+        
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
+          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 203" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
         
@@ -275,7 +314,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 404" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -292,7 +331,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 504" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -309,7 +348,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 303" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -326,7 +365,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 604" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -343,7 +382,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 103" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -360,7 +399,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 101" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -377,7 +416,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 501" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -394,7 +433,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 102" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -411,7 +450,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 204" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -428,7 +467,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 104" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -445,7 +484,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 602" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -462,7 +501,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 203" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -479,7 +518,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 503" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -496,7 +535,7 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 603" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
@@ -513,32 +552,16 @@ Entregar</a>
           </div>
         </div>
         
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
+        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="l4msc7GrXeQKYxdArstBcVczZseH3SLlNq59PIBmvjJiadyIljK4Ol9gbehXHTQ0">
           <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 601" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
 </button>
         </form>
         
       </li>
       
-      <li>
-        <div class="caixa-num"><small>CAIXA</small><strong>90</strong></div>
-        <div class="item-info">
-          <strong>Apto 401 · Larissa Melo</strong>
-          <div class="linha2">
-            <span>há 1 dia</span>
-            
-          </div>
-        </div>
-        
-        <form novalidate action="portaria-reenviado.html" data-destino="portaria-reenviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NvaJxYRqqBoTnCdF3OSjUq7jWf7aIpbcF0N7XmQOzWqJxKTudt68Mv6sNl4lseJe">
-          <button type="submit" class="botao-icone" aria-label="Reenviar aviso para o apto 401" title="Reenviar aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
-</button>
-        </form>
-        
-      </li>
-      
     </ul>
-    <p class="pequeno suave" style="margin-top:18px">Alguém sem cadastro? <a href="portaria-qr.html">Mostrar QR code de cadastro</a></p>
+    </section>
+    </div>
   </main>
 </div>
 
