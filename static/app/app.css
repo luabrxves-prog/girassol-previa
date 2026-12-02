@@ -322,11 +322,6 @@ tr.clicavel:hover td { background: #FAFBFC; }
 
 /* Página do síndico: atalhos e porteiros */
 .link-acao.perigo { color: var(--perigo); }
-.atalhos-secao { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
-.atalhos-secao a { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px; border: 1px solid var(--borda); border-radius: 999px; background: var(--branco); color: var(--navy); font-weight: 600; text-decoration: none; }
-.atalhos-secao a:hover { border-color: var(--navy); }
-.atalhos-secao .contador { min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: var(--laranja); color: var(--branco); font-size: .8rem; display: inline-flex; align-items: center; justify-content: center; }
-section[id] { scroll-margin-top: 16px; }
 .porteiros-grade { display: grid; grid-template-columns: minmax(260px, 340px) 1fr; gap: 20px; align-items: start; }
 .novo-porteiro { display: grid; gap: 8px; }
 .novo-porteiro h3 { font-size: 1.1rem; margin-bottom: 6px; }
@@ -377,16 +372,6 @@ section[id] { scroll-margin-top: 16px; }
   .tabela-caixa { overflow-x: visible; }
 }
 
-/* Lista de moradores do síndico no celular: apto e nome na primeira linha, "Remover" à direita. */
-@media (max-width: 700px) {
-  #tabela-moradores tr { grid-template-columns: 52px 1fr auto; align-items: center; }
-  #tabela-moradores td:nth-child(1) { grid-column: 1; grid-row: 1 / span 2; font-size: 1.05rem; }
-  #tabela-moradores td:nth-child(2) { grid-column: 2; grid-row: 1; font-weight: 600; }
-  #tabela-moradores td:nth-child(3) { grid-column: 2; grid-row: 2; font-size: .9rem; }
-  #tabela-moradores td:nth-child(3)::before { content: none; }
-  #tabela-moradores td:nth-child(4) { grid-column: 3; grid-row: 1 / span 2; }
-  #tabela-moradores td.vazio { grid-column: 1 / -1; grid-row: auto; }
-}
 
 /* Depois de entrar: escolha entre Portaria e Síndico */
 .escolha-area { display: grid; gap: 14px; margin-top: 20px; }
@@ -416,3 +401,49 @@ section[id] { scroll-margin-top: 16px; }
 .link-discreto { color: var(--suave); font-size: .85rem; text-decoration: underline; text-underline-offset: 3px; }
 .lembrar { display: flex; gap: 10px; align-items: flex-start; margin-top: 20px; font-size: .92rem; cursor: pointer; }
 .lembrar input { width: 20px; height: 20px; margin-top: 2px; flex: none; accent-color: var(--navy); }
+
+/* Página do síndico: abas */
+.abas-sindico { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+.abas-sindico a { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 18px; border: 1px solid var(--borda); border-radius: 999px; background: var(--branco); color: var(--navy); font-weight: 600; text-decoration: none; }
+.abas-sindico a:hover { border-color: var(--navy); }
+.abas-sindico a[aria-current="page"] { background: var(--navy); border-color: var(--navy); color: var(--branco); }
+.abas-sindico .aba-link { margin-left: auto; color: var(--suave); }
+.abas-sindico .contador { min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: var(--laranja); color: var(--branco); font-size: .8rem; display: inline-flex; align-items: center; justify-content: center; }
+.aba-conteudo h1 { font-size: 1.9rem; }
+.de-total { font: 500 1rem var(--corpo); color: var(--suave); }
+
+/* Visão geral do síndico */
+.geral-grade { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.geral-grade h2 { font-size: 1.2rem; }
+.horarios { display: flex; align-items: flex-end; gap: 4px; height: 170px; margin-top: 22px; padding-bottom: 22px; position: relative; }
+.horarios .hora { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; position: relative; }
+.horarios .barra { width: 100%; min-height: 3px; background: var(--laranja); border-radius: 5px 5px 2px 2px; }
+.horarios small { position: absolute; bottom: -22px; font-size: .72rem; color: var(--suave); white-space: nowrap; }
+.resumo-lista { list-style: none; margin: 12px 0 0; padding: 0; }
+.resumo-lista li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--borda); }
+.resumo-lista li:first-child { border-top: 0; }
+.resumo-lista span { color: var(--suave); }
+.resumo-lista strong { font: 700 1.05rem var(--titulo); }
+
+/* Moradores por andar */
+#andares { display: grid; gap: 10px; }
+.andar { background: var(--branco); border: 1px solid var(--borda); border-radius: var(--raio-grande); overflow: hidden; }
+.andar summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 18px; cursor: pointer; list-style: none; }
+.andar summary::-webkit-details-marker { display: none; }
+.andar summary::after { content: ""; width: 9px; height: 9px; border: solid var(--navy); border-width: 0 2px 2px 0; transform: rotate(45deg); margin-left: 4px; transition: transform .15s; flex: none; }
+.andar[open] summary::after { transform: rotate(-135deg); }
+.andar summary .suave { margin-left: auto; font-size: .9rem; }
+.andar-titulo { font: 700 1.05rem var(--titulo); }
+.andar-lista { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--borda); }
+.andar-lista li { display: flex; align-items: center; gap: 16px; padding: 12px 18px; border-top: 1px solid var(--borda); }
+.andar-lista li:first-child { border-top: 0; }
+.andar-apto { min-width: 56px; font-size: 1.05rem; }
+.andar-nome { flex: 1; display: grid; }
+.andar-nome small { font-size: .85rem; }
+@media (max-width: 760px) {
+  .geral-grade { grid-template-columns: minmax(0, 1fr); }
+  .abas-sindico { flex-wrap: nowrap; overflow-x: auto; margin-left: -16px; margin-right: -16px; padding: 0 16px 4px; }
+  .abas-sindico a { flex: none; }
+  .abas-sindico .aba-link { margin-left: 0; }
+  .horarios { gap: 2px; }
+}
