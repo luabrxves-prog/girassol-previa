@@ -44,7 +44,7 @@ body.site { background: var(--branco); font-size: 17px; }
 
 /* Topo da página inicial: foto do condomínio à noite */
 .site-topo .logo-claro { display: none; }
-.site-topo.sobre-foto { position: absolute; left: 0; right: 0; background: transparent; backdrop-filter: none; border-bottom: 1px solid rgba(255,255,255,.14); }
+.site-topo.sobre-foto { position: absolute; top: auto; left: 0; right: 0; background: transparent; backdrop-filter: none; border-bottom: 1px solid rgba(255,255,255,.14); }
 .site-topo.sobre-foto .logo-escuro { display: none; }
 .site-topo.sobre-foto .logo-claro { display: block; }
 .site-topo.sobre-foto nav a, .site-topo.sobre-foto .entrar { color: #fff; }
