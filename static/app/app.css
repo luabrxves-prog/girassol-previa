@@ -409,3 +409,10 @@ section[id] { scroll-margin-top: 16px; }
 /* Link para falar com a DesceAí no WhatsApp */
 .link-whatsapp { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: #127A3A; vertical-align: middle; }
 .link-whatsapp svg { flex: none; }
+
+/* Atalhos discretos no topo (trocar de área) */
+.topo-acoes { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.topo-largo .topo-acoes { flex-direction: row; align-items: center; gap: 18px; }
+.link-discreto { color: var(--suave); font-size: .85rem; text-decoration: underline; text-underline-offset: 3px; }
+.lembrar { display: flex; gap: 10px; align-items: flex-start; margin-top: 20px; font-size: .92rem; cursor: pointer; }
+.lembrar input { width: 20px; height: 20px; margin-top: 2px; flex: none; accent-color: var(--navy); }
