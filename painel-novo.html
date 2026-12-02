@@ -39,7 +39,9 @@ document.addEventListener("submit", function (e) {
   <nav class="lateral nao-imprimir" aria-label="Administração">
     <img class="logo" src="static/marca/desceai-logo-claro.svg" alt="DesceAí" width="104" height="30">
     <p class="area">ADMINISTRAÇÃO</p>
-    <a href="painel.html" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>
+    <a href="painel.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="6" height="14" rx="1"/><rect x="14" y="5" width="6" height="14" rx="1"/></svg>
+Visão geral</a>
+    <a href="painel-condominios.html" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>
 Condomínios</a>
     <a href="painel-mensagens.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>
 Mensagens</a>
@@ -47,14 +49,14 @@ Mensagens</a>
 Cobrança</a>
     <a href="painel-contatos.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
 Contatos<span class="contador">3</span></a>
-    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="LpodWXA7wWG6pCLlcxO6waBlZWvJCvDoIqq1VmRuVi1eZpfUnzyoqcdLVgb1i5BF"><input type="hidden" name="next" value="/painel/entrar/"><button class="sair" type="submit">Sair</button></form>
+    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="ZkNBy648j3vqG1RBljgkAOFu87ssFBy00volpGM86KXliQz3avzbqJijqsIJMh2f"><input type="hidden" name="next" value="/painel/entrar/"><button class="sair" type="submit">Sair</button></form>
   </nav>
   <main class="painel-conteudo">
     
     
 <div class="cabecalho-secao"><div><h1>Novo condomínio</h1><p class="suave" style="margin-top:6px">Tudo num formulário: ao salvar, a conta da portaria e o QR code ficam prontos.</p></div></div>
 <form novalidate action="painel-criado.html" data-destino="painel-criado.html" method="post" class="cartao recheado" style="max-width:820px" autocomplete="off">
-  <input type="hidden" name="csrfmiddlewaretoken" value="LpodWXA7wWG6pCLlcxO6waBlZWvJCvDoIqq1VmRuVi1eZpfUnzyoqcdLVgb1i5BF">
+  <input type="hidden" name="csrfmiddlewaretoken" value="ZkNBy648j3vqG1RBljgkAOFu87ssFBy00volpGM86KXliQz3avzbqJijqsIJMh2f">
   
   <h2>Condomínio e síndico</h2>
   <div class="grade-form">
@@ -64,17 +66,32 @@ Contatos<span class="contador">3</span></a>
 
 
     
+<label class="campo "><span>Cidade</span><input type="text" name="cidade" maxlength="80" id="id_cidade"></label>
+
+
+
+    
 <label class="campo "><span>Número de apartamentos</span><input type="number" name="apartamentos" min="0" id="id_apartamentos"></label>
 
 
 
-    <div>
+    <div class="inteira">
 <label class="marcar campo "><input type="checkbox" name="piloto" id="id_piloto"><span>Condomínio em piloto</span></label>
 
 
 </div>
     
+<label class="campo "><span>Nome do síndico</span><input type="text" name="nome_sindico" maxlength="120" id="id_nome_sindico"></label>
+
+
+
+    
 <label class="campo "><span>Celular do síndico</span><input type="text" name="telefone_sindico" maxlength="20" id="id_telefone_sindico"></label>
+
+
+
+    
+<label class="campo "><span>E-mail do síndico</span><input type="email" name="email_sindico" maxlength="320" id="id_email_sindico"></label>
 
 
 
@@ -116,7 +133,7 @@ Contatos<span class="contador">3</span></a>
   <p class="suave pequeno" style="margin-top:12px">A senha da portaria é gerada automaticamente e aparece uma única vez na próxima tela. Os porteiros são cadastrados depois, pelo síndico.</p>
   <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap">
     <button type="submit" class="btn">Cadastrar condomínio</button>
-    <a class="btn btn-claro" href="painel.html">Cancelar</a>
+    <a class="btn btn-claro" href="painel-condominios.html">Cancelar</a>
   </div>
 </form>
 

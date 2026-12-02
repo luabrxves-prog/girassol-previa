@@ -447,3 +447,16 @@ tr.clicavel:hover td { background: #FAFBFC; }
   .abas-sindico .aba-link { margin-left: 0; }
   .horarios { gap: 2px; }
 }
+
+/* Painel: alertas da visão geral e página do condomínio */
+.alertas { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+.alertas a { display: grid; gap: 2px; padding: 10px 14px; border-radius: 10px; border-left: 4px solid var(--borda-forte); background: var(--fundo); text-decoration: none; color: var(--navy); }
+.alertas a:hover { background: #E9ECF1; }
+.alertas span { color: var(--suave); font-size: .92rem; }
+.alertas .alerta-perigo a { border-left-color: var(--perigo); background: var(--perigo-fundo); }
+.alertas .alerta-atencao a { border-left-color: var(--laranja); }
+.horarios.dias .hora.futuro .barra { background: var(--borda); }
+.porteiro-adm { align-items: center; flex-wrap: wrap; }
+.porteiro-adm .acoes-porteiro { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.porteiro-adm details summary { list-style: none; cursor: pointer; }
+.andar-lista .link-acao.navy { margin-right: 6px; }

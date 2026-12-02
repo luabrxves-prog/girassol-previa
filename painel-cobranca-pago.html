@@ -39,7 +39,9 @@ document.addEventListener("submit", function (e) {
   <nav class="lateral nao-imprimir" aria-label="Administração">
     <img class="logo" src="static/marca/desceai-logo-claro.svg" alt="DesceAí" width="104" height="30">
     <p class="area">ADMINISTRAÇÃO</p>
-    <a href="painel.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>
+    <a href="painel.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="6" height="14" rx="1"/><rect x="14" y="5" width="6" height="14" rx="1"/></svg>
+Visão geral</a>
+    <a href="painel-condominios.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>
 Condomínios</a>
     <a href="painel-mensagens.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>
 Mensagens</a>
@@ -47,7 +49,7 @@ Mensagens</a>
 Cobrança</a>
     <a href="painel-contatos.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
 Contatos<span class="contador">3</span></a>
-    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="TFnngg3oBDzMIWHTOXrN7Jv9R7uysnR3QGpbfFkL0ZUUiJbsZZb51L7zNraQ8XPk"><input type="hidden" name="next" value="/painel/entrar/"><button class="sair" type="submit">Sair</button></form>
+    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="1yH2TtrJMiXJy3BbXgzePtf1xllpHrg02JiMK39JzZpEaSjDMsS5FoSQPGBGO7Kf"><input type="hidden" name="next" value="/painel/entrar/"><button class="sair" type="submit">Sair</button></form>
   </nav>
   <main class="painel-conteudo">
     <div class="mensagens-topo"><div class="aviso success" role="status">Pagamento de Edifício Jacarandá marcado como pago.</div></div>
@@ -78,13 +80,13 @@ Contatos<span class="contador">3</span></a>
     <tbody>
       
       <tr>
-        <td class="forte"><a href="painel-c3.html" style="text-decoration:none">Condomínio Vila Jardins</a></td>
+        <td class="forte"><a href="painel-c3.html?aba=contrato" style="text-decoration:none">Condomínio Vila Jardins</a></td>
         <td>Mensalidade</td>
         <td class="num">R$ 520,00</td>
         <td>10/12/2026</td>
         <td><span class="tag neutra">Em aberto</span></td>
         <td>
-          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="TFnngg3oBDzMIWHTOXrN7Jv9R7uysnR3QGpbfFkL0ZUUiJbsZZb51L7zNraQ8XPk">
+          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="1yH2TtrJMiXJy3BbXgzePtf1xllpHrg02JiMK39JzZpEaSjDMsS5FoSQPGBGO7Kf">
             <input type="hidden" name="voltar" value="/painel/financeiro/">
             
               <label class="sr-only" for="pg-10">Pago em</label><input id="pg-10" type="date" name="pago_em" value="2026-12-02">
@@ -96,13 +98,13 @@ Contatos<span class="contador">3</span></a>
       </tr>
       
       <tr>
-        <td class="forte"><a href="painel-c2.html" style="text-decoration:none">Edifício Jacarandá</a></td>
+        <td class="forte"><a href="painel-c2.html?aba=contrato" style="text-decoration:none">Edifício Jacarandá</a></td>
         <td>Mensalidade</td>
         <td class="num">R$ 290,00</td>
         <td>29/11/2026</td>
         <td><span class="tag ok">Pago em 02/12 · Pix</span></td>
         <td>
-          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="TFnngg3oBDzMIWHTOXrN7Jv9R7uysnR3QGpbfFkL0ZUUiJbsZZb51L7zNraQ8XPk">
+          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="1yH2TtrJMiXJy3BbXgzePtf1xllpHrg02JiMK39JzZpEaSjDMsS5FoSQPGBGO7Kf">
             <input type="hidden" name="voltar" value="/painel/financeiro/">
             
               <button type="submit" name="acao" value="desfazer" class="btn btn-claro btn-mini">Desfazer</button>
@@ -112,13 +114,13 @@ Contatos<span class="contador">3</span></a>
       </tr>
       
       <tr>
-        <td class="forte"><a href="painel-c1.html" style="text-decoration:none">Residencial Aurora</a></td>
+        <td class="forte"><a href="painel-c1.html?aba=contrato" style="text-decoration:none">Residencial Aurora</a></td>
         <td>Mensalidade</td>
         <td class="num">R$ 450,00</td>
         <td>10/12/2026</td>
         <td><span class="tag ok">Pago em 11/12 · Pix</span></td>
         <td>
-          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="TFnngg3oBDzMIWHTOXrN7Jv9R7uysnR3QGpbfFkL0ZUUiJbsZZb51L7zNraQ8XPk">
+          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="1yH2TtrJMiXJy3BbXgzePtf1xllpHrg02JiMK39JzZpEaSjDMsS5FoSQPGBGO7Kf">
             <input type="hidden" name="voltar" value="/painel/financeiro/">
             
               <button type="submit" name="acao" value="desfazer" class="btn btn-claro btn-mini">Desfazer</button>
@@ -148,16 +150,16 @@ Contatos<span class="contador">3</span></a>
       <tr>
         <td class="forte">Edifício Jacarandá</td>
         <td class="num">R$ 290,00</td>
-        <td class="num">R$ 1,64</td>
-        <td class="num" >R$ 288,36</td>
+        <td class="num">R$ 1,68</td>
+        <td class="num" >R$ 288,32</td>
         <td class="num"><span class="tag sem-ponto neutra">6%</span></td>
       </tr>
       
       <tr>
         <td class="forte">Residencial Aurora</td>
         <td class="num">R$ 450,00</td>
-        <td class="num">R$ 3,40</td>
-        <td class="num" >R$ 446,60</td>
+        <td class="num">R$ 3,36</td>
+        <td class="num" >R$ 446,64</td>
         <td class="num"><span class="tag sem-ponto neutra">6%</span></td>
       </tr>
       

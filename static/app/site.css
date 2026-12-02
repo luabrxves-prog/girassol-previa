@@ -45,7 +45,19 @@ body.site { background: var(--branco); font-size: 17px; }
 .site-topo .logo-claro { display: none; }
 
 /* Topo da página inicial: produto na frente (foto em quadro, tela da portaria e mensagem) */
-.hero-produto { padding: clamp(40px, 6vw, 72px) 0 clamp(64px, 8vw, 104px); background: linear-gradient(180deg, #fff 0%, #F3F4F6 100%); }
+.hero-produto { padding: clamp(40px, 6vw, 72px) 0 clamp(64px, 8vw, 104px); background: radial-gradient(ellipse at 78% 35%, #1D2D50 0%, var(--navy-escuro) 62%); color: #fff; }
+.hero-produto h1 { color: #fff; }
+.hero-produto .lead { color: #C9D1E0; }
+.hero-produto .vantagens { color: #C3CBDA; }
+.hero-produto .vantagens svg { color: #7FD3A0; }
+.hero-produto .palco-foto { box-shadow: 0 30px 70px rgba(0,0,0,.35); }
+/* Topo do site azul na página inicial (continua a faixa azul da primeira tela) */
+.site-topo.topo-azul { background: var(--navy-escuro); border-bottom-color: rgba(255,255,255,.1); backdrop-filter: none; }
+.site-topo.topo-azul .logo-escuro { display: none; }
+.site-topo.topo-azul .logo-claro { display: block; }
+.site-topo.topo-azul nav a, .site-topo.topo-azul .entrar { color: #fff; }
+.site-topo.topo-azul nav a:hover, .site-topo.topo-azul .entrar:hover { color: #F9B98F; }
+.site-topo.topo-azul .btn { background: var(--laranja); color: var(--navy-escuro); border-color: var(--laranja); }
 .hero-produto .conteudo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
 .hero-produto h1 { margin-bottom: 22px; }
 .hero-produto .acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }

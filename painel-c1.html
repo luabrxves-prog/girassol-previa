@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#14223D">
   <meta name="robots" content="noindex, nofollow">
-  <title>Condomínios · DesceAí</title>
+  <title>Residencial Aurora · DesceAí</title>
   
   <link rel="preload" href="static/fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="static/fontes/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
@@ -39,7 +39,9 @@ document.addEventListener("submit", function (e) {
   <nav class="lateral nao-imprimir" aria-label="Administração">
     <img class="logo" src="static/marca/desceai-logo-claro.svg" alt="DesceAí" width="104" height="30">
     <p class="area">ADMINISTRAÇÃO</p>
-    <a href="painel.html" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>
+    <a href="painel.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="6" height="14" rx="1"/><rect x="14" y="5" width="6" height="14" rx="1"/></svg>
+Visão geral</a>
+    <a href="painel-condominios.html" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>
 Condomínios</a>
     <a href="painel-mensagens.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>
 Mensagens</a>
@@ -47,160 +49,685 @@ Mensagens</a>
 Cobrança</a>
     <a href="painel-contatos.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
 Contatos<span class="contador">3</span></a>
-    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="4ae5ZCTwgH0hUf2xeHfyMyMOxJREsXKX1bgTY1aTF3lpu2w6pJZQGAoet3xW8xIe"><input type="hidden" name="next" value="/painel/entrar/"><button class="sair" type="submit">Sair</button></form>
+    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><input type="hidden" name="next" value="/painel/entrar/"><button class="sair" type="submit">Sair</button></form>
   </nav>
   <main class="painel-conteudo">
     
     
 <div class="cabecalho-secao">
   <div>
-    <h1>Condomínios</h1>
-    <p class="suave" style="margin-top:6px"><span class="navegacao-mes">
-  <a href="painel-c1.html" aria-label="Mês anterior">‹</a>
-  <span>Dezembro de 2026</span>
-  <a href="painel-c1.html" aria-label="Próximo mês">›</a>
-</span>
-</p>
+    <p class="suave pequeno"><a href="painel-condominios.html">Condomínios</a></p>
+    <h1>Residencial Aurora <span class="tag navy sem-ponto">Piloto</span></h1>
+    <p class="suave" style="margin-top:6px">96 apartamentos · cliente desde 09/2026</p>
   </div>
-  <a class="btn" href="painel-novo.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-Novo condomínio</a>
+  <div class="acoes">
+    <a class="btn btn-claro" href="painel-qr-1.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2M20 14v6h-4M17 17v0"/></svg>
+Cartaz com QR code</a>
+    <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Pausar Residencial Aurora? A portaria e o síndico ficam sem acesso até reativar."><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="btn btn-perigo" type="submit">Pausar</button></form>
+  </div>
 </div>
 
-<div class="indicadores">
-  <div class="indicador"><span>Condomínios ativos</span><strong>3</strong><small>1 em piloto, 1 pausado</small></div>
-  <div class="indicador"><span>Encomendas no mês</span><strong>334</strong><small>89 na portaria agora</small></div>
-  <div class="indicador"><span>Mensagens no mês</span><strong>329</strong><small>custo estimado R$ 11,09</small></div>
-  <div class="indicador alerta"><span>Falhas de envio</span><strong>12</strong><small>3,6% das mensagens</small></div>
-</div>
+<nav class="abas-sindico" aria-label="Seções do condomínio">
+  <a href="painel-c1.html" data-aba="geral" aria-current="page">Visão geral</a>
+  <a href="painel-c1.html" data-aba="sindico" >Síndico</a>
+  <a href="painel-c1.html" data-aba="portaria" >Portaria e porteiros</a>
+  <a href="painel-c1.html" data-aba="moradores" >Moradores <span class="contador">3</span></a>
+  <a href="painel-c1.html" data-aba="encomendas" >Encomendas</a>
+  <a href="painel-c1.html" data-aba="contrato" >Contrato e cobrança</a>
+</nav>
 
-<div class="painel-duplo">
-  <div>
-    <div class="busca" style="max-width:380px;margin-bottom:12px">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
 
-      <label class="sr-only" for="filtro">Buscar condomínio</label>
-      <input type="search" id="filtro" placeholder="Buscar condomínio">
+<section id="aba-geral" class="aba-conteudo" >
+      
+    <div class="indicadores" style="margin-top:18px">
+      <div class="indicador"><span>Encomendas recebidas</span><strong>98</strong>
+        <small>cerca de 49 por dia</small></div>
+      <div class="indicador"><span>Na portaria agora</span><strong>30</strong>
+        <small>nenhuma parada há mais de 2 dias</small></div>
+      <div class="indicador"><span>Tempo até retirar</span><strong>11,8 h</strong>
+        <small>média das retiradas do mês</small></div>
+      <div class="indicador"><span>Apartamentos cadastrados</span><strong>24<small class="de-total"> de 96</small></strong>
+        <small>34 pessoas no total, com quem mora junto</small></div>
     </div>
-    <div class="tabela-caixa">
-      <table id="tabela" class="cartoes">
-        <thead><tr><th>Condomínio</th><th class="num">Aptos</th><th class="num">Encomendas no mês</th><th class="num">Uso do contrato</th><th class="num">Mensagens no mês</th><th class="num">Falhas</th><th class="num">+2 dias</th><th>Situação</th></tr></thead>
-        <tbody>
-          
-          <tr class="clicavel " data-busca="condomínio vila jardins">
-            <td class="forte"><a href="painel-c3.html" style="text-decoration:none">Condomínio Vila Jardins</a></td>
-            <td class="num">220</td>
-            <td class="num">186</td>
-            <td class="num"><span class="tag sem-ponto neutra">8%</span></td>
-            <td class="num">184</td>
-            <td class="num" style="color:var(--laranja-texto);font-weight:700">8</td>
-            <td class="num">0</td>
-            <td><span class="tag ok">Ativo</span></td>
-          </tr>
-          
-          <tr class="clicavel " data-busca="edifício jacarandá">
-            <td class="forte"><a href="painel-c2.html" style="text-decoration:none">Edifício Jacarandá</a></td>
-            <td class="num">48</td>
-            <td class="num">50</td>
-            <td class="num"><span class="tag sem-ponto neutra">6%</span></td>
-            <td class="num">48</td>
-            <td class="num" style="color:var(--laranja-texto);font-weight:700">1</td>
-            <td class="num">0</td>
-            <td><span class="tag ok">Ativo</span></td>
-          </tr>
-          
-          <tr class="clicavel selecionada" data-busca="residencial aurora">
-            <td class="forte"><a href="painel-c1.html" style="text-decoration:none">Residencial Aurora</a></td>
-            <td class="num">96</td>
-            <td class="num">98</td>
-            <td class="num"><span class="tag sem-ponto neutra">5%</span></td>
-            <td class="num">97</td>
-            <td class="num" style="color:var(--laranja-texto);font-weight:700">3</td>
-            <td class="num">0</td>
-            <td><span class="tag navy">Piloto</span></td>
-          </tr>
-          
-          <tr class="clicavel " data-busca="edifício mirante">
-            <td class="forte"><a href="painel-c4.html" style="text-decoration:none">Edifício Mirante</a></td>
-            <td class="num">64</td>
-            <td class="num">—</td>
-            <td class="num">—</td>
-            <td class="num">—</td>
-            <td class="num" >—</td>
-            <td class="num">0</td>
-            <td><span class="tag neutra">Pausado</span></td>
-          </tr>
-          
-        </tbody>
-      </table>
-    </div>
-    <p class="suave pequeno" style="margin-top:10px">"Uso do contrato" compara as encomendas do mês com as contratadas. Acima de 100% é hora de renegociar a mensalidade.</p>
-  </div>
 
-  
-  <aside class="cartao detalhe" id="detalhe" aria-label="Detalhes de Residencial Aurora">
-    <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start">
-      <h2>Residencial Aurora</h2>
-      <span class="tag navy sem-ponto">Piloto</span>
-    </div>
-    <p class="suave" style="margin-top:6px">96 apartamentos · desde 09/2026</p>
-
-    <div class="bloco">
-      <p class="bloco-titulo">Síndico</p>
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
-        <div><strong>(11) •••••-3300</strong><br><span class="suave pequeno">3 cadastros esperando</span></div>
-        <form novalidate action="painel-link-enviado.html" data-destino="painel-link-enviado.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="4ae5ZCTwgH0hUf2xeHfyMyMOxJREsXKX1bgTY1aTF3lpu2w6pJZQGAoet3xW8xIe"><button class="link-acao" type="submit">Reenviar link</button></form>
+    <div class="geral-grade">
+      <div class="cartao recheado">
+        <h2>Quando as encomendas chegam</h2>
+        <p class="suave" style="margin-top:6px">A maioria chega entre <strong>22h e meia-noite</strong>, e o dia mais movimentado é <strong>terça</strong>.</p>
+        <div class="horarios" role="img" aria-label="Encomendas recebidas por hora do dia neste mês">
+          <div class="hora"><span class="barra" style="height:80%" title="8 às 6h"></span><small>6h</small></div><div class="hora"><span class="barra" style="height:30%" title="3 às 7h"></span><small></small></div><div class="hora"><span class="barra" style="height:60%" title="6 às 8h"></span><small></small></div><div class="hora"><span class="barra" style="height:30%" title="3 às 9h"></span><small>9h</small></div><div class="hora"><span class="barra" style="height:10%" title="1 às 10h"></span><small></small></div><div class="hora"><span class="barra" style="height:100%" title="10 às 11h"></span><small></small></div><div class="hora"><span class="barra" style="height:30%" title="3 às 12h"></span><small>12h</small></div><div class="hora"><span class="barra" style="height:20%" title="2 às 13h"></span><small></small></div><div class="hora"><span class="barra" style="height:20%" title="2 às 14h"></span><small></small></div><div class="hora"><span class="barra" style="height:40%" title="4 às 15h"></span><small>15h</small></div><div class="hora"><span class="barra" style="height:20%" title="2 às 16h"></span><small></small></div><div class="hora"><span class="barra" style="height:60%" title="6 às 17h"></span><small></small></div><div class="hora"><span class="barra" style="height:70%" title="7 às 18h"></span><small>18h</small></div><div class="hora"><span class="barra" style="height:30%" title="3 às 19h"></span><small></small></div><div class="hora"><span class="barra" style="height:10%" title="1 às 20h"></span><small></small></div><div class="hora"><span class="barra" style="height:30%" title="3 às 21h"></span><small>21h</small></div><div class="hora"><span class="barra" style="height:80%" title="8 às 22h"></span><small></small></div><div class="hora"><span class="barra" style="height:70%" title="7 às 23h"></span><small></small></div>
+        </div>
       </div>
-      <details style="margin-top:8px"><summary class="link-acao navy" style="list-style:none;cursor:pointer;font-size:.9rem">Redefinir PIN do síndico</summary>
-        <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" class="form-linha" style="margin-top:8px"><input type="hidden" name="csrfmiddlewaretoken" value="4ae5ZCTwgH0hUf2xeHfyMyMOxJREsXKX1bgTY1aTF3lpu2w6pJZQGAoet3xW8xIe">
-          <input name="pin" placeholder="Novo PIN" inputmode="numeric" maxlength="4" aria-label="Novo PIN do síndico" style="width:110px">
-          <button class="btn btn-mini" type="submit">Salvar</button>
-        </form>
-      </details>
-      <p class="suave pequeno" style="margin-top:6px">O síndico entra pelo link recebido ou pelo "Entrar" do site, com este celular e o PIN.</p>
+      <div class="cartao recheado">
+        <h2>Resumo</h2>
+        <ul class="resumo-lista">
+          <li><span>Entregues neste mês</span><strong>68</strong></li>
+          <li><span>Cadastros esperando aprovação</span><strong><a href="painel-c1.html" data-aba="moradores">3</a></strong></li>
+          <li><span>Porteiros ativos</span><strong>3</strong></li>
+          <li><span>Apartamentos sem cadastro</span><strong>72</strong></li>
+        </ul>
+      </div>
     </div>
 
-    <div class="bloco">
-      <p class="bloco-titulo">Porteiros · 3</p>
-      <ul class="lista cartao">
+</section>
+
+
+<section id="aba-sindico" class="aba-conteudo" hidden>
+  <div class="geral-grade">
+    <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" class="cartao recheado" autocomplete="off">
+      <input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><input type="hidden" name="form" value="sindico">
+      <h2>Cadastro do síndico</h2>
+      <div style="margin-top:14px">
         
-        <li style="padding:10px 14px">Marcos</li>
+<label class="campo "><span>Nome do síndico</span><input type="text" name="nome_sindico" maxlength="120" id="id_nome_sindico"></label>
+
+
+
+<label class="campo "><span>Celular do síndico</span><input type="text" name="telefone_sindico" value="11900003300" maxlength="20" id="id_telefone_sindico"></label>
+
+
+
+<label class="campo "><span>E-mail do síndico</span><input type="email" name="email_sindico" maxlength="254" id="id_email_sindico"></label>
+
+
+
+      </div>
+      <button type="submit" class="btn" style="margin-top:18px">Salvar síndico</button>
+      <p class="suave pequeno" style="margin-top:12px">Trocou o síndico? Atualize o nome e o celular aqui e redefina o PIN ao lado.</p>
+    </form>
+    <div class="cartao recheado">
+      <h2>Acesso do síndico</h2>
+      <p class="suave" style="margin-top:6px">Ele entra pelo site, com o acesso do condomínio e o PIN, ou pelo link que recebe por mensagem.</p>
+      <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" class="form-linha" style="margin-top:16px"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ">
+        <label class="sr-only" for="novo-pin-sindico">Novo PIN do síndico</label>
+        <input id="novo-pin-sindico" name="pin" placeholder="Novo PIN" inputmode="numeric" maxlength="4" style="width:130px">
+        <button class="btn btn-mini" type="submit">Redefinir PIN</button>
+      </form>
+      <form novalidate action="painel-link-enviado.html" data-destino="painel-link-enviado.html" method="post" style="margin-top:16px"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ">
+        <button class="btn btn-claro btn-largo" type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14L21 3M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg>
+Enviar link da página do síndico</button>
+      </form>
+      <p class="suave pequeno" style="margin-top:10px;overflow-wrap:anywhere">Link atual (vale até 09/12 11:12): http://localhost:8000/s/zbGNCX4ISCM904fmc21DHrswO6xkhgeT/</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="aba-portaria" class="aba-conteudo" hidden>
+  <div class="geral-grade">
+    <div class="cartao recheado">
+      <h2>Acesso do condomínio</h2>
+      <p class="suave" style="margin-top:6px">Usado no "Entrar" do site, pela portaria e pelo síndico. Fica salvo nos aparelhos.</p>
+      <ul class="resumo-lista">
         
-        <li style="padding:10px 14px">Paulo</li>
-        
-        <li style="padding:10px 14px">Rita</li>
+        <li><span>Usuário <strong>portaria-1</strong></span>
+          <form novalidate action="painel-senha-nova.html" data-destino="painel-senha-nova.html" method="post" data-confirmar="Gerar uma senha nova? Todos os aparelhos conectados saem e precisam entrar de novo."><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Redefinir senha</button></form></li>
         
       </ul>
-      <p class="suave pequeno" style="margin-top:6px">Quem cadastra, troca o PIN e desativa porteiros é o síndico.</p>
+      <p class="suave pequeno" style="margin-top:10px">Celular da portaria perdido? Redefina a senha: todos os aparelhos saem na hora.</p>
     </div>
+    <div class="cartao recheado">
+      <h2>Porteiros</h2>
+      <p class="suave" style="margin-top:6px">O síndico cuida disso no dia a dia. Use aqui para ajudar quando ele pedir.</p>
+      <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" class="form-linha" style="margin-top:14px" autocomplete="off"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ">
+        <input name="nome" placeholder="Nome" aria-label="Nome do porteiro">
+        <input name="pin" placeholder="PIN" inputmode="numeric" maxlength="4" aria-label="PIN de 4 números" style="width:90px">
+        <button class="btn btn-mini" type="submit">Cadastrar</button>
+      </form>
+      <ul class="resumo-lista" style="margin-top:12px">
+        
+        <li class="porteiro-adm"><span>Marcos</span>
+          <span class="acoes-porteiro">
+            <details><summary class="link-acao">Trocar PIN</summary>
+              <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" class="form-linha" style="margin-top:8px"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ">
+                <input name="pin" placeholder="Novo PIN" inputmode="numeric" maxlength="4" aria-label="Novo PIN de Marcos" style="width:110px">
+                <button class="btn btn-mini" type="submit">Salvar</button></form></details>
+            <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao perigo" type="submit">Desativar</button></form>
+          </span></li>
+        
+        <li class="porteiro-adm"><span>Paulo</span>
+          <span class="acoes-porteiro">
+            <details><summary class="link-acao">Trocar PIN</summary>
+              <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" class="form-linha" style="margin-top:8px"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ">
+                <input name="pin" placeholder="Novo PIN" inputmode="numeric" maxlength="4" aria-label="Novo PIN de Paulo" style="width:110px">
+                <button class="btn btn-mini" type="submit">Salvar</button></form></details>
+            <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao perigo" type="submit">Desativar</button></form>
+          </span></li>
+        
+        <li class="porteiro-adm"><span>Rita</span>
+          <span class="acoes-porteiro">
+            <details><summary class="link-acao">Trocar PIN</summary>
+              <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" class="form-linha" style="margin-top:8px"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ">
+                <input name="pin" placeholder="Novo PIN" inputmode="numeric" maxlength="4" aria-label="Novo PIN de Rita" style="width:110px">
+                <button class="btn btn-mini" type="submit">Salvar</button></form></details>
+            <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao perigo" type="submit">Desativar</button></form>
+          </span></li>
+        
+      </ul>
+    </div>
+  </div>
+</section>
 
-    <div class="bloco">
-      <p class="bloco-titulo">Este mês</p>
-      <div class="mini-indicadores">
-        <div><span>Mensagens</span><strong>97</strong></div>
-        <div><span>Custo estimado</span><strong>R$ 3,29</strong></div>
-        <div><span>Encomendas</span><strong>98</strong></div>
-        <div><span>Tempo até retirar</span><strong>11,5 h</strong></div>
-      </div>
-    </div>
 
-    <div class="bloco acoes-coluna">
-      <a class="btn btn-claro" href="painel-qr-1.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2M20 14v6h-4M17 17v0"/></svg>
-Baixar cartaz com QR code</a>
-      
-      <form novalidate action="painel-senha-nova.html" data-destino="painel-senha-nova.html" method="post" data-confirmar="Desconectar todos os celulares da conta portaria-1 e gerar uma senha nova?"><input type="hidden" name="csrfmiddlewaretoken" value="4ae5ZCTwgH0hUf2xeHfyMyMOxJREsXKX1bgTY1aTF3lpu2w6pJZQGAoet3xW8xIe">
-        <button class="btn btn-claro btn-largo" style="justify-content:flex-start" type="submit"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-Redefinir senha da portaria</button></form>
-      
-      <a class="btn btn-claro" href="painel-mensagens-falhas.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
-Ver falhas de envio (3)</a>
-      <a class="btn btn-claro" href="painel-editar-1.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>
-Editar dados e contrato</a>
-    </div>
-    <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" style="margin-top:20px" data-confirmar="Pausar Residencial Aurora? A portaria deixa de funcionar até reativar."><input type="hidden" name="csrfmiddlewaretoken" value="4ae5ZCTwgH0hUf2xeHfyMyMOxJREsXKX1bgTY1aTF3lpu2w6pJZQGAoet3xW8xIe">
-      <button class="link-acao" type="submit" style="color:var(--perigo);text-decoration:none">Pausar condomínio</button></form>
-  </aside>
+<section id="aba-moradores" class="aba-conteudo" hidden>
   
-</div>
+  <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" class="cartao recheado" style="margin-bottom:18px">
+    <input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ">
+    <div class="cabecalho-secao" style="margin-bottom:8px">
+      <div><h2>Esperando o síndico · 3</h2><p class="suave pequeno" style="margin-top:4px">Normalmente o síndico aprova. Aprove aqui só se ele pedir.</p></div>
+      <div class="acoes"><button class="btn btn-claro btn-mini" name="acao" value="recusar" type="submit">Recusar selecionados</button><button class="btn btn-mini" name="acao" value="aprovar" type="submit">Aprovar selecionados</button></div>
+    </div>
+    <ul class="resumo-lista">
+      <li><label style="display:flex;gap:10px;align-items:center"><input type="checkbox" name="ids" value="78" checked> Apto 305 · Juliana Prado</label><span class="suave">(11) •••••-1234 · 02/12</span></li><li><label style="display:flex;gap:10px;align-items:center"><input type="checkbox" name="ids" value="25" checked> Apto 901 · Gustavo Moreira</label><span class="suave">(11) •••••-0000 · 02/12</span></li><li><label style="display:flex;gap:10px;align-items:center"><input type="checkbox" name="ids" value="26" checked> Apto 911 · Fernanda Lopes</label><span class="suave">(11) •••••-0001 · 02/12</span></li>
+    </ul>
+  </form>
+  
+  <div class="cabecalho-secao">
+    <h2>Moradores <span class="suave" style="font:500 1rem var(--corpo)">· 24 apartamentos</span></h2>
+    <div class="acoes">
+      <div class="busca" style="width:min(300px,100%)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+<label class="sr-only" for="filtro-moradores">Buscar apto ou nome</label><input type="search" id="filtro-moradores" placeholder="Buscar apto ou nome"></div>
+      <a class="btn btn-claro" href="#">Baixar planilha</a>
+    </div>
+  </div>
+  <div id="andares">
+    
+    <details class="andar">
+      <summary><span class="andar-titulo">1º andar</span><span class="suave">4 aptos</span></summary>
+      <ul class="andar-lista">
+        
+        <li data-busca="101 maria souza 11900000000">
+          <strong class="andar-apto">101</strong>
+          <span class="andar-nome">Maria Souza<small class="suave">11900000000 · 3 pessoas na casa</small></span>
+          <a class="link-acao navy" href="painel-morador.html">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Maria Souza (apto 101)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="102 joão lima 11900000001">
+          <strong class="andar-apto">102</strong>
+          <span class="andar-nome">João Lima<small class="suave">11900000001 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover João Lima (apto 102)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="103 ana costa 11900000002">
+          <strong class="andar-apto">103</strong>
+          <span class="andar-nome">Ana Costa<small class="suave">11900000002 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Ana Costa (apto 103)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="104 pedro alves 11900000003">
+          <strong class="andar-apto">104</strong>
+          <span class="andar-nome">Pedro Alves<small class="suave">11900000003 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Pedro Alves (apto 104)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+      </ul>
+    </details>
+    
+    <details class="andar">
+      <summary><span class="andar-titulo">2º andar</span><span class="suave">4 aptos</span></summary>
+      <ul class="andar-lista">
+        
+        <li data-busca="201 carla dias 11900000004">
+          <strong class="andar-apto">201</strong>
+          <span class="andar-nome">Carla Dias<small class="suave">11900000004 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Carla Dias (apto 201)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="202 lucas rocha 11900000005">
+          <strong class="andar-apto">202</strong>
+          <span class="andar-nome">Lucas Rocha<small class="suave">11900000005 · 3 pessoas na casa</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Lucas Rocha (apto 202)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="203 julia martins 11900000006">
+          <strong class="andar-apto">203</strong>
+          <span class="andar-nome">Julia Martins<small class="suave">11900000006 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Julia Martins (apto 203)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="204 rafael gomes 11900000007">
+          <strong class="andar-apto">204</strong>
+          <span class="andar-nome">Rafael Gomes<small class="suave">11900000007 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Rafael Gomes (apto 204)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+      </ul>
+    </details>
+    
+    <details class="andar">
+      <summary><span class="andar-titulo">3º andar</span><span class="suave">4 aptos</span></summary>
+      <ul class="andar-lista">
+        
+        <li data-busca="301 beatriz nunes 11900000008">
+          <strong class="andar-apto">301</strong>
+          <span class="andar-nome">Beatriz Nunes<small class="suave">11900000008 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Beatriz Nunes (apto 301)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="302 felipe araújo 11900000009">
+          <strong class="andar-apto">302</strong>
+          <span class="andar-nome">Felipe Araújo<small class="suave">11900000009 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Felipe Araújo (apto 302)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="303 camila ribeiro 11900000010">
+          <strong class="andar-apto">303</strong>
+          <span class="andar-nome">Camila Ribeiro<small class="suave">11900000010 · 3 pessoas na casa</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Camila Ribeiro (apto 303)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="304 bruno carvalho 11900000011">
+          <strong class="andar-apto">304</strong>
+          <span class="andar-nome">Bruno Carvalho<small class="suave">11900000011 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Bruno Carvalho (apto 304)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+      </ul>
+    </details>
+    
+    <details class="andar">
+      <summary><span class="andar-titulo">4º andar</span><span class="suave">4 aptos</span></summary>
+      <ul class="andar-lista">
+        
+        <li data-busca="401 larissa melo 11900000012">
+          <strong class="andar-apto">401</strong>
+          <span class="andar-nome">Larissa Melo<small class="suave">11900000012 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Larissa Melo (apto 401)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="402 thiago pereira 11900000013">
+          <strong class="andar-apto">402</strong>
+          <span class="andar-nome">Thiago Pereira<small class="suave">11900000013 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Thiago Pereira (apto 402)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="403 fernanda lopes 11900000014">
+          <strong class="andar-apto">403</strong>
+          <span class="andar-nome">Fernanda Lopes<small class="suave">11900000014 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Fernanda Lopes (apto 403)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="404 gustavo moreira 11900000015">
+          <strong class="andar-apto">404</strong>
+          <span class="andar-nome">Gustavo Moreira<small class="suave">11900000015 · 3 pessoas na casa</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Gustavo Moreira (apto 404)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+      </ul>
+    </details>
+    
+    <details class="andar">
+      <summary><span class="andar-titulo">5º andar</span><span class="suave">4 aptos</span></summary>
+      <ul class="andar-lista">
+        
+        <li data-busca="501 maria souza 11900000016">
+          <strong class="andar-apto">501</strong>
+          <span class="andar-nome">Maria Souza<small class="suave">11900000016 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Maria Souza (apto 501)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="502 joão lima 11900000017">
+          <strong class="andar-apto">502</strong>
+          <span class="andar-nome">João Lima<small class="suave">11900000017 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover João Lima (apto 502)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="503 ana costa 11900000018">
+          <strong class="andar-apto">503</strong>
+          <span class="andar-nome">Ana Costa<small class="suave">11900000018 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Ana Costa (apto 503)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="504 pedro alves 11900000019">
+          <strong class="andar-apto">504</strong>
+          <span class="andar-nome">Pedro Alves<small class="suave">11900000019 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Pedro Alves (apto 504)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+      </ul>
+    </details>
+    
+    <details class="andar">
+      <summary><span class="andar-titulo">6º andar</span><span class="suave">4 aptos</span></summary>
+      <ul class="andar-lista">
+        
+        <li data-busca="601 carla dias 11900000020">
+          <strong class="andar-apto">601</strong>
+          <span class="andar-nome">Carla Dias<small class="suave">11900000020 · 3 pessoas na casa</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Carla Dias (apto 601)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="602 lucas rocha 11900000021">
+          <strong class="andar-apto">602</strong>
+          <span class="andar-nome">Lucas Rocha<small class="suave">11900000021 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Lucas Rocha (apto 602)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="603 julia martins 11900000022">
+          <strong class="andar-apto">603</strong>
+          <span class="andar-nome">Julia Martins<small class="suave">11900000022 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Julia Martins (apto 603)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+        <li data-busca="604 rafael gomes 11900000023">
+          <strong class="andar-apto">604</strong>
+          <span class="andar-nome">Rafael Gomes<small class="suave">11900000023 · mora sozinho</small></span>
+          <a class="link-acao navy" href="#">Editar</a>
+          <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" data-confirmar="Remover Rafael Gomes (apto 604)?"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button type="submit" class="link-acao">Remover</button></form>
+        </li>
+        
+      </ul>
+    </details>
+    
+    <p class="suave" id="nada-encontrado" hidden style="margin-top:12px">Nenhum apartamento, morador ou telefone com esse texto.</p>
+  </div>
+</section>
+
+
+<section id="aba-encomendas" class="aba-conteudo" hidden>
+  <div class="cabecalho-secao">
+    <h2>Na portaria agora · 30</h2>
+    <a class="btn btn-claro" href="#">Baixar histórico em planilha</a>
+  </div>
+  <div class="tabela-caixa">
+    <table class="cartoes">
+      <thead><tr><th>Caixa</th><th>Apto</th><th>Destinatário</th><th>Recebida</th><th>Por</th><th></th></tr></thead>
+      <tbody>
+        
+        <tr><td class="forte">98</td><td>802</td><td>Morador sem cadastro <span class="tag neutra sem-ponto">sem cadastro</span></td>
+          <td>02/12 11:12</td><td>Paulo</td>
+          <td class="num"></td></tr>
+        
+        <tr><td class="forte">97</td><td>802</td><td>Morador sem cadastro <span class="tag neutra sem-ponto">sem cadastro</span></td>
+          <td>02/12 11:12</td><td>Paulo</td>
+          <td class="num"></td></tr>
+        
+        <tr><td class="forte">87</td><td>102</td><td>João Lima</td>
+          <td>02/12 09:46</td><td>Paulo</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">83</td><td>504</td><td>Pedro Alves</td>
+          <td>02/12 09:10</td><td>Paulo</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">93</td><td>402</td><td>Thiago Pereira</td>
+          <td>02/12 08:52</td><td>Paulo</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">46</td><td>304</td><td>Bruno Carvalho</td>
+          <td>02/12 08:16</td><td>Rita</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">62</td><td>504</td><td>Pedro Alves</td>
+          <td>02/12 07:19</td><td>Marcos</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">68</td><td>203</td><td>Julia Martins</td>
+          <td>02/12 06:55</td><td>Rita</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">53</td><td>403</td><td>Fernanda Lopes</td>
+          <td>02/12 06:42</td><td>Marcos</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">38</td><td>501</td><td>Maria Souza</td>
+          <td>02/12 06:41</td><td>Rita</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">30</td><td>203</td><td>Julia Martins</td>
+          <td>02/12 06:18</td><td>Rita</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">19</td><td>403</td><td>Fernanda Lopes</td>
+          <td>02/12 06:10</td><td>Rita</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">8</td><td>503</td><td>Ana Costa</td>
+          <td>02/12 05:42</td><td>Marcos</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">44</td><td>404</td><td>Gustavo Moreira</td>
+          <td>02/12 05:33</td><td>Rita</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">90</td><td>203</td><td>Julia Martins</td>
+          <td>02/12 01:59</td><td>Paulo</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">50</td><td>404</td><td>Gustavo Moreira</td>
+          <td>01/12 23:47</td><td>Paulo</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">45</td><td>504</td><td>Pedro Alves</td>
+          <td>01/12 23:28</td><td>Rita</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">12</td><td>303</td><td>Camila Ribeiro</td>
+          <td>01/12 23:26</td><td>Marcos</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">27</td><td>604</td><td>Rafael Gomes</td>
+          <td>01/12 23:15</td><td>Paulo</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">16</td><td>103</td><td>Ana Costa</td>
+          <td>01/12 22:49</td><td>Rita</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">92</td><td>101</td><td>Maria Souza</td>
+          <td>01/12 19:12</td><td>Paulo</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">41</td><td>501</td><td>Maria Souza</td>
+          <td>01/12 18:56</td><td>Rita</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">17</td><td>102</td><td>João Lima</td>
+          <td>01/12 17:22</td><td>Marcos</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">73</td><td>204</td><td>Rafael Gomes</td>
+          <td>01/12 17:15</td><td>Paulo</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">49</td><td>104</td><td>Pedro Alves</td>
+          <td>01/12 15:26</td><td>Rita</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">70</td><td>602</td><td>Lucas Rocha</td>
+          <td>01/12 15:23</td><td>Rita</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">42</td><td>203</td><td>Julia Martins</td>
+          <td>01/12 14:34</td><td>Paulo</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">4</td><td>503</td><td>Ana Costa</td>
+          <td>01/12 11:28</td><td>Paulo</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">26</td><td>603</td><td>Julia Martins</td>
+          <td>01/12 11:24</td><td>Marcos</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+        <tr><td class="forte">34</td><td>601</td><td>Carla Dias</td>
+          <td>01/12 11:16</td><td>Rita</td>
+          <td class="num"><form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><button class="link-acao" type="submit">Reenviar aviso</button></form></td></tr>
+        
+      </tbody>
+    </table>
+  </div>
+  <h2 style="margin:28px 0 12px">Últimas entregas</h2>
+  <div class="tabela-caixa">
+    <table class="cartoes">
+      <thead><tr><th>Entregue em</th><th>Apto</th><th>Morador</th><th>Quem retirou</th><th>Porteiro</th></tr></thead>
+      <tbody>
+        
+        <tr><td>02/12 11:12</td><td>102</td><td>João Lima</td><td>João Lima</td><td>Rita</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>102</td><td>João Lima</td><td>João Lima</td><td>Rita</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>503</td><td>Ana Costa</td><td>Ana Costa</td><td>Paulo</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>201</td><td>Carla Dias</td><td>Pedro</td><td>Marcos</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>603</td><td>Julia Martins</td><td>Julia Martins</td><td>Rita</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>302</td><td>Felipe Araújo</td><td>Felipe Araújo</td><td>Rita</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>501</td><td>Maria Souza</td><td>Maria Souza</td><td>Marcos</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>103</td><td>Ana Costa</td><td>Ana Costa</td><td>Rita</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>402</td><td>Thiago Pereira</td><td>Lúcia</td><td>Marcos</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>602</td><td>Lucas Rocha</td><td>Lúcia</td><td>Marcos</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>301</td><td>Beatriz Nunes</td><td>Pedro</td><td>Paulo</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>303</td><td>Camila Ribeiro</td><td>Pedro</td><td>Rita</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>401</td><td>Larissa Melo</td><td>Lúcia</td><td>Rita</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>401</td><td>Larissa Melo</td><td>Lúcia</td><td>Paulo</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>204</td><td>Rafael Gomes</td><td>Rafael Gomes</td><td>Rita</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>101</td><td>Maria Souza</td><td>Pedro</td><td>Marcos</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>602</td><td>Lucas Rocha</td><td>Pedro</td><td>Paulo</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>201</td><td>Carla Dias</td><td>Carla Dias</td><td>Rita</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>404</td><td>Gustavo Moreira</td><td>Gustavo Moreira</td><td>Paulo</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>303</td><td>Camila Ribeiro</td><td>Camila Ribeiro</td><td>Rita</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>504</td><td>Pedro Alves</td><td>Pedro Alves</td><td>Marcos</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>502</td><td>João Lima</td><td>João Lima</td><td>Marcos</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>301</td><td>Beatriz Nunes</td><td>Lúcia</td><td>Paulo</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>204</td><td>Rafael Gomes</td><td>Rafael Gomes</td><td>Paulo</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>404</td><td>Gustavo Moreira</td><td>Lúcia</td><td>Rita</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>104</td><td>Pedro Alves</td><td>Lúcia</td><td>Rita</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>501</td><td>Maria Souza</td><td>Lúcia</td><td>Rita</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>303</td><td>Camila Ribeiro</td><td>Camila Ribeiro</td><td>Marcos</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>101</td><td>Maria Souza</td><td>Pedro</td><td>Paulo</td></tr>
+        
+        <tr><td>02/12 11:12</td><td>203</td><td>Julia Martins</td><td>Pedro</td><td>Rita</td></tr>
+        
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
+<section id="aba-contrato" class="aba-conteudo" hidden>
+  <div class="painel-duplo">
+    <form novalidate action="painel-c1.html" data-destino="painel-c1.html" method="post" class="cartao recheado" autocomplete="off">
+      <input type="hidden" name="csrfmiddlewaretoken" value="92iEeFQWCl0953owvZCOj1QMKntzilgKadTo5fyWp2s4HS6YkbVF9WtB2IJQp1KZ"><input type="hidden" name="form" value="contrato">
+      <h2>Dados e contrato</h2>
+      <div class="grade-form" style="margin-top:14px">
+        
+<label class="campo "><span>Nome</span><input type="text" name="nome" value="Residencial Aurora" maxlength="120" id="id_nome"></label>
+
+
+
+<label class="campo "><span>Cidade</span><input type="text" name="cidade" maxlength="80" id="id_cidade"></label>
+
+
+
+<label class="campo "><span>Número de apartamentos</span><input type="number" name="apartamentos" value="96" min="0" id="id_apartamentos"></label>
+
+
+
+<label class="campo "><span>Taxa de implantação (R$)</span><input type="number" name="valor_implantacao" value="800.00" step="0.01" id="id_valor_implantacao"></label>
+
+
+
+<label class="campo "><span>Mensalidade (R$)</span><input type="number" name="valor_mensal" value="450.00" step="0.01" id="id_valor_mensal"></label>
+
+
+
+<label class="campo "><span>Encomendas por mês contratadas</span><input type="number" name="encomendas_mes_contratadas" value="1800" min="0" id="id_encomendas_mes_contratadas"></label>
+
+
+
+<label class="campo "><span>Dia de vencimento</span><input type="number" name="dia_vencimento" value="10" min="0" id="id_dia_vencimento"></label>
+
+
+
+<label class="marcar campo "><input type="checkbox" name="piloto" id="id_piloto" checked><span>Em piloto</span></label>
+
+
+
+<label class="marcar campo "><input type="checkbox" name="ativo" id="id_ativo" checked><span>Ativo</span></label>
+
+
+
+      </div>
+      <button type="submit" class="btn" style="margin-top:22px">Salvar</button>
+    </form>
+    <aside class="cartao detalhe">
+      <h2>Cadastro dos moradores</h2>
+      <p class="suave pequeno" style="margin:8px 0 12px;word-break:break-all">http://localhost:8000/c/m4KhiRq_CYuxmkfh4qE6zb8CsAJ_807I/</p>
+      <a class="btn btn-claro btn-largo" href="painel-qr-1.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2M20 14v6h-4M17 17v0"/></svg>
+Cartaz com QR code</a>
+    </aside>
+  </div>
+  <h2 style="margin:32px 0 12px">Cobranças</h2>
+  <div class="tabela-caixa">
+    <table class="cartoes">
+      <thead><tr><th>Referência</th><th>Tipo</th><th class="num">Valor</th><th>Vencimento</th><th>Situação</th></tr></thead>
+      <tbody>
+        
+        <tr><td>12/2026</td><td>Mensalidade</td><td class="num">R$ 450,00</td><td>10/12/2026</td>
+          <td><span class="tag ok">Pago em 11/12/2026</span></td></tr>
+        
+        <tr><td>11/2026</td><td>Mensalidade</td><td class="num">R$ 450,00</td><td>10/11/2026</td>
+          <td><span class="tag ok">Pago em 11/11/2026</span></td></tr>
+        
+        <tr><td>10/2026</td><td>Mensalidade</td><td class="num">R$ 450,00</td><td>10/10/2026</td>
+          <td><span class="tag ok">Pago em 11/10/2026</span></td></tr>
+        
+        <tr><td>09/2026</td><td>Implantação</td><td class="num">R$ 800,00</td><td>13/09/2026</td>
+          <td><span class="tag ok">Pago em 15/09/2026</span></td></tr>
+        
+      </tbody>
+    </table>
+  </div>
+  <p style="margin-top:12px"><a href="painel-cobranca.html">Marcar pagamentos na Cobrança</a></p>
+</section>
 
   </main>
 </div>
@@ -217,15 +744,29 @@ document.querySelectorAll("table.cartoes").forEach(t => {
 
 <script>
 {
-  const filtro = document.getElementById("filtro");
+  const secoes = [...document.querySelectorAll(".aba-conteudo")];
+  const abrir = (aba) => {
+    secoes.forEach(s => s.hidden = s.id !== "aba-" + aba);
+    document.querySelectorAll(".abas-sindico [data-aba]").forEach(a => a.dataset.aba === aba ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    history.replaceState(null, "", "?aba=" + aba);
+  };
+  document.querySelectorAll("[data-aba]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); abrir(a.dataset.aba); }));
+  const pedida = new URLSearchParams(location.search).get("aba");
+  if (pedida && document.getElementById("aba-" + pedida)) abrir(pedida);
+
+  const filtro = document.getElementById("filtro-moradores");
+  const andares = [...document.querySelectorAll("details.andar")];
+  const nada = document.getElementById("nada-encontrado");
   filtro.addEventListener("input", () => {
     const t = filtro.value.trim().toLowerCase();
-    document.querySelectorAll("#tabela tbody tr[data-busca]").forEach(tr => tr.hidden = t && !tr.dataset.busca.includes(t));
+    let algum = false;
+    andares.forEach(d => {
+      let n = 0;
+      d.querySelectorAll("li[data-busca]").forEach(li => { const ok = !t || li.dataset.busca.includes(t); li.hidden = !ok; if (ok) n++; });
+      d.hidden = n === 0; d.open = !!t && n > 0; if (n) algum = true;
+    });
+    nada.hidden = algum || !andares.length;
   });
-  document.querySelectorAll("#tabela tr.clicavel").forEach(tr => tr.addEventListener("click", e => {
-    if (e.target.closest("a")) return;
-    tr.querySelector("a").click();
-  }));
   document.querySelectorAll("form[data-confirmar]").forEach(f => f.addEventListener("submit", e => {
     if (!window.confirm(f.dataset.confirmar)) e.preventDefault();
   }));
