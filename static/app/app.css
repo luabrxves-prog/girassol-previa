@@ -460,3 +460,12 @@ tr.clicavel:hover td { background: #FAFBFC; }
 .porteiro-adm .acoes-porteiro { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
 .porteiro-adm details summary { list-style: none; cursor: pointer; }
 .andar-lista .link-acao.navy { margin-right: 6px; }
+
+/* Escolha do bloco (cadastro do morador e "Receber" da portaria), só em condomínio com mais de um bloco */
+.blocos { border: 0; padding: 0; margin: 0; min-width: 0; }
+.blocos legend { padding: 0; margin-bottom: 8px; }
+.blocos-opcoes { display: flex; flex-wrap: wrap; gap: 8px; }
+.bloco-opcao { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; min-width: 64px; padding: 0 18px; border: 1px solid var(--borda-forte); border-radius: var(--raio); background: var(--branco); color: var(--navy); font-weight: 600; cursor: pointer; }
+.bloco-opcao input { position: absolute; opacity: 0; pointer-events: none; }
+.bloco-opcao:has(input:checked) { border: 2px solid var(--navy); background: var(--navy); color: var(--branco); padding: 0 17px; }
+.bloco-opcao:has(input:focus-visible) { outline: 3px solid var(--laranja); outline-offset: 2px; }
