@@ -15,7 +15,8 @@
   <link rel="stylesheet" href="static/app/app.css">
   
 </head>
-<body><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+<body><style>@media print{.barra-previa{display:none!important}}</style>
+<div class="barra-previa nao-imprimir" style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
   <span>Prévia navegável · dados de exemplo</span>
   <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
   <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
@@ -46,7 +47,7 @@ Mensagens</a>
 Cobrança</a>
     <a href="painel-contatos.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
 Contatos<span class="contador">3</span></a>
-    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="LyLynKVJcWs7Gd9apoGlNOqGzywYhVZsz4lHOo7RK9yJ6s0qy5gXcbPnqr1KmDD7"><input type="hidden" name="next" value="/painel/entrar/"><button class="sair" type="submit">Sair</button></form>
+    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="fAuzptIcagfsXEZalm48lJPtyg0jxV2GBbBeKt4T0usmFSk5UdQPCK1z2yPhDoZM"><input type="hidden" name="next" value="/painel/entrar/"><button class="sair" type="submit">Sair</button></form>
   </nav>
   <main class="painel-conteudo">
     
@@ -57,7 +58,7 @@ Contatos<span class="contador">3</span></a>
 </div>
 <div class="painel-duplo">
   <form novalidate action="painel-c3.html" data-destino="painel-c3.html" method="post" class="cartao recheado" autocomplete="off">
-    <input type="hidden" name="csrfmiddlewaretoken" value="LyLynKVJcWs7Gd9apoGlNOqGzywYhVZsz4lHOo7RK9yJ6s0qy5gXcbPnqr1KmDD7">
+    <input type="hidden" name="csrfmiddlewaretoken" value="fAuzptIcagfsXEZalm48lJPtyg0jxV2GBbBeKt4T0usmFSk5UdQPCK1z2yPhDoZM">
     <div class="grade-form">
       
 <label class="campo "><span>Nome</span><input type="text" name="nome" value="Condomínio Vila Jardins" maxlength="120" id="id_nome"></label>
@@ -101,7 +102,7 @@ Contatos<span class="contador">3</span></a>
   </form>
   <aside class="cartao detalhe">
     <h2>Cadastro dos moradores</h2>
-    <p class="suave pequeno" style="margin:8px 0 12px;word-break:break-all">http://localhost:8000/c/YvqenxZTZ7i78do5pDLsZWYEYvhbgCRa/</p>
+    <p class="suave pequeno" style="margin:8px 0 12px;word-break:break-all">http://localhost:8000/c/cUFds0FaWMTNLun5lc4R88T9-PIWY9mu/</p>
     <a class="btn btn-claro btn-largo" href="painel-qr-3.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2M20 14v6h-4M17 17v0"/></svg>
 Cartaz com QR code</a>
   </aside>

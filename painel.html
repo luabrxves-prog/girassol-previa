@@ -15,7 +15,8 @@
   <link rel="stylesheet" href="static/app/app.css">
   
 </head>
-<body><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+<body><style>@media print{.barra-previa{display:none!important}}</style>
+<div class="barra-previa nao-imprimir" style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
   <span>Prévia navegável · dados de exemplo</span>
   <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
   <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
@@ -46,7 +47,7 @@ Mensagens</a>
 Cobrança</a>
     <a href="painel-contatos.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
 Contatos<span class="contador">3</span></a>
-    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="vvAx9sGPoHl61NwGImT1LORadkliiID7j1aGA6SXWUrIr2nWR3tDabgR4dQ4nqhM"><input type="hidden" name="next" value="/painel/entrar/"><button class="sair" type="submit">Sair</button></form>
+    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="FHw4Hw54LIKW0fgInfTvKjBIETVwXYdC1iDJ2wrLBWXQItBDW6Fc1kNO8bKu3raI"><input type="hidden" name="next" value="/painel/entrar/"><button class="sair" type="submit">Sair</button></form>
   </nav>
   <main class="painel-conteudo">
     
@@ -91,7 +92,7 @@ Novo condomínio</a>
             <td class="num">186</td>
             <td class="num"><span class="tag sem-ponto neutra">8%</span></td>
             <td class="num">184</td>
-            <td class="num" style="color:var(--laranja-texto);font-weight:700">3</td>
+            <td class="num" style="color:var(--laranja-texto);font-weight:700">7</td>
             <td class="num">0</td>
             <td><span class="tag ok">Ativo</span></td>
           </tr>
@@ -113,7 +114,7 @@ Novo condomínio</a>
             <td class="num">98</td>
             <td class="num"><span class="tag sem-ponto neutra">5%</span></td>
             <td class="num">97</td>
-            <td class="num" style="color:var(--laranja-texto);font-weight:700">7</td>
+            <td class="num" style="color:var(--laranja-texto);font-weight:700">3</td>
             <td class="num">0</td>
             <td><span class="tag navy">Piloto</span></td>
           </tr>

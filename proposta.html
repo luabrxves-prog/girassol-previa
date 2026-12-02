@@ -25,7 +25,8 @@
   <link rel="stylesheet" href="static/app/app.css">
   <link rel="stylesheet" href="static/app/site.css">
 </head>
-<body class="site"><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+<body class="site"><style>@media print{.barra-previa{display:none!important}}</style>
+<div class="barra-previa nao-imprimir" style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
   <span>Prévia navegável · dados de exemplo</span>
   <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
   <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
@@ -80,10 +81,10 @@ Seus dados servem só para este contato.</li>
     <div class="cartao form-demo" id="caixa-form">
       
       <form novalidate action="demonstracao-enviado.html" data-destino="demonstracao-enviado.html" method="post" id="form-demo" novalidate>
-        <input type="hidden" name="csrfmiddlewaretoken" value="a5qeBcLoKZewtUtHahJ8metJCDiRZeJSGeAeSaP9KQ1MqSaaiz5a4gpXeyMfBRKo">
+        <input type="hidden" name="csrfmiddlewaretoken" value="FlGZzrEXVr6kLfgp5RKf7GtQpcKRykK1ogLSUyFTi8jUpVASSSdJSeFu0EGVURST">
         <input type="hidden" name="interesse" value="proposta">
-        <input type="hidden" name="carimbo" value="eyJ0IjoxNzk2MjE1NzI5Ljk2ODUxfQ:1xYjlR:I0JMt3e9Ni0CZX7EQi7z6wdytZeK9umVu_fvJ_lvA_E">
-        <input type="hidden" name="id_envio" value="9b7f8d8f7a99442a8c148bedcc913c0c">
+        <input type="hidden" name="carimbo" value="eyJ0IjoxNzk2MjE1OTU5LjU1MzMxNH0:1xYjp9:yBbNGq-XhDXEmI4bD5Y6VYX_-7lT6-Pbe9jClAuZ_Fw">
+        <input type="hidden" name="id_envio" value="c63d88c45a374f4baff7f5fc7edfc48b">
         <input type="hidden" name="pagina" value="">
         <input type="hidden" name="utm_source" value=""><input type="hidden" name="utm_medium" value=""><input type="hidden" name="utm_campaign" value="">
         <div class="honeypot" aria-hidden="true"><label>Não preencha<input type="text" name="site_web" tabindex="-1" autocomplete="off"></label></div>

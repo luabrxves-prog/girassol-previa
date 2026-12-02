@@ -15,7 +15,8 @@
   <link rel="stylesheet" href="static/app/app.css">
   
 </head>
-<body><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+<body><style>@media print{.barra-previa{display:none!important}}</style>
+<div class="barra-previa nao-imprimir" style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
   <span>Prévia navegável · dados de exemplo</span>
   <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
   <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
@@ -42,7 +43,7 @@ document.addEventListener("submit", function (e) {
 </header>
 
   <form novalidate action="sindico.html" data-destino="sindico.html" method="post" class="tela-corpo" autocomplete="off">
-    <input type="hidden" name="csrfmiddlewaretoken" value="Uilv3bxb0wn90UABkffRxnfw2Fz4FL5qTRitnETxOeeI9WCYNenB4IRdmc2iPA6L">
+    <input type="hidden" name="csrfmiddlewaretoken" value="rqJt72bE8P40Q0ViIxa5mdYaQl9OCg4ZftDr7S8B4yhULecVKwwzGeGZ0zTLUQ1q">
     <p class="suave" style="margin-bottom:18px">Residencial Aurora. Digite o PIN do síndico para abrir a página de moradores e porteiros.</p>
     
     <label class="campo"><span>PIN do síndico</span>

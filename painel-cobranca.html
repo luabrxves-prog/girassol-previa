@@ -15,7 +15,8 @@
   <link rel="stylesheet" href="static/app/app.css">
   
 </head>
-<body><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+<body><style>@media print{.barra-previa{display:none!important}}</style>
+<div class="barra-previa nao-imprimir" style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
   <span>Prévia navegável · dados de exemplo</span>
   <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
   <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
@@ -46,7 +47,7 @@ Mensagens</a>
 Cobrança</a>
     <a href="painel-contatos.html" ><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
 Contatos<span class="contador">3</span></a>
-    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="ZRXRtAZAgjxHGOlYgzNhDLj3TvtmMG52Nnx0UebIOwDj63cepgnT28IKKoY8RoJH"><input type="hidden" name="next" value="/painel/entrar/"><button class="sair" type="submit">Sair</button></form>
+    <form novalidate action="entrar.html" data-destino="entrar.html" method="post"><input type="hidden" name="csrfmiddlewaretoken" value="NzJGhJbxC0aTW0lRxOhair6tzwW52fNp9aQlCJxesenNEeGM6F3Rzsiz3OL38IKv"><input type="hidden" name="next" value="/painel/entrar/"><button class="sair" type="submit">Sair</button></form>
   </nav>
   <main class="painel-conteudo">
     
@@ -83,7 +84,7 @@ Contatos<span class="contador">3</span></a>
         <td>10/12/2026</td>
         <td><span class="tag neutra">Em aberto</span></td>
         <td>
-          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="ZRXRtAZAgjxHGOlYgzNhDLj3TvtmMG52Nnx0UebIOwDj63cepgnT28IKKoY8RoJH">
+          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="NzJGhJbxC0aTW0lRxOhair6tzwW52fNp9aQlCJxesenNEeGM6F3Rzsiz3OL38IKv">
             <input type="hidden" name="voltar" value="/painel/financeiro/">
             
               <label class="sr-only" for="pg-10">Pago em</label><input id="pg-10" type="date" name="pago_em" value="2026-12-02">
@@ -101,7 +102,7 @@ Contatos<span class="contador">3</span></a>
         <td>29/11/2026</td>
         <td><span class="tag perigo">Em atraso</span></td>
         <td>
-          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="ZRXRtAZAgjxHGOlYgzNhDLj3TvtmMG52Nnx0UebIOwDj63cepgnT28IKKoY8RoJH">
+          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="NzJGhJbxC0aTW0lRxOhair6tzwW52fNp9aQlCJxesenNEeGM6F3Rzsiz3OL38IKv">
             <input type="hidden" name="voltar" value="/painel/financeiro/">
             
               <label class="sr-only" for="pg-11">Pago em</label><input id="pg-11" type="date" name="pago_em" value="2026-12-02">
@@ -119,7 +120,7 @@ Contatos<span class="contador">3</span></a>
         <td>10/12/2026</td>
         <td><span class="tag ok">Pago em 11/12 · Pix</span></td>
         <td>
-          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="ZRXRtAZAgjxHGOlYgzNhDLj3TvtmMG52Nnx0UebIOwDj63cepgnT28IKKoY8RoJH">
+          <form novalidate action="painel-cobranca-pago.html" data-destino="painel-cobranca-pago.html" method="post" class="form-linha"><input type="hidden" name="csrfmiddlewaretoken" value="NzJGhJbxC0aTW0lRxOhair6tzwW52fNp9aQlCJxesenNEeGM6F3Rzsiz3OL38IKv">
             <input type="hidden" name="voltar" value="/painel/financeiro/">
             
               <button type="submit" name="acao" value="desfazer" class="btn btn-claro btn-mini">Desfazer</button>
@@ -141,8 +142,8 @@ Contatos<span class="contador">3</span></a>
       <tr>
         <td class="forte">Condomínio Vila Jardins</td>
         <td class="num">R$ 520,00</td>
-        <td class="num">R$ 6,34</td>
-        <td class="num" >R$ 513,66</td>
+        <td class="num">R$ 6,20</td>
+        <td class="num" >R$ 513,80</td>
         <td class="num"><span class="tag sem-ponto neutra">8%</span></td>
       </tr>
       
@@ -157,8 +158,8 @@ Contatos<span class="contador">3</span></a>
       <tr>
         <td class="forte">Residencial Aurora</td>
         <td class="num">R$ 450,00</td>
-        <td class="num">R$ 3,15</td>
-        <td class="num" >R$ 446,85</td>
+        <td class="num">R$ 3,29</td>
+        <td class="num" >R$ 446,71</td>
         <td class="num"><span class="tag sem-ponto neutra">5%</span></td>
       </tr>
       

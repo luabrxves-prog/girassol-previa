@@ -15,7 +15,8 @@
   <link rel="stylesheet" href="static/app/app.css">
   
 </head>
-<body><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+<body><style>@media print{.barra-previa{display:none!important}}</style>
+<div class="barra-previa nao-imprimir" style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
   <span>Prévia navegável · dados de exemplo</span>
   <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
   <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
@@ -42,10 +43,10 @@ document.addEventListener("submit", function (e) {
 </header>
 
   <form novalidate action="portaria-entregue.html" data-destino="portaria-entregue.html" method="post" class="tela-corpo" style="display:flex;flex-direction:column">
-    <input type="hidden" name="csrfmiddlewaretoken" value="aUMbhg9OPSv5iNCACggEfPE9agKCkl7s9tJ9BJvaDAmErPEX5fooMagQuNdQua8N">
+    <input type="hidden" name="csrfmiddlewaretoken" value="5Qlg2lfKecq3ehgKBDHxkRv4bjxW6U26TTfe2bcHaVDX9vxnDC31ESdTlxhTouZx">
     
     <p class="rotulo">Código do morador</p>
-    <div class="digitos" role="group" aria-label="Código 466903"><input type="text" value="4" readonly tabindex="-1" aria-hidden="true"><input type="text" value="6" readonly tabindex="-1" aria-hidden="true"><input type="text" value="6" readonly tabindex="-1" aria-hidden="true"><input type="text" value="9" readonly tabindex="-1" aria-hidden="true"><input type="text" value="0" readonly tabindex="-1" aria-hidden="true"><input type="text" value="3" readonly tabindex="-1" aria-hidden="true"></div>
+    <div class="digitos" role="group" aria-label="Código 345751"><input type="text" value="3" readonly tabindex="-1" aria-hidden="true"><input type="text" value="4" readonly tabindex="-1" aria-hidden="true"><input type="text" value="5" readonly tabindex="-1" aria-hidden="true"><input type="text" value="7" readonly tabindex="-1" aria-hidden="true"><input type="text" value="5" readonly tabindex="-1" aria-hidden="true"><input type="text" value="1" readonly tabindex="-1" aria-hidden="true"></div>
 
     <div class="cartao resultado">
       <p class="faixa"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>

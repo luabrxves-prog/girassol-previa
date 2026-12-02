@@ -15,7 +15,8 @@
   <link rel="stylesheet" href="static/app/app.css">
   
 </head>
-<body><div style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
+<body><style>@media print{.barra-previa{display:none!important}}</style>
+<div class="barra-previa nao-imprimir" style="background:#0E1A32;color:#C9D1E0;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center">
   <span>Prévia navegável · dados de exemplo</span>
   <a href="inicio.html" style="color:#F79A5B;text-decoration:none">Site</a>
   <a href="portaria-turno.html" style="color:#F79A5B;text-decoration:none">Portaria</a>
@@ -43,7 +44,7 @@ document.addEventListener("submit", function (e) {
 </header>
 
   <form novalidate action="cadastro-pronto.html" data-destino="cadastro-pronto.html" method="post" class="tela-corpo" autocomplete="off">
-    <input type="hidden" name="csrfmiddlewaretoken" value="mGXKN1MmUoIdSz8Fvo0tmt7qyhSDhKp2uJiryHa5rbeH43nof2OVRacboAKfwwKn">
+    <input type="hidden" name="csrfmiddlewaretoken" value="3NRavBphEt4maawiFYY7oD7LQqpF92IV1CmnmTerz4YSO2UGPrcEqzlQzA3skliD">
     <h1>Confirme seu celular</h1>
     <p class="suave" style="margin:8px 0 20px">Enviamos um código de 6 números para (11) •••••-1234.</p>
     
